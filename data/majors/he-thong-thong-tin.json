@@ -1,0 +1,797 @@
+{
+  "id": "he-thong-thong-tin",
+  "slug": "he-thong-thong-tin",
+  "name": "Hệ thống thông tin",
+  "shortName": "HTTT",
+  "icon": "bi-diagram-3",
+  "tagline": "Cầu nối giữa công nghệ và kinh doanh: phân tích nghiệp vụ, ERP/CRM, BI và quản trị dự án CNTT.",
+  "summary": "Hệ thống thông tin là chuyên ngành lai giữa công nghệ và quản trị: sinh viên học cách hiểu quy trình kinh doanh, thu thập và mô hình hóa yêu cầu, thiết kế hệ thống thông tin, làm việc với cơ sở dữ liệu, triển khai ERP/CRM, xây dashboard BI và quản lý dự án CNTT. Đây là lựa chọn phù hợp với người thích giao tiếp, phân tích và tổ chức hơn là chỉ ngồi code thuần túy. Lộ trình dưới đây đi từ Excel, SQL, quy trình nghiệp vụ và mô hình hóa, đến phân tích yêu cầu, BI, ERP/CRM, quản lý dự án và các chứng chỉ nghề nghiệp như ECBA, PL-300, CAPM, ITIL 4 hoặc chứng chỉ ERP/CRM chuyên ngành.",
+  "idealFor": [
+    "Thích làm việc với con người, đặt câu hỏi, lắng nghe vấn đề và giải thích giải pháp",
+    "Hứng thú với kinh doanh, quy trình vận hành, dữ liệu và công nghệ nhưng không muốn chỉ lập trình",
+    "Thích viết tài liệu, vẽ sơ đồ, trình bày và thuyết phục người khác",
+    "Có tư duy hệ thống, cẩn thận với chi tiết và biết nhìn bức tranh tổng thể",
+    "Muốn làm cầu nối giữa đội kỹ thuật và bộ phận nghiệp vụ, hoặc phát triển lên quản lý dự án/tư vấn"
+  ],
+  "realityCheck": "HTTT không phải 'ngành nhẹ kỹ thuật' hay 'chỉ cần giao tiếp giỏi'. Nhà tuyển dụng vẫn yêu cầu SQL, Excel, hiểu cơ sở dữ liệu, đọc được tài liệu kỹ thuật, biết mô hình hóa quy trình và đặc biệt là tư duy logic. Công việc BA/ERP/BI thường phải làm việc với nhiều bên, chịu áp lực tiến độ và xử lý yêu cầu mâu thuẫn. Ở giai đoạn đầu, nhiều sinh viên HTTT vào nghề qua các vị trí BA, System Analyst, BI Analyst, ERP/CRM Associate hoặc IT Project Coordinator; mức độ cạnh tranh phụ thuộc rất nhiều vào portfolio tài liệu, kỹ năng SQL/BI và khả năng giao tiếp tiếng Anh.",
+  "duration": {
+    "minMonths": 24,
+    "recommendedMonths": 30,
+    "maxMonths": 36,
+    "hoursPerWeek": "12-15 giờ/tuần",
+    "scheduleNote": "Phân bổ gợi ý: 4-5 giờ học nghiệp vụ/phân tích, 4-5 giờ thực hành SQL/BI/công cụ, 2-3 giờ làm dự án và viết tài liệu, 1-2 giờ luyện tiếng Anh/thuyết trình. Giai đoạn 3 nên dành 2-3 tháng thực tập hoặc tham gia dự án triển khai thật (ERP/CRM/BI) để có kinh nghiệm thực tế."
+  },
+  "careerPaths": [
+    {
+      "id": "ba-system-analyst",
+      "name": "Business Analyst / System Analyst",
+      "description": "Thu thập yêu cầu, phân tích quy trình, viết đặc tả, mô hình hóa hệ thống và làm cầu nối giữa nghiệp vụ với đội phát triển.",
+      "entryRoles": ["Thực tập sinh BA", "Junior Business Analyst", "System Analyst", "Junior Product Analyst"],
+      "keySkills": ["Thu thập yêu cầu", "BPMN/UML", "User story & acceptance criteria", "Viết SRS", "SQL cơ bản", "Agile/Scrum", "Giao tiếp và thuyết trình"],
+      "growthPath": "Junior BA → Business Analyst → Senior BA → Lead BA / Product Owner / Solution Consultant"
+    },
+    {
+      "id": "erp-crm-consultant",
+      "name": "ERP / CRM Functional Consultant",
+      "description": "Phân tích quy trình doanh nghiệp, cấu hình và triển khai hệ thống ERP/CRM, đào tạo người dùng và cải tiến sau go-live.",
+      "entryRoles": ["Thực tập sinh ERP/CRM", "Junior Functional Consultant", "ERP Support Analyst", "CRM Associate"],
+      "keySkills": ["Quy trình tài chính/mua hàng/kho/bán hàng", "Một hệ ERP/CRM (SAP, Dynamics 365, Salesforce, NetSuite...)", "Phân tích khoảng cách (gap analysis)", "UAT & đào tạo", "Quản lý thay đổi", "Tiếng Anh"],
+      "growthPath": "Associate Consultant → Functional Consultant → Senior Consultant → Solution Architect / Project Manager"
+    },
+    {
+      "id": "bi-data-analyst",
+      "name": "BI / Data Analyst",
+      "description": "Xây dựng báo cáo, dashboard và phân tích dữ liệu để hỗ trợ ra quyết định; kết nối dữ liệu từ ERP/CRM và các hệ thống khác.",
+      "entryRoles": ["Thực tập sinh BI", "Junior BI Analyst", "Reporting Analyst", "Data Analyst"],
+      "keySkills": ["SQL", "Power BI/Tableau", "Data modeling", "Excel/Power Query", "Thống kê mô tả", "KPI design", "Data storytelling"],
+      "growthPath": "BI Analyst → Senior BI Analyst → BI Developer / Analytics Engineer → BI Manager / Data Analytics Lead"
+    },
+    {
+      "id": "it-po-project",
+      "name": "IT Product Owner / Project Coordinator",
+      "description": "Quản lý backlog, điều phối dự án CNTT, theo dõi tiến độ, rủi ro và giao tiếp với các bên liên quan.",
+      "entryRoles": ["IT Project Coordinator", "Junior Product Owner", "PMO Assistant", "Scrum Team Facilitator"],
+      "keySkills": ["Quản lý dự án (scope, schedule, risk)", "Agile/Scrum", "Jira/Confluence", "Viết tài liệu & báo cáo", "Điều phối họp", "Kỹ năng đàm phán"],
+      "growthPath": "Coordinator → Project Manager / Product Owner → Senior PM / Program Manager / Head of Product"
+    },
+    {
+      "id": "it-governance-audit",
+      "name": "IT Governance & Audit / IT Service Management",
+      "description": "Đảm bảo hệ thống thông tin vận hành hiệu quả, an toàn và tuân thủ: quản trị dịch vụ IT, kiểm toán hệ thống, quản trị rủi ro và tuân thủ dữ liệu.",
+      "entryRoles": ["IT Compliance Analyst", "IT Service Management Analyst", "Junior IT Auditor", "IT Risk & Control Analyst"],
+      "keySkills": ["ITIL 4", "COBIT", "Kiểm toán hệ thống thông tin", "Quản trị rủi ro", "Bảo mật và bảo vệ dữ liệu cá nhân", "Viết báo cáo kiểm toán", "Tiếng Anh"],
+      "growthPath": "Analyst → Senior Auditor/Consultant → IT Audit Manager / Governance Lead / CISA, CISM, CRISC"
+    }
+  ],
+  "skillsNeeded": {
+    "foundation": [
+      {
+        "name": "Excel nâng cao và Power Query",
+        "outcome": "Thành thạo Pivot Table, XLOOKUP/INDEX-MATCH, hàm điều kiện, Power Query, làm sạch dữ liệu và xây báo cáo quản trị."
+      },
+      {
+        "name": "SQL và cơ sở dữ liệu quan hệ",
+        "outcome": "Hiểu mô hình quan hệ, khóa, ERD; viết SELECT/JOIN/GROUP BY, subquery, CTE và window function cơ bản."
+      },
+      {
+        "name": "Quy trình nghiệp vụ và tư duy kinh doanh",
+        "outcome": "Hiểu chuỗi giá trị, quy trình bán hàng, mua hàng, kho, tài chính, nhân sự; nhận diện điểm nghẽn và cơ hội cải tiến."
+      },
+      {
+        "name": "Kiến thức công nghệ căn bản",
+        "outcome": "Hiểu HTML/CSS/JS ở mức đọc hiểu, HTTP/REST API, cơ sở dữ liệu, Git và kiến trúc ứng dụng web để làm việc với đội kỹ thuật."
+      },
+      {
+        "name": "Công cụ cộng tác và quản lý tài liệu",
+        "outcome": "Sử dụng thành thạo Google Workspace/Microsoft 365, Notion/Confluence, Jira/Trello, Figma hoặc draw.io và Git cơ bản."
+      }
+    ],
+    "specialized": [
+      {
+        "name": "Thu thập và phân tích yêu cầu",
+        "outcome": "Lập kế hoạch phỏng vấn, workshop, khảo sát; phân biệt yêu cầu nghiệp vụ, yêu cầu chức năng, phi chức năng; quản lý xung đột yêu cầu."
+      },
+      {
+        "name": "Mô hình hóa quy trình và hệ thống",
+        "outcome": "Vẽ BPMN as-is/to-be, use case, activity/sequence/class diagram, ERD, data dictionary và user flow."
+      },
+      {
+        "name": "Đặc tả yêu cầu và quản lý backlog",
+        "outcome": "Viết vision/scope, stakeholder map, user story, acceptance criteria, SRS, traceability matrix và definition of done."
+      },
+      {
+        "name": "BI và trực quan hóa dữ liệu",
+        "outcome": "Xây data model, measure/DAX cơ bản, dashboard Power BI/Tableau, chọn KPI và kể câu chuyện dữ liệu cho lãnh đạo."
+      },
+      {
+        "name": "Nghiệp vụ ERP/CRM",
+        "outcome": "Hiểu các module chính, luồng dữ liệu giữa bán hàng – kho – mua hàng – kế toán; đọc và cấu hình cơ bản trên môi trường sandbox."
+      },
+      {
+        "name": "Agile/Scrum và kiểm thử nghiệm thu (UAT)",
+        "outcome": "Viết test scenario, chuẩn bị dữ liệu UAT, điều phối người dùng kiểm thử, ghi nhận lỗi và xác nhận nghiệm thu."
+      }
+    ],
+    "advanced": [
+      {
+        "name": "Quản lý dự án CNTT",
+        "outcome": "Xây WBS, ước lượng thời gian/chi phí, lập kế hoạch, theo dõi rủi ro, quản lý phạm vi và báo cáo stakeholder."
+      },
+      {
+        "name": "Quản lý thay đổi và triển khai ERP/CRM",
+        "outcome": "Phân tích khoảng cách, đào tạo người dùng, truyền thông thay đổi, hỗ trợ go-live và cải tiến sau triển khai."
+      },
+      {
+        "name": "Tích hợp hệ thống và quản trị dữ liệu chủ",
+        "outcome": "Hiểu API, middleware, ESB, master data management, luồng tích hợp ERP–CRM–POS và nguyên tắc dữ liệu một nguồn tin cậy."
+      },
+      {
+        "name": "Quản trị dữ liệu, bảo mật và tuân thủ",
+        "outcome": "Phân loại dữ liệu, phân quyền, chất lượng dữ liệu, quy định bảo vệ dữ liệu cá nhân, ITIL/COBIT và kiểm soát nội bộ."
+      },
+      {
+        "name": "Business case và tư duy sản phẩm",
+        "outcome": "Tính ROI/TCO, xác định KPI, ưu tiên tính năng theo giá trị, quản lý vòng đời sản phẩm và đo lường hiệu quả sau triển khai."
+      }
+    ],
+    "soft": [
+      {
+        "name": "Giao tiếp, lắng nghe và đặt câu hỏi",
+        "outcome": "Phỏng vấn stakeholder hiệu quả, xác nhận lại thông tin, phát hiện nhu cầu thật phía sau yêu cầu bề mặt."
+      },
+      {
+        "name": "Thuyết trình và thuyết phục",
+        "outcome": "Trình bày phương án, lợi ích, rủi ro và chi phí cho cả người kỹ thuật lẫn lãnh đạo trong 5-10 phút."
+      },
+      {
+        "name": "Viết tài liệu rõ ràng",
+        "outcome": "Viết SRS, biên bản họp, email, báo cáo phân tích và tài liệu đào tạo mạch lạc, có cấu trúc, ít mơ hồ."
+      },
+      {
+        "name": "Đàm phán và quản lý xung đột",
+        "outcome": "Xử lý yêu cầu mâu thuẫn, ưu tiên theo giá trị, nói 'không' một cách chuyên nghiệp và thống nhất kỳ vọng."
+      },
+      {
+        "name": "Tiếng Anh nghiệp vụ",
+        "outcome": "Đọc tài liệu ERP/CRM, viết email/tài liệu và trao đổi với khách hàng/đối tác nước ngoài; chuẩn bị cho môi trường tư vấn quốc tế."
+      },
+      {
+        "name": "Tư duy hệ thống và chú ý chi tiết",
+        "outcome": "Nhìn thấy mối liên hệ giữa các bộ phận, dữ liệu và rủi ro; không bỏ sót trường hợp biên hoặc tác động dây chuyền khi thay đổi."
+      }
+    ]
+  },
+  "roadmap": [
+    {
+      "id": "httt-gd1",
+      "order": 1,
+      "title": "Giai đoạn 1 · Nghiệp vụ, dữ liệu và công cụ văn phòng",
+      "level": "Cơ bản",
+      "monthRange": "Tháng 1 - 6",
+      "startMonth": 1,
+      "endMonth": 6,
+      "weeks": 24,
+      "goal": "Nắm vững Excel, SQL, tư duy quy trình và kiến thức công nghệ căn bản để có thể phân tích một doanh nghiệp nhỏ và làm việc với đội kỹ thuật.",
+      "skills": [
+        "Excel nâng cao và Power Query",
+        "SQL nền tảng",
+        "Mô hình dữ liệu và ERD nhập môn",
+        "Tư duy quy trình và nghiệp vụ doanh nghiệp",
+        "Kiến thức web/API căn bản",
+        "Công cụ cộng tác và quản lý tài liệu",
+        "Tiếng Anh nghiệp vụ"
+      ],
+      "lessons": [
+        {
+          "id": "httt-l01",
+          "name": "Excel nâng cao, Power Query và trực quan hóa cơ bản",
+          "details": "Pivot Table, XLOOKUP/INDEX-MATCH, SUMIFS/COUNTIFS, bảng động, Power Query làm sạch dữ liệu, biểu đồ và dashboard Excel.",
+          "basic": true
+        },
+        {
+          "id": "httt-l02",
+          "name": "SQL nền tảng",
+          "details": "SELECT, WHERE, ORDER BY, JOIN, GROUP BY, HAVING, subquery, hàm tổng hợp, NULL và kiểu dữ liệu.",
+          "basic": true
+        },
+        {
+          "id": "httt-l03",
+          "name": "Cơ sở dữ liệu và mô hình ERD nhập môn",
+          "details": "Thực thể, thuộc tính, quan hệ, khóa chính/khóa ngoại, chuẩn hóa cơ bản, data dictionary và vẽ ERD bằng draw.io/dbdiagram.",
+          "basic": true
+        },
+        {
+          "id": "httt-l04",
+          "name": "Nguyên lý kinh tế, quản trị và quy trình nghiệp vụ",
+          "details": "Mô hình kinh doanh, chuỗi giá trị, quy trình bán hàng – mua hàng – kho – kế toán – nhân sự; khái niệm KPI, chi phí, lợi ích và rủi ro.",
+          "basic": true
+        },
+        {
+          "id": "httt-l05",
+          "name": "Kiến thức web, API và hệ thống thông tin căn bản",
+          "details": "HTML/CSS/JavaScript ở mức đọc hiểu, HTTP/REST API, JSON, kiến trúc client-server, cơ sở dữ liệu và vai trò của hệ thống thông tin trong doanh nghiệp.",
+          "basic": true
+        },
+        {
+          "id": "httt-l06",
+          "name": "Công cụ cộng tác, quản lý tài liệu và Git cơ bản",
+          "details": "Google Workspace/Microsoft 365, Notion/Confluence, Jira/Trello, Figma/draw.io, quản lý phiên bản tài liệu và quy ước đặt tên.",
+          "basic": true
+        },
+        {
+          "id": "httt-l07",
+          "name": "Tiếng Anh nghiệp vụ và giao tiếp nơi làm việc",
+          "details": "Đọc email/tài liệu doanh nghiệp, viết biên bản họp, từ vựng ERP/BI/BA và luyện nói về quy trình trong 2-3 phút.",
+          "basic": true
+        }
+      ],
+      "projects": [
+        {
+          "name": "Sơ đồ hóa và phân tích quy trình cho một doanh nghiệp nhỏ",
+          "description": "Chọn một cửa hàng, quán cà phê, trung tâm dạy học hoặc công ty nhỏ; phỏng vấn (hoặc mô phỏng phỏng vấn) 1-2 người và phân tích quy trình hiện tại.",
+          "acceptanceCriteria": [
+            "Có sơ đồ BPMN quy trình as-is và to-be cho ít nhất 2 quy trình",
+            "Chỉ ra 3-5 điểm nghẽn kèm nguyên nhân và bằng chứng",
+            "Có bảng so sánh lợi ích/chi phí/rủi ro của giải pháp đề xuất",
+            "Có biên bản phỏng vấn và tài liệu tóm tắt 2-3 trang"
+          ],
+          "evidence": "Bộ tài liệu BPMN (draw.io), biên bản phỏng vấn, slide trình bày 5 phút."
+        },
+        {
+          "name": "Cơ sở dữ liệu quản lý bán hàng và báo cáo Excel",
+          "description": "Thiết kế cơ sở dữ liệu cho một cửa hàng nhỏ gồm khách hàng, sản phẩm, đơn hàng, chi tiết đơn hàng và thanh toán; viết truy vấn và làm dashboard Excel.",
+          "acceptanceCriteria": [
+            "ERD chuẩn hóa tối thiểu 3NF với 5-7 bảng",
+            "Có ít nhất 10 truy vấn SQL phục vụ báo cáo (doanh thu, tồn kho, khách hàng...)",
+            "Dashboard Excel có 3-4 chỉ số và biểu đồ theo thời gian",
+            "Có 5-10 dòng dữ liệu mẫu cho mỗi bảng và README hướng dẫn chạy"
+          ],
+          "evidence": "Repo gồm ERD, schema.sql, seed.sql, queries.sql và file dashboard."
+        }
+      ],
+      "milestone": "Thành thạo Excel nâng cao và SQL cơ bản, vẽ được BPMN/ERD cho một doanh nghiệp nhỏ và giải thích được mối liên hệ giữa quy trình – dữ liệu – hệ thống.",
+      "checklist": [
+        "Tôi xử lý được dữ liệu bẩn bằng Power Query và viết công thức Excel nâng cao",
+        "Tôi viết được 15+ truy vấn SQL có JOIN và GROUP BY",
+        "Tôi vẽ được BPMN as-is/to-be cho một quy trình thực tế",
+        "Tôi giải thích được API là gì và dữ liệu đi qua hệ thống như thế nào",
+        "Tôi có 2 dự án nền tảng với tài liệu và slide trình bày"
+      ]
+    },
+    {
+      "id": "httt-gd2",
+      "order": 2,
+      "title": "Giai đoạn 2 · Phân tích yêu cầu, mô hình hóa hệ thống và BI",
+      "level": "Cốt lõi",
+      "monthRange": "Tháng 7 - 15",
+      "startMonth": 7,
+      "endMonth": 15,
+      "weeks": 36,
+      "goal": "Thành thạo quy trình phân tích nghiệp vụ từ phỏng vấn stakeholder đến đặc tả, mô hình hóa hệ thống và dashboard BI; xây 2 case study có thể dùng khi phỏng vấn BA/BI.",
+      "skills": [
+        "Thu thập yêu cầu và phỏng vấn stakeholder",
+        "User story, acceptance criteria và backlog",
+        "UML và BPMN nâng cao",
+        "Thiết kế cơ sở dữ liệu và data dictionary",
+        "Viết SRS, test scenario và UAT",
+        "SQL nâng cao cho phân tích",
+        "Power BI/Tableau",
+        "Agile/Scrum"
+      ],
+      "lessons": [
+        {
+          "id": "httt-l08",
+          "name": "Thu thập yêu cầu và phỏng vấn stakeholder",
+          "details": "Kỹ thuật elicitation: phỏng vấn, workshop, khảo sát, observation, document analysis; xây stakeholder map, phân loại yêu cầu và xử lý mâu thuẫn.",
+          "basic": false
+        },
+        {
+          "id": "httt-l09",
+          "name": "User story, acceptance criteria và quản lý backlog",
+          "details": "INVEST, Given-When-Then, story mapping, epic/feature/story, ưu tiên theo giá trị-rủi ro, definition of ready/done và theo dõi trong Jira/Trello.",
+          "basic": false
+        },
+        {
+          "id": "httt-l10",
+          "name": "Mô hình hóa hệ thống với UML",
+          "details": "Use case diagram, use case description, activity diagram, sequence diagram, class diagram và state machine cơ bản; ánh xạ yêu cầu sang mô hình.",
+          "basic": false
+        },
+        {
+          "id": "httt-l11",
+          "name": "BPMN nâng cao và phân tích quy trình",
+          "details": "Pool/lane, gateway, event, subprocess, boundary event; phân tích điểm nghẽn, đo lường thời gian/chất lượng và thiết kế quy trình to-be.",
+          "basic": false
+        },
+        {
+          "id": "httt-l12",
+          "name": "Thiết kế cơ sở dữ liệu và data dictionary",
+          "details": "ERD nâng cao, khóa tự nhiên/surrogate, quan hệ nhiều-nhiều, chuẩn hóa, trường dữ liệu, ràng buộc, lịch sử thay đổi và quy tắc nghiệp vụ.",
+          "basic": false
+        },
+        {
+          "id": "httt-l13",
+          "name": "Viết SRS, test scenario và hỗ trợ UAT",
+          "details": "Cấu trúc SRS, yêu cầu chức năng/phi chức năng, traceability matrix, test scenario, dữ liệu UAT, quy trình ghi nhận lỗi và biên bản nghiệm thu.",
+          "basic": false
+        },
+        {
+          "id": "httt-l14",
+          "name": "SQL nâng cao cho phân tích nghiệp vụ",
+          "details": "CTE, window function, cohort, funnel, tính KPI, pivot dữ liệu, kiểm tra chất lượng dữ liệu và viết truy vấn dễ đọc cho người khác.",
+          "basic": false
+        },
+        {
+          "id": "httt-l15",
+          "name": "Power BI hoặc Tableau và kể chuyện bằng dữ liệu",
+          "details": "Kết nối dữ liệu, data model, quan hệ, measure/DAX cơ bản, thiết kế dashboard theo vai trò người xem, chọn biểu đồ và viết insight hành động.",
+          "basic": false
+        },
+        {
+          "id": "httt-l16",
+          "name": "Agile/Scrum trong dự án hệ thống thông tin",
+          "details": "Vai trò Product Owner/Scrum Master/Dev team, sprint planning, review, retrospective, quản lý backlog và phối hợp với đội phát triển.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Bộ hồ sơ phân tích hệ thống cho một ứng dụng",
+          "description": "Chọn một bài toán như đặt lịch khám, quản lý khóa học, quản lý kho cho cửa hàng nhỏ hoặc cổng yêu cầu nội bộ; đóng vai BA từ phỏng vấn đến đặc tả và prototype.",
+          "acceptanceCriteria": [
+            "Có vision/scope, stakeholder map và biên bản phỏng vấn ít nhất 2 stakeholder",
+            "Có BPMN as-is/to-be, use case diagram + ít nhất 5 use case description",
+            "Có tối thiểu 15 user story với acceptance criteria và ma trận truy vết",
+            "Có ERD, data dictionary và SRS đầy đủ phần chức năng/phi chức năng",
+            "Có wireframe/prototype Figma cho 3-4 màn hình chính và 10 test scenario UAT"
+          ],
+          "evidence": "Bộ tài liệu PDF/Notion, sơ đồ, file SRS, link prototype và slide bảo vệ 10 phút."
+        },
+        {
+          "name": "Dashboard BI từ dữ liệu bán hàng",
+          "description": "Dùng bộ dữ liệu bán hàng (tự tạo hoặc công khai) để xây dashboard 2-3 trang cho quản lý: doanh thu, lợi nhuận, khách hàng, tồn kho và xu hướng.",
+          "acceptanceCriteria": [
+            "Có data model rõ ràng với bảng fact/dimension hoặc mô hình phù hợp",
+            "Có ít nhất 8 measure và 3 trang dashboard có mục tiêu cụ thể",
+            "Có 3-5 insight kèm khuyến nghị hành động",
+            "Có tài liệu định nghĩa KPI và hướng dẫn cập nhật dữ liệu"
+          ],
+          "evidence": "File .pbix/.twbx hoặc link dashboard, ảnh chụp, video demo 3 phút và tài liệu KPI."
+        }
+      ],
+      "milestone": "Có bộ hồ sơ BA hoàn chỉnh và 1 dashboard BI có insight; trả lời được câu hỏi về quy trình, yêu cầu, dữ liệu và cách đo lường thành công của một hệ thống.",
+      "checklist": [
+        "Tôi dẫn được một buổi phỏng vấn yêu cầu và ghi biên bản rõ ràng",
+        "Tôi viết được user story đạt INVEST kèm acceptance criteria kiểm thử được",
+        "Tôi vẽ thành thạo BPMN, use case và ERD cho một hệ thống vừa",
+        "Tôi xây được dashboard BI có data model và measure thay vì chỉ kéo thả",
+        "Tôi có 2 case study có thể trình bày trong 10 phút mỗi case"
+      ]
+    },
+    {
+      "id": "httt-gd3",
+      "order": 3,
+      "title": "Giai đoạn 3 · Hệ thống doanh nghiệp, quản lý dự án và chuyên sâu",
+      "level": "Nâng cao",
+      "monthRange": "Tháng 16 - 27",
+      "startMonth": 16,
+      "endMonth": 27,
+      "weeks": 48,
+      "goal": "Chọn hướng chuyên sâu (BA/System Analyst, ERP/CRM Consultant, BI/Data Analyst, IT Project/Product hoặc IT Governance), làm dự án mô phỏng triển khai thật và có trải nghiệm thực tập/dự án doanh nghiệp.",
+      "skills": [
+        "Nghiệp vụ ERP/CRM và cấu hình cơ bản",
+        "Tích hợp hệ thống và quản trị dữ liệu chủ",
+        "Quản lý dự án CNTT",
+        "Quản lý thay đổi, đào tạo và UAT",
+        "BI nâng cao và quản trị dữ liệu",
+        "ITIL 4/COBIT nhập môn và tuân thủ",
+        "Business case, ROI và tư duy sản phẩm"
+      ],
+      "lessons": [
+        {
+          "id": "httt-l17",
+          "name": "ERP tổng quan và các module chính",
+          "details": "Kiến trúc ERP, các module Financials, Procurement, Sales, Inventory, Production, HR; luồng chứng từ và dữ liệu giữa các module; lợi ích và rủi ro khi triển khai.",
+          "basic": false
+        },
+        {
+          "id": "httt-l18",
+          "name": "Chuyên sâu một nền tảng ERP/CRM",
+          "details": "Chọn SAP S/4HANA, Microsoft Dynamics 365, Salesforce, Oracle NetSuite hoặc Odoo; học nghiệp vụ – cấu hình – báo cáo trên môi trường sandbox/trial và làm quen thuật ngữ tuyển dụng.",
+          "basic": false
+        },
+        {
+          "id": "httt-l19",
+          "name": "Tích hợp hệ thống, API và dữ liệu chủ",
+          "details": "REST/SOAP API, webhook, middleware, ESB, master data management, ánh xạ dữ liệu giữa ERP–CRM–POS–website và xử lý lỗi đồng bộ.",
+          "basic": false
+        },
+        {
+          "id": "httt-l20",
+          "name": "Quản lý dự án CNTT",
+          "details": "Khởi tạo dự án, WBS, ước lượng, lịch trình, ngân sách, ma trận RACI, quản lý rủi ro, chất lượng, nhà cung cấp và báo cáo stakeholder.",
+          "basic": false
+        },
+        {
+          "id": "httt-l21",
+          "name": "Quản lý thay đổi, đào tạo người dùng và go-live",
+          "details": "Phân tích tác động stakeholder, kế hoạch truyền thông, tài liệu đào tạo, chiến lược chuyển đổi dữ liệu, cut-over, hypercare và cải tiến sau go-live.",
+          "basic": false
+        },
+        {
+          "id": "httt-l22",
+          "name": "BI nâng cao, quản trị dữ liệu và KPI điều hành",
+          "details": "Data warehouse/lakehouse khái niệm, star schema, chất lượng dữ liệu, data catalog, dashboard điều hành, KPI tree và cảnh báo bất thường.",
+          "basic": false
+        },
+        {
+          "id": "httt-l23",
+          "name": "ITIL 4, COBIT và kiểm toán hệ thống thông tin nhập môn",
+          "details": "Quản lý dịch vụ IT (incident, problem, change, service level), quản trị CNTT theo COBIT, kiểm soát nội bộ, rủi ro CNTT và vai trò của kiểm toán hệ thống.",
+          "basic": false
+        },
+        {
+          "id": "httt-l24",
+          "name": "Bảo mật thông tin và tuân thủ bảo vệ dữ liệu cá nhân",
+          "details": "Phân loại dữ liệu, kiểm soát truy cập, nguyên tắc tối thiểu, quyền riêng tư, quy định bảo vệ dữ liệu cá nhân hiện hành tại Việt Nam, GDPR nếu làm thị trường EU và trách nhiệm khi có sự cố.",
+          "basic": false
+        },
+        {
+          "id": "httt-l25",
+          "name": "Business case, ROI và tư duy sản phẩm",
+          "details": "Xác định vấn đề kinh doanh, lợi ích định lượng/định tính, chi phí sở hữu (TCO), ROI, ưu tiên tính năng và đo lường giá trị sau triển khai.",
+          "basic": false
+        },
+        {
+          "id": "httt-l26",
+          "name": "Luyện phỏng vấn và case study theo hướng chuyên sâu",
+          "details": "BA: phân tích yêu cầu, viết user story, xử lý stakeholder khó. BI: SQL + dashboard + insight. ERP: quy trình và tình huống triển khai. PM: kế hoạch, rủi ro, tiến độ.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Triển khai ERP/CRM giả lập",
+          "description": "Chọn một doanh nghiệp giả lập (bán lẻ, phân phối, sản xuất nhỏ) và thực hiện dự án triển khai một module ERP/CRM trên sandbox: bán hàng, mua hàng, kho, kế toán hoặc quản lý khách hàng.",
+          "acceptanceCriteria": [
+            "Có khảo sát hiện trạng, sơ đồ quy trình as-is/to-be và gap analysis",
+            "Có cấu hình/demo trên sandbox với dữ liệu mẫu và ít nhất 2 vai trò người dùng",
+            "Có bộ test scenario UAT, biên bản nghiệm thu giả lập và tài liệu đào tạo người dùng",
+            "Có kế hoạch triển khai, rủi ro, chi phí ước tính và báo cáo ROI đơn giản",
+            "Có bản đặc tả tích hợp API giữa hệ ERP/CRM với một hệ thống khác (website/POS/ERP khác)"
+          ],
+          "evidence": "Bộ tài liệu dự án, ảnh/video demo sandbox, file UAT, slide báo cáo và bản đặc tả tích hợp."
+        },
+        {
+          "name": "Dự án phân tích dữ liệu và báo cáo điều hành",
+          "description": "Xây một báo cáo BI nâng cao cho doanh nghiệp mô phỏng, kết nối dữ liệu từ nhiều nguồn (CSV, SQL) và đưa ra khuyến nghị cho lãnh đạo.",
+          "acceptanceCriteria": [
+            "Có ít nhất 2 nguồn dữ liệu và quy trình làm sạch/kiểm tra chất lượng rõ ràng",
+            "Có data model, 10+ measure và 3 trang dashboard theo vai trò",
+            "Có phân tích 3-5 vấn đề kinh doanh với quyết định đề xuất cụ thể",
+            "Có tài liệu quản trị dữ liệu: định nghĩa KPI, nguồn dữ liệu, quyền truy cập"
+          ],
+          "evidence": "Repo/file BI, tài liệu KPI, video demo 3 phút và báo cáo khuyến nghị 3-5 trang."
+        },
+        {
+          "name": "Thực tập hoặc dự án tư vấn thực tế 2-3 tháng",
+          "description": "Thực tập tại phòng BA/PMO/ERP/BI của doanh nghiệp hoặc làm dự án tư vấn tình nguyện cho một tổ chức nhỏ (câu lạc bộ, cửa hàng, tổ chức phi lợi nhuận).",
+          "acceptanceCriteria": [
+            "Có ít nhất 2 đầu ra được nghiệm thu: tài liệu quy trình, báo cáo, dashboard hoặc biên bản UAT",
+            "Có thư xác nhận/đánh giá từ mentor hoặc quản lý",
+            "Ghi lại 3 bài học về giao tiếp stakeholder, quản lý kỳ vọng và chất lượng tài liệu",
+            "Không tiết lộ dữ liệu nhạy cảm của doanh nghiệp trong portfolio"
+          ],
+          "evidence": "Thư xác nhận, sản phẩm bàn giao đã ẩn danh, nhật ký công việc và đánh giá từ mentor."
+        }
+      ],
+      "milestone": "Có 1 dự án ERP/CRM hoặc BI nâng cao và 1 trải nghiệm thực tế; chọn được hướng chuyên sâu; bắt đầu ứng tuyển thực tập/fresher từ tháng 22-24.",
+      "checklist": [
+        "Tôi đã chọn hướng chính: BA, ERP/CRM, BI, PM/PO hoặc Governance",
+        "Tôi có ít nhất 1 dự án mô phỏng triển khai thật với tài liệu và demo",
+        "Tôi hiểu luồng dữ liệu và chứng từ của ít nhất 2 module ERP/CRM",
+        "Tôi có trải nghiệm thực tế và biết cách làm việc với stakeholder khó tính",
+        "Tôi trả lời được câu hỏi 'Dự án này mang lại giá trị gì và đo lường thế nào?'"
+      ]
+    },
+    {
+      "id": "httt-gd4",
+      "order": 4,
+      "title": "Giai đoạn 4 · Portfolio, chứng chỉ và chinh phục nhà tuyển dụng",
+      "level": "Sẵn sàng ứng tuyển",
+      "monthRange": "Tháng 28 - 30",
+      "startMonth": 28,
+      "endMonth": 30,
+      "weeks": 12,
+      "goal": "Đóng gói 3 case study nghiệp vụ (BA, ERP/CRM, BI) đã ẩn danh, hoàn thiện 1-2 chứng chỉ phù hợp hướng đi, luyện case interview và thực hiện chiến dịch ứng tuyển có theo dõi.",
+      "skills": [
+        "Portfolio tài liệu và case study",
+        "Phỏng vấn case study BA/ERP/BI",
+        "Chứng chỉ trọng tâm theo hướng",
+        "CV, LinkedIn và thương hiệu cá nhân",
+        "Chiến dịch ứng tuyển và đàm phán offer"
+      ],
+      "lessons": [
+        {
+          "id": "httt-l27",
+          "name": "Portfolio tư vấn nghiệp vụ",
+          "details": "Chọn 3 case study: một dự án BA (quy trình + yêu cầu), một dự án ERP/CRM hoặc PM, một dự án BI. Ẩn danh dữ liệu doanh nghiệp; nhấn mạnh vai trò, quyết định và kết quả.",
+          "basic": false
+        },
+        {
+          "id": "httt-l28",
+          "name": "Chứng chỉ trọng tâm",
+          "details": "BA: IIBA ECBA. BI: PL-300. ERP/CRM: chứng chỉ nền tảng của nền tảng bạn chọn (SAP TS410, Dynamics MB-910/MB-920, Salesforce Administrator). PM/Agile: CAPM, PSM I. Dịch vụ IT: ITIL 4 Foundation. Chọn tối đa 2 chứng chỉ.",
+          "basic": false
+        },
+        {
+          "id": "httt-l29",
+          "name": "Luyện phỏng vấn case study và câu hỏi tình huống",
+          "details": "Bài tập: phân tích một quy trình, viết user story, xử lý stakeholder đổi yêu cầu, thiết kế dashboard, viết SQL, lập kế hoạch dự án; trả lời câu hỏi hành vi theo STAR.",
+          "basic": false
+        },
+        {
+          "id": "httt-l30",
+          "name": "CV, LinkedIn và thương hiệu cá nhân",
+          "details": "CV 1 trang theo hướng ứng tuyển, từ khóa ATS, kết quả định lượng; LinkedIn đồng bộ; viết 2-3 bài chia sẻ ngắn về quy trình/dữ liệu để thể hiện tư duy.",
+          "basic": false
+        },
+        {
+          "id": "httt-l31",
+          "name": "Chiến dịch ứng tuyển và đàm phán offer",
+          "details": "Nhắm 30-50 vị trí phù hợp, phân tầng ưu tiên, xin referral, chuẩn bị câu hỏi cho nhà tuyển dụng, so sánh offer và đàm phán lương/learning path một cách chuyên nghiệp.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Portfolio HTTT gồm 3 case study",
+          "description": "Trang portfolio/Notion gọn gàng với 3 case study: BA (quy trình + đặc tả), ERP/CRM hoặc PM (kế hoạch triển khai + demo), BI (dashboard + khuyến nghị); kèm bản tóm tắt tiếng Anh cho mỗi case.",
+          "acceptanceCriteria": [
+            "Mỗi case study có bối cảnh, vai trò, phương pháp, đầu ra và kết quả/giá trị",
+            "Tài liệu đã ẩn danh thông tin nhạy cảm, không vi phạm NDA",
+            "Có ít nhất 2 file demo/ảnh chụp (sơ đồ, dashboard, sandbox) dễ xem",
+            "Mỗi case trình bày được trong 5-7 phút bằng cả tiếng Việt và tiếng Anh"
+          ],
+          "evidence": "Link portfolio/Notion, 3 case study PDF, CV đồng bộ và video demo nếu có."
+        },
+        {
+          "name": "Chiến dịch ứng tuyển và mock interview",
+          "description": "Nộp 30-50 vị trí BA/System Analyst/ERP/CRM/BI/PM Coordinator phù hợp; thực hiện ít nhất 4 buổi mock gồm case study, câu hỏi nghiệp vụ, SQL/BI và hành vi.",
+          "acceptanceCriteria": [
+            "Tối thiểu 30 đơn ứng tuyển được theo dõi trong bảng pipeline",
+            "Có ít nhất 4 buổi mock với ghi chú cải thiện cụ thể",
+            "Hoàn thành ít nhất 2 bài case study/take-home và nhận phản hồi",
+            "Nhận ít nhất 1 offer thực tập/fresher hoặc 2 phản hồi tích cực từ vòng chuyên môn"
+          ],
+          "evidence": "Bảng pipeline, biên bản mock, bài case study đã nộp và offer/phản hồi."
+        }
+      ],
+      "milestone": "Portfolio 3 case study và CV sẵn sàng; hoàn thành 1-2 chứng chỉ phù hợp hướng đi; vượt qua ít nhất 1 vòng phỏng vấn chuyên môn hoặc nhận offer thực tập/fresher.",
+      "checklist": [
+        "Tôi có 3 case study khác nhau với minh chứng đầu ra rõ ràng",
+        "Tôi làm được một bài case study yêu cầu/quy trình trong 60-90 phút",
+        "Tôi viết được SQL và đọc dashboard ở mức đủ dùng cho hướng BI/BA",
+        "Tôi có 1-2 chứng chỉ phù hợp hoặc đang hoàn thiện đúng kế hoạch",
+        "Tôi đã nộp tối thiểu 30 đơn và có kế hoạch cải thiện từ phản hồi"
+      ]
+    }
+  ],
+  "certifications": {
+    "note": "HTTT là ngành mà chứng chỉ nghề nghiệp có giá trị rõ rệt, vì chúng giúp chuẩn hóa kiến thức và tăng độ tin cậy khi bạn chưa có nhiều kinh nghiệm. Tuy nhiên, thứ tự ưu tiên vẫn là: bằng đại học + portfolio tài liệu/dự án + kỹ năng SQL/BI/giao tiếp. Chọn chứng chỉ theo hướng đi: BA → ECBA; BI → PL-300; PM/Agile → CAPM/PSM I; ERP/CRM → chứng chỉ nền tảng của nền tảng mục tiêu; IT Service/Governance → ITIL 4 Foundation, sau đó CISA/COBIT khi đã đi làm.",
+    "degrees": [
+      {
+        "name": "Bằng Cử nhân/Kỹ sư Hệ thống thông tin (hoặc CNTT, Thương mại điện tử, Hệ thống thông tin quản lý)",
+        "level": "Đại học",
+        "priority": "Nền tảng ưu tiên hàng đầu",
+        "when": "Tốt nghiệp đại học",
+        "why": "Là điều kiện lọc CV phổ biến cho BA, ERP/CRM Consultant, BI Analyst và các chương trình fresher tại ngân hàng, tập đoàn, công ty tư vấn. Bằng HTTT cũng chứng minh bạn có nền tảng kết hợp nghiệp vụ và công nghệ.",
+        "advice": "Nếu học Quản trị kinh doanh/Kế toán/Tài chính, hãy bù SQL, BI, mô hình hóa quy trình và một chứng chỉ BA/BI để cạnh tranh. Nếu học HTTT, đừng bỏ qua thực hành SQL, Power BI và dự án triển khai giả lập — đây là phần nhà tuyển dụng kiểm tra nhiều nhất."
+      },
+      {
+        "name": "Thạc sĩ Hệ thống thông tin quản lý (MIS), Quản trị công nghệ, Phân tích kinh doanh hoặc MBA",
+        "level": "Sau đại học",
+        "priority": "Nâng cao, tùy chọn",
+        "when": "Sau 1-3 năm đi làm hoặc khi hướng tới tư vấn/quản lý",
+        "why": "Có lợi cho các vị trí Senior BA, ERP/CRM Consultant, IT Manager, Product Manager, chuyên gia chuyển đổi số hoặc làm việc tại công ty tư vấn quốc tế.",
+        "advice": "Không cần cho fresher. Nên đi làm trước để biết mình cần nâng cao nghiệp vụ, công nghệ hay quản trị; chọn chương trình có dự án doanh nghiệp thật và ưu tiên học bổng/học vừa làm."
+      },
+      {
+        "name": "Thạc sĩ Kế toán/Kiểm toán/Tài chính (nếu theo hướng kiểm toán hệ thống thông tin)",
+        "level": "Sau đại học",
+        "priority": "Tùy chọn cho hướng IT Audit",
+        "when": "Sau 1-2 năm làm kiểm toán/IT audit hoặc học song song nếu có nền tảng kế toán",
+        "why": "Kiểm toán hệ thống thông tin cần hiểu cả kiểm soát tài chính/kế toán lẫn hệ thống CNTT; bằng thạc sĩ chuyên ngành giúp tăng uy tín và đáp ứng yêu cầu một số vị trí chuyên gia.",
+        "advice": "Không cần nếu bạn theo BA/BI/ERP. Nếu theo IT Audit, CISA và kinh nghiệm thực tế quan trọng hơn; bằng thạc sĩ là chất xúc tác lâu dài."
+      }
+    ],
+    "recommended": [
+      {
+        "id": "iiba-ecba",
+        "name": "IIBA Entry Certificate in Business Analysis (ECBA)",
+        "provider": "International Institute of Business Analysis (IIBA)",
+        "priority": "Ưu tiên cho BA/System Analyst",
+        "suggestedWhen": "Tháng 12 - 20",
+        "why": "Chứng chỉ nhập môn được công nhận quốc tế cho Business Analyst: kiến thức BABOK, tư duy phân tích, thu thập yêu cầu và quản lý stakeholder. Rất phù hợp với sinh viên HTTT chưa có nhiều kinh nghiệm.",
+        "note": "Cần đáp ứng giờ phát triển nghề nghiệp theo quy định của IIBA trước khi thi và duy trì chứng chỉ theo chu kỳ. Sau khi đi làm 3-5 năm, có thể nâng lên CCBA hoặc CBAP."
+      },
+      {
+        "id": "pl-300",
+        "name": "Microsoft Certified: Power BI Data Analyst Associate (PL-300)",
+        "provider": "Microsoft",
+        "priority": "Ưu tiên cho BI/Data Analyst",
+        "suggestedWhen": "Tháng 10 - 18",
+        "why": "Chứng chỉ BI được thị trường Việt Nam công nhận rộng rãi: chuẩn bị dữ liệu, data model, DAX, trực quan hóa và quản trị workspace. Rất phù hợp với HTTT vì kết hợp nghiệp vụ và dữ liệu.",
+        "note": "Có thể thay bằng Tableau Desktop Specialist/Certified Data Analyst nếu doanh nghiệp mục tiêu dùng Tableau. Chỉ chọn một hướng công cụ."
+      },
+      {
+        "id": "psm-i-or-pspo-i",
+        "name": "Professional Scrum Master I (PSM I) hoặc Professional Scrum Product Owner I (PSPO I)",
+        "provider": "Scrum.org",
+        "priority": "Nên có",
+        "suggestedWhen": "Tháng 12 - 20",
+        "why": "Thể hiện hiểu biết về Scrum, vai trò Product Owner/Scrum Master, quản lý backlog và làm việc Agile — kỹ năng cốt lõi của BA, PO và điều phối dự án.",
+        "note": "PSM I phù hợp nếu thiên về điều phối/quản lý quy trình; PSPO I phù hợp nếu hướng Product Owner/BA. Có thể thay bằng CSM/CSPO nếu doanh nghiệp ưu tiên Scrum Alliance. Kinh nghiệm thực tế trong dự án nhóm quan trọng hơn chứng chỉ."
+      },
+      {
+        "id": "pmi-capm",
+        "name": "Certified Associate in Project Management (CAPM)",
+        "provider": "Project Management Institute (PMI)",
+        "priority": "Nên có cho hướng quản lý dự án",
+        "suggestedWhen": "Tháng 18 - 27",
+        "why": "Chứng chỉ nhập môn cho người mới bước vào quản lý dự án: thuật ngữ, công cụ, quy trình và tư duy quản trị dự án theo chuẩn PMI. Hữu ích cho IT Project Coordinator/PMO.",
+        "note": "CAPM dành cho người chưa đủ kinh nghiệm điều hành dự án; PMP yêu cầu kinh nghiệm thực tế (với bằng đại học thường cần 36 tháng kinh nghiệm dự án và 35 giờ đào tạo) nên không phù hợp với sinh viên mới ra trường. Kiểm tra điều kiện hiện hành trên website PMI."
+      },
+      {
+        "id": "itil-4-foundation",
+        "name": "ITIL 4 Foundation",
+        "provider": "PeopleCert / Axelos",
+        "priority": "Nên có cho IT Service Management/Consulting",
+        "suggestedWhen": "Tháng 15 - 24",
+        "why": "Hiểu khung quản lý dịch vụ IT: service value chain, incident, problem, change, service level và cải tiến liên tục. Hữu ích khi làm việc với đội vận hành, triển khai hệ thống doanh nghiệp hoặc IT Governance.",
+        "note": "Không bắt buộc cho BA/BI thuần túy, nhưng là điểm cộng ở doanh nghiệp lớn, ngân hàng, công ty tư vấn và vị trí IT Support/Service Manager. Học sau khi đã hiểu vận hành hệ thống thực tế."
+      },
+      {
+        "id": "erp-crm-foundation",
+        "name": "SAP Certified Associate - Business Process Integration with SAP S/4HANA (TS410) hoặc Microsoft Dynamics 365 Fundamentals (MB-910/MB-920) hoặc Salesforce Certified Administrator",
+        "provider": "SAP / Microsoft / Salesforce (chọn theo nền tảng mục tiêu)",
+        "priority": "Ưu tiên nếu theo ERP/CRM",
+        "suggestedWhen": "Tháng 18 - 27",
+        "why": "Chứng minh bạn hiểu nền tảng và nghiệp vụ của hệ thống ERP/CRM mà doanh nghiệp đang dùng — lợi thế trực tiếp khi ứng tuyển Functional Consultant, ERP Support hoặc CRM Associate.",
+        "note": "Chọn đúng nền tảng theo thị trường mục tiêu và thực tập: SAP phổ biến ở doanh nghiệp sản xuất/lớn; Dynamics 365 mạnh trong hệ sinh thái Microsoft; Salesforce phổ biến cho CRM/quản lý khách hàng. Không nên học nhiều nền tảng cùng lúc; ưu tiên có dự án sandbox kèm theo."
+      },
+      {
+        "id": "pmi-pba-or-iiba-ccba",
+        "name": "PMI Professional in Business Analysis (PMI-PBA) hoặc IIBA Certification of Capability in Business Analysis (CCBA)",
+        "provider": "PMI hoặc IIBA",
+        "priority": "Nâng cao, tùy chọn",
+        "suggestedWhen": "Sau 3-5 năm kinh nghiệm BA (thường từ tháng 36 trở đi)",
+        "why": "Chứng chỉ cấp cao cho BA có kinh nghiệm, thể hiện năng lực quản lý yêu cầu, stakeholder và thay đổi ở dự án phức tạp; hữu ích cho Lead BA/Senior BA.",
+        "note": "Yêu cầu kinh nghiệm thực tế theo quy định của tổ chức cấp. Không phù hợp với sinh viên mới ra trường; hãy tích lũy dự án và ECBA trước."
+      },
+      {
+        "id": "isaca-cisa",
+        "name": "ISACA Certified Information Systems Auditor (CISA)",
+        "provider": "ISACA",
+        "priority": "Nâng cao cho IT Audit/Governance",
+        "suggestedWhen": "Sau khi đi làm 1-3 năm, hướng tới tháng 24 - 36+",
+        "why": "Chứng chỉ hàng đầu cho kiểm toán hệ thống thông tin, kiểm soát nội bộ, quản trị rủi ro và tuân thủ; mở đường cho IT Auditor, IT Risk & Control, Consulting.",
+        "note": "Có thể thi sau khi đủ điều kiện, nhưng để được cấp chứng chỉ CISA cần đáp ứng yêu cầu kinh nghiệm làm việc liên quan (thường 5 năm, có thể được giảm trừ một phần cho học vấn/kinh nghiệm khác theo quy định ISACA). Chỉ theo đuổi nếu bạn thực sự muốn làm IT Audit/Governance."
+      }
+    ],
+    "english": [
+      {
+        "name": "TOEIC hoặc IELTS",
+        "target": "TOEIC 700+ hoặc IELTS 6.0-6.5+ khi tốt nghiệp; TOEIC 800+ / IELTS 7.0 nếu nhắm công ty tư vấn quốc tế, ERP/CRM đa quốc gia hoặc onsite",
+        "when": "Học từ tháng 1, thi thử từ tháng 12-15, thi chính thức trước khi ứng tuyển 3-6 tháng",
+        "why": "Tài liệu ERP/CRM/BA phần lớn bằng tiếng Anh; doanh nghiệp đa quốc gia, công ty tư vấn và khách hàng nước ngoài yêu cầu giao tiếp, viết tài liệu và họp bằng tiếng Anh."
+      },
+      {
+        "name": "Ngoại ngữ 2 cho thị trường đặc thù",
+        "target": "Nhật: JLPT N3-N2 (lợi thế lớn cho BrSE/ERP consultant tại doanh nghiệp Nhật); Hàn: TOPIK 4+; Trung: HSK 4-5 nếu làm dự án Trung Quốc",
+        "when": "Bắt đầu từ tháng 15-18 nếu xác định thị trường",
+        "why": "Nhiều dự án ERP/CRM và chuyển đổi số tại Việt Nam đến từ khách hàng Nhật, Hàn hoặc các tập đoàn đa quốc gia; ngoại ngữ 2 tạo lợi thế rõ rệt cho BA/ERP consultant."
+      }
+    ],
+    "suggestedSequence": [
+      "Tháng 10 - 18: Microsoft PL-300 (nếu hướng BI/Data) song song với xây dashboard portfolio",
+      "Tháng 12 - 20: IIBA ECBA (nếu hướng BA/System Analyst) hoặc PSM I/PSPO I (nếu hướng Agile/Product)",
+      "Tháng 15 - 24: ITIL 4 Foundation (nếu hướng dịch vụ IT/ERP vận hành) hoặc bắt đầu học chứng chỉ ERP/CRM nền tảng",
+      "Tháng 18 - 27: CAPM (nếu hướng PM/PMO) hoặc chứng chỉ ERP/CRM chuyên sâu (TS410, Dynamics, Salesforce Admin)",
+      "Tháng 20 - 24: Thi tiếng Anh (TOEIC/IELTS) nếu chưa có",
+      "Sau 3-5 năm: CCBA/CBAP, PMI-PBA, PMP, CISA hoặc chứng chỉ ERP/CRM cấp cao khi đã đủ kinh nghiệm",
+      "Không khuyến khích: thi PMP/CISA khi chưa đủ kinh nghiệm; học nhiều nền tảng ERP/CRM cùng lúc; lấy chứng chỉ chỉ để 'cho đẹp CV' mà không có dự án minh họa"
+    ]
+  },
+  "portfolio": {
+    "goal": "Chứng minh bạn có thể hiểu vấn đề kinh doanh, mô hình hóa quy trình và yêu cầu, làm việc với dữ liệu và đề xuất giải pháp công nghệ có giá trị — không chỉ kể lại kiến thức trong sách.",
+    "mustHave": [
+      "1 bộ hồ sơ BA hoàn chỉnh: stakeholder map, BPMN as-is/to-be, use case/user story, SRS, ERD và prototype",
+      "1 case study ERP/CRM hoặc PM: kế hoạch triển khai, gap analysis, UAT test scenario, tài liệu đào tạo và demo sandbox",
+      "1 dashboard BI có data model, KPI, insight và khuyến nghị hành động",
+      "Bản tóm tắt 5-7 phút cho mỗi case study, có phiên bản tiếng Việt và tiếng Anh",
+      "Minh chứng thực tập/dự án tư vấn: thư xác nhận, sản phẩm bàn giao ẩn danh và đánh giá từ mentor"
+    ],
+    "projectIdeas": [
+      "Hệ thống đặt lịch dịch vụ cho phòng khám/nha khoa: phân tích quy trình, yêu cầu, ERD, prototype và dashboard theo dõi công suất",
+      "Triển khai module quản lý kho – bán hàng cho cửa hàng bán lẻ trên Odoo/Dynamics/SAP sandbox kèm UAT và tài liệu đào tạo",
+      "Cổng tiếp nhận yêu cầu nội bộ cho trường học/câu lạc bộ: BPMN, user story, SRS và dashboard theo dõi SLA",
+      "Dashboard điều hành doanh thu – tồn kho – khách hàng cho doanh nghiệp mô phỏng, kèm phân tích chất lượng dữ liệu",
+      "Bản đặc tả tích hợp API giữa CRM và ERP cho luồng khách hàng – đơn hàng – hóa đơn",
+      "Kế hoạch chuyển đổi số cho một doanh nghiệp nhỏ: đánh giá hiện trạng, lộ trình, ROI và quản lý rủi ro"
+    ],
+    "channels": [
+      "Notion/website portfolio với 3 case study được trình bày chuyên nghiệp",
+      "GitHub (cho SQL, dashboard project, tài liệu dạng Markdown)",
+      "LinkedIn với phần dự án, chứng chỉ và bài chia sẻ ngắn về quy trình/dữ liệu",
+      "CV PDF 1 trang đồng bộ với portfolio; bản tiếng Anh nếu ứng tuyển công ty đa quốc gia"
+    ]
+  },
+  "jobReadiness": {
+    "entryRoles": [
+      "Thực tập sinh / Fresher Business Analyst, System Analyst",
+      "Junior Functional Consultant (ERP/CRM), ERP Support Analyst",
+      "BI Analyst / Reporting Analyst / Data Analyst",
+      "IT Project Coordinator / PMO Assistant",
+      "IT Service Management Analyst / IT Compliance Analyst (nếu có ITIL/COBIT)"
+    ],
+    "technicalInterview": [
+      "Case study phân tích nghiệp vụ: nhận một quy trình và chỉ ra vấn đề, đề xuất quy trình to-be, viết user story/acceptance criteria",
+      "Câu hỏi mô hình hóa: BPMN, use case, ERD, phân biệt yêu cầu chức năng và phi chức năng",
+      "SQL: JOIN, GROUP BY, CTE, window function cơ bản; đôi khi có bài kiểm tra trực tiếp",
+      "Excel/Power BI: xử lý dữ liệu, Pivot, measure/DAX, thiết kế dashboard; có thể yêu cầu phân tích một biểu đồ",
+      "Case BI: chọn KPI, đọc dashboard, phát hiện bất thường và đề xuất hành động",
+      "ERP/CRM: câu hỏi về quy trình bán hàng/mua hàng/kho/kế toán, khái niệm master data, UAT, go-live, xử lý thay đổi yêu cầu",
+      "Quản lý dự án: lập kế hoạch, ước lượng, rủi ro, xử lý trễ tiến độ, stakeholder khó tính",
+      "Bài test take-home: phân tích yêu cầu, thiết kế dashboard hoặc viết tài liệu trong 1-3 ngày"
+    ],
+    "behavioralInterview": [
+      "Kể về lần bạn phải làm việc với stakeholder có yêu cầu mâu thuẫn hoặc thay đổi liên tục",
+      "Mô tả một quy trình bạn đã phân tích/cải tiến; kết quả đo lường được là gì?",
+      "Kể về lần bạn phát hiện dữ liệu hoặc yêu cầu sai và cách bạn xử lý",
+      "Bạn giải thích một khái niệm kỹ thuật phức tạp cho người không chuyên như thế nào?",
+      "Kể về một dự án nhóm bạn từng tham gia; vai trò của bạn và bài học về giao tiếp"
+    ],
+    "cvTips": [
+      "Ghi rõ hướng ứng tuyển (BA, ERP/CRM, BI, PM) và nhóm kỹ năng chính ngay đầu CV",
+      "Mỗi dự án viết theo cấu trúc: bối cảnh → vai trò → phương pháp → đầu ra → kết quả/giá trị",
+      "Với BA/ERP, nhấn mạnh tài liệu, quy trình, stakeholder, UAT; với BI, nhấn mạnh SQL, data model, KPI, insight",
+      "Ghi rõ công cụ bạn dùng thật: SQL, Power BI, Jira, Figma, draw.io, SAP/Dynamics/Salesforce sandbox...",
+      "Không ghi 'thành thạo tiếng Anh' nếu chưa thể viết email/họp cơ bản; đính kèm chứng chỉ nếu có"
+    ],
+    "whereToApply": [
+      "Công ty tư vấn triển khai ERP/CRM, đối tác SAP/Oracle/Microsoft/Salesforce và công ty chuyển đổi số",
+      "Ngân hàng, bảo hiểm, bán lẻ, sản xuất, logistics, giáo dục và doanh nghiệp có đội IT nội bộ",
+      "Công ty sản phẩm phần mềm, công ty outsourcing và trung tâm giải pháp doanh nghiệp",
+      "Công ty kiểm toán, tư vấn rủi ro/tuân thủ và dịch vụ IT (nếu theo hướng Governance/Audit)",
+      "LinkedIn, ITviec, TopDev, VietnamWorks, TopCV, website công ty, hội nghị/workshop BA/BI/ERP và giới thiệu nội bộ"
+    ],
+    "checklist": [
+      "Tôi có 3 case study (BA, ERP/CRM hoặc PM, BI) với tài liệu và demo rõ ràng",
+      "Tôi viết được SQL ở mức phân tích và xây được dashboard có insight",
+      "Tôi làm được một case study yêu cầu/quy trình trong 60-90 phút",
+      "Tôi có 1-2 chứng chỉ phù hợp hướng đi (ECBA, PL-300, CAPM, PSM I, ITIL, ERP/CRM nền tảng...)",
+      "Tôi có CV tiếng Việt và tiếng Anh được ít nhất 2 người review",
+      "Tôi đã thực hiện ít nhất 4 buổi mock interview và ghi lại điểm cần cải thiện",
+      "Tôi đã nộp tối thiểu 30 đơn ứng tuyển và theo dõi phản hồi"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Hệ thống thông tin có phải là ngành 'không cần code' không?",
+      "answer": "Không hoàn toàn. Bạn không cần viết code phức tạp như kỹ sư phần mềm, nhưng bắt buộc phải biết SQL, hiểu cơ sở dữ liệu, đọc được tài liệu API và sử dụng thành thạo ít nhất một công cụ BI (Power BI/Tableau). Nếu theo hướng kỹ thuật hơn, bạn vẫn có thể học Python để phân tích dữ liệu hoặc tự động hóa báo cáo. Thiếu nền tảng dữ liệu và logic, bạn sẽ khó làm BA/ERP/BI tốt."
+    },
+    {
+      "question": "Nên bắt đầu với BA, ERP/CRM hay BI?",
+      "answer": "Hãy thử cả ba ở giai đoạn 1-2 qua các dự án nhỏ: một sơ đồ quy trình, một dashboard và một bài đặc tả yêu cầu. Nếu bạn thích trò chuyện, đặt câu hỏi và viết tài liệu → BA. Nếu thích quy trình doanh nghiệp, cấu hình hệ thống và làm việc với khách hàng → ERP/CRM. Nếu thích dữ liệu, SQL, biểu đồ và con số → BI. Đừng chọn theo trend; hãy chọn theo năng lượng bạn có khi làm từng loại việc."
+    },
+    {
+      "question": "Học chứng chỉ ERP/CRM nào để dễ xin việc?",
+      "answer": "Không có câu trả lời chung. Hãy xem 10-15 JD thực tập/fresher ERP/CRM tại nơi bạn muốn làm: doanh nghiệp sản xuất hoặc tập đoàn lớn thường dùng SAP; doanh nghiệp trong hệ sinh thái Microsoft dùng Dynamics 365; công ty bán hàng/B2B dùng Salesforce; doanh nghiệp vừa và nhỏ có thể dùng Odoo/NetSuite. Chứng chỉ nền tảng (SAP TS410, Dynamics MB-910/MB-920, Salesforce Administrator) chỉ có giá trị khi đi kèm dự án sandbox và hiểu quy trình nghiệp vụ."
+    },
+    {
+      "question": "Sinh viên mới ra trường có nên học PMP không?",
+      "answer": "Không nên và thường không đủ điều kiện. PMP yêu cầu kinh nghiệm quản lý dự án thực tế (với bằng đại học thường là 36 tháng trong 8 năm gần nhất và 35 giờ đào tạo). Với sinh viên mới, CAPM là lựa chọn phù hợp hơn nếu muốn học quản lý dự án; PSM I/PSPO I cũng hữu ích và dễ tiếp cận hơn cho môi trường Agile. Hãy dùng 2-3 năm đầu để làm dự án thật, sau đó mới tính PMP."
+    }
+  ]
+}

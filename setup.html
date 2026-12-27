@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thiết lập lộ trình - Studimap</title>
+  <link rel="stylesheet" href="assets/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="setup.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Điều hướng chính">
+      <a href="setup.html" class="brand-logo"><span class="brand-studi">Studi</span><span class="brand-map">map</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Màn hình 1: Onboarding wizard -->
+    <section id="screen-onboarding" class="setup-section" aria-labelledby="wizard-title">
+      <div class="setup-container wizard-container">
+        <div class="wizard-head">
+          <p class="eyebrow"><i class="bi bi-compass" aria-hidden="true"></i> Thiết lập lộ trình</p>
+          <h1 id="wizard-title" class="wizard-title"></h1>
+          <p id="wizard-subtitle" class="wizard-subtitle"></p>
+        </div>
+
+        <div class="wizard-progress">
+          <div class="progress-track" role="progressbar" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1" id="wizard-progress" aria-label="Tiến độ thiết lập">
+            <div class="progress-fill" id="wizard-progress-fill"></div>
+          </div>
+          <div class="wizard-progress-meta">
+            <span id="wizard-progress-label">Bước 1 / 3</span>
+            <span id="wizard-progress-percent">33%</span>
+          </div>
+        </div>
+
+        <div id="wizard-options" class="option-grid" role="group" aria-label="Lựa chọn"></div>
+
+        <div class="wizard-actions">
+          <button type="button" class="btn btn-secondary" id="btn-back">
+            <i class="bi bi-arrow-left" aria-hidden="true"></i> Quay lại
+          </button>
+          <button type="button" class="btn btn-primary" id="btn-next" disabled>
+            <span id="btn-next-text">Tiếp tục</span> <i class="bi bi-arrow-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Màn hình 2: Lộ trình dạng dashboard -->
+    <section id="screen-roadmap" class="setup-section dashboard-section" hidden aria-labelledby="roadmap-title">
+      <div class="dashboard-shell">
+        <div class="dashboard-topbar">
+          <div>
+            <p class="dashboard-kicker"><i class="bi bi-grid-1x2" aria-hidden="true"></i> Lộ trình học tập</p>
+            <h1 id="roadmap-title" class="dashboard-title"></h1>
+          </div>
+          <div class="dashboard-topbar-right">
+            <span id="profile-chip" class="profile-chip"></span>
+            <button type="button" class="btn btn-ghost" id="btn-reset-setup"><i class="bi bi-arrow-repeat" aria-hidden="true"></i> Đổi thiết lập</button>
+          </div>
+        </div>
+
+        <!-- Hàng KPI -->
+        <div class="dashboard-kpis" id="kpi-row">
+          <div class="kpi-card kpi-main">
+            <span class="kpi-label">Tiến độ tổng</span>
+            <div class="kpi-value" id="kpi-pct">0%</div>
+            <div class="progress-track" id="overall-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Tiến độ hoàn thành">
+              <div class="progress-fill" id="overall-progress-fill"></div>
+            </div>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Đã hoàn thành</span>
+            <div class="kpi-value" id="kpi-done">0 / 0</div>
+            <span class="kpi-sub" id="progress-text">0 bài học</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Điểm tiếp theo</span>
+            <div class="kpi-value kpi-value-text" id="kpi-stage">Điểm 1</div>
+            <span class="kpi-sub" id="roadmap-meta"></span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Số điểm lộ trình</span>
+            <div class="kpi-value" id="kpi-view">6</div>
+            <span class="kpi-sub" id="kpi-view-sub">5 tháng / điểm</span>
+          </div>
+        </div>
+
+        <div class="dashboard-toolbar">
+          <p class="toolbar-hint"><i class="bi bi-hand-index" aria-hidden="true"></i> Nhấp vào từng điểm để xem chi tiết lộ trình</p>
+          <button type="button" class="btn btn-secondary" id="btn-edit-toggle">
+            <i class="bi bi-pencil-square" aria-hidden="true"></i> <span id="btn-edit-label">Chỉnh sửa lộ trình</span>
+          </button>
+        </div>
+
+        <div class="edit-panel" id="edit-panel" hidden>
+          <div class="edit-panel-head">
+            <div>
+              <h2 class="edit-panel-title">Chọn bài bạn đã biết để bỏ qua</h2>
+              <p class="edit-panel-hint">Bỏ tích bài nào đó để loại khỏi lộ trình. Tiến độ chỉ tính trên những bài còn lại.</p>
+              <p class="edit-count" id="edit-count" aria-live="polite"></p>
+            </div>
+            <div class="edit-panel-actions">
+              <button type="button" class="btn btn-ghost" id="btn-skip-basic"><i class="bi bi-lightning-charge" aria-hidden="true"></i> Bỏ qua bài cơ bản</button>
+              <button type="button" class="btn btn-ghost" id="btn-restore"><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Khôi phục</button>
+              <button type="button" class="btn btn-secondary" id="btn-cancel-edit">Hủy</button>
+              <button type="button" class="btn btn-primary" id="btn-save-edit">Lưu thay đổi</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="experience-tip" id="experience-tip" hidden>
+          <i class="bi bi-info-circle" aria-hidden="true"></i>
+          <span>Bạn đã chọn <strong>Đã có kinh nghiệm</strong> — hãy bỏ tích các bài cơ bản để rút gọn lộ trình.</span>
+        </div>
+
+        <p class="sr-only" id="sr-status" role="status" aria-live="polite"></p>
+
+        <!-- Trục dọc: 6 điểm, mặc định thu gọn, nhấp để mở chi tiết -->
+        <div class="vertical-roadmap" id="stage-list">
+          <div class="roadmap-spine" aria-hidden="true"><div class="roadmap-spine-fill" id="roadmap-spine-fill"></div></div>
+        </div>
+
+        <div class="dashboard-bottombar">
+          <span class="bottom-note" id="bottom-note"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="setup-data.js"></script>
+  <script>
+    (async function () {
+      "use strict";
+
+      const { STEPS, store, emptyState } = StudimapData;
+      const $ = (sel) => document.querySelector(sel);
+
+      let state = await store.getState();
+      let stages = [];
+      let editMode = false;
+      let pendingSkip = new Set();
+      let expanded = new Set();
+
+      const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+      }[c]));
+      const allLessons = () => stages.flatMap((s) => s.lessons);
+      const persist = async () => { state = await store.saveState(state); };
+
+      function showScreen(name) {
+        $("#screen-onboarding").hidden = name !== "onboarding";
+        $("#screen-roadmap").hidden = name !== "roadmap";
+        window.scrollTo({ top: 0, behavior: "instant" });
+      }
+
+      /* ---------- Wizard ---------- */
+      function renderWizard() {
+        const config = STEPS[state.step];
+        const selected = state[config.key];
+        $("#wizard-title").textContent = config.title;
+        $("#wizard-subtitle").textContent = config.subtitle;
+        $("#wizard-progress").setAttribute("aria-valuenow", state.step + 1);
+        $("#wizard-progress-fill").style.width = ((state.step + 1) / 3 * 100) + "%";
+        $("#wizard-progress-label").textContent = `Bước ${state.step + 1} / 3`;
+        $("#wizard-progress-percent").textContent = Math.round((state.step + 1) / 3 * 100) + "%";
+
+        const grid = $("#wizard-options");
+        grid.className = "option-grid option-grid-" + config.options.length;
+        grid.innerHTML = config.options.map((opt) => `
+          <button type="button" class="option-card ${selected === opt.value ? "is-selected" : ""}"
+                  data-value="${opt.value}" aria-pressed="${selected === opt.value}">
+            <i class="bi ${opt.icon} option-icon" aria-hidden="true"></i>
+            <span class="option-label">${opt.value}</span>
+            <i class="bi bi-check-circle-fill option-check" aria-hidden="true"></i>
+          </button>`).join("");
+
+        grid.querySelectorAll(".option-card").forEach((btn) => {
+          btn.addEventListener("click", async () => {
+            state[config.key] = btn.dataset.value;
+            await persist();
+            renderWizard();
+          });
+        });
+
+        $("#btn-back").disabled = state.step === 0;
+        $("#btn-next").disabled = !selected;
+        $("#btn-next-text").textContent = state.step === 2 ? "Xem lộ trình" : "Tiếp tục";
+      }
+
+      $("#btn-back").addEventListener("click", async () => {
+        if (state.step > 0) { state.step--; await persist(); renderWizard(); }
+      });
+
+      $("#btn-next").addEventListener("click", async () => {
+        if (!STEPS[state.step] || !state[STEPS[state.step].key]) return;
+        if (state.step < 2) { state.step++; await persist(); renderWizard(); return; }
+        await persist();
+        const basics = allLessons.length ? allLessons : (await store.getRoadmap(state.major)).flatMap((s) => s.lessons);
+        const suggestEdit = state.level === "Đã có kinh nghiệm" && state.skipped.length === 0;
+        await enterRoadmap(suggestEdit, suggestEdit ? new Set(basics.filter((l) => l.basic).map((l) => l.id)) : new Set());
+      });
+
+      /* ---------- Dashboard: trục dọc 6 điểm, thu gọn ---------- */
+      async function enterRoadmap(openEdit = false, initialPending = null) {
+        stages = await store.getRoadmap(state.major);
+        editMode = openEdit;
+        pendingSkip = initialPending || new Set();
+        expanded = new Set();
+        showScreen("roadmap");
+        renderRoadmap();
+      }
+
+      function setEditMode(on) {
+        editMode = on;
+        pendingSkip = on ? new Set(state.skipped) : new Set();
+        expanded = on ? new Set(stages.map((s) => s.id)) : new Set();
+        renderRoadmap();
+      }
+
+      function renderRoadmap() {
+        const lessons = allLessons();
+        const active = lessons.filter((l) => !state.skipped.includes(l.id));
+        const done = active.filter((l) => state.completed.includes(l.id)).length;
+        const pct = active.length ? Math.round(done / active.length * 100) : 0;
+
+        $("#roadmap-title").textContent = `Lộ trình ${state.major} · ${state.year}`;
+        $("#profile-chip").innerHTML = `<i class="bi bi-person-badge" aria-hidden="true"></i> ${state.year} · ${state.level}`;
+        $("#roadmap-meta").textContent = `${stages.length} điểm · ${active.length} bài học`;
+        $("#kpi-pct").textContent = pct + "%";
+        $("#kpi-done").textContent = `${done} / ${active.length}`;
+        $("#progress-text").textContent = `${active.length - done} bài còn lại`;
+        $("#kpi-view").textContent = stages.length;
+        $("#kpi-view-sub").textContent = "5 tháng / điểm";
+        $("#overall-progress-fill").style.width = pct + "%";
+        $("#overall-progress").setAttribute("aria-valuenow", pct);
+        $("#roadmap-spine-fill").style.height = pct + "%";
+
+        const nextPhase = stages.findIndex((s) =>
+          s.lessons.some((l) => !state.skipped.includes(l.id) && !state.completed.includes(l.id)));
+        $("#kpi-stage").textContent = nextPhase === -1 ? "Hoàn thành" : `Điểm ${nextPhase + 1}`;
+
+        $("#edit-panel").hidden = !editMode;
+        $("#btn-edit-label").textContent = editMode ? "Đang chỉnh sửa" : "Chỉnh sửa lộ trình";
+        $("#experience-tip").hidden = !(editMode && state.level === "Đã có kinh nghiệm");
+        $("#edit-count").textContent = editMode
+          ? `Đã chọn bỏ qua ${pendingSkip.size} bài trên toàn lộ trình`
+          : "";
+        $("#sr-status").textContent = `Tiến độ ${pct}%, ${done} trên ${active.length} bài đã hoàn thành`;
+
+        const list = $("#stage-list");
+        list.querySelectorAll(".phase-item").forEach((el) => el.remove());
+        list.insertAdjacentHTML("beforeend", stages.map((phase, index) => {
+          const isOpen = expanded.has(phase.id);
+          const sa = phase.lessons.filter((l) => !state.skipped.includes(l.id));
+          const sd = sa.filter((l) => state.completed.includes(l.id)).length;
+          const spct = sa.length ? Math.round(sd / sa.length * 100) : 100;
+          const complete = sa.length === 0 || sd === sa.length;
+
+          const rows = phase.lessons.map((lesson) => {
+            if (editMode) {
+              const willSkip = pendingSkip.has(lesson.id);
+              return `<label class="lesson-card lesson-card-edit ${willSkip ? "is-pending-skip" : ""}">
+                <input type="checkbox" data-skip="${esc(lesson.id)}" ${willSkip ? "" : "checked"}>
+                <span class="lesson-check" aria-hidden="true"></span>
+                <span class="lesson-card-body">
+                  <span class="lesson-name">${esc(lesson.name)}</span>
+                  ${lesson.details ? `<span class="lesson-details">${esc(lesson.details)}</span>` : ""}
+                  ${lesson.basic ? '<span class="tag tag-basic">Cơ bản</span>' : ""}
+                </span>
+                <span class="tag tag-skip">${willSkip ? "Sẽ bỏ qua" : "Giữ lại"}</span>
+              </label>`;
+            }
+            if (state.skipped.includes(lesson.id)) return "";
+            const checked = state.completed.includes(lesson.id);
+            return `<label class="lesson-card ${checked ? "is-done" : ""}">
+              <input type="checkbox" data-complete="${esc(lesson.id)}" ${checked ? "checked" : ""}>
+              <span class="lesson-check" aria-hidden="true"></span>
+              <span class="lesson-card-body">
+                <span class="lesson-name">${esc(lesson.name)}</span>
+                ${lesson.details ? `<span class="lesson-details">${esc(lesson.details)}</span>` : ""}
+                ${lesson.basic ? '<span class="tag tag-basic">Cơ bản</span>' : ""}
+              </span>
+              ${checked ? '<span class="lesson-status">Xong</span>' : ""}
+            </label>`;
+          }).join("");
+
+          const detail = isOpen ? `<div class="phase-detail" id="detail-${esc(phase.id)}">
+            ${phase.goal ? `<p class="phase-goal"><strong>Mục tiêu:</strong> ${esc(phase.goal)}</p>` : ""}
+            ${(phase.skills || []).length ? `<div class="detail-block">
+              <h3 class="detail-title">Kỹ năng trọng tâm</h3>
+              <div class="skill-tags">${phase.skills.map((s) => `<span class="skill-chip">${esc(s)}</span>`).join("")}</div>
+            </div>` : ""}
+            <div class="detail-block">
+              <h3 class="detail-title">Bài học &amp; kỹ năng</h3>
+              <div class="lesson-list">${rows || '<p class="stage-empty">Điểm này không còn bài học nào để xem</p>'}</div>
+            </div>
+            ${(phase.projects || []).length ? `<div class="detail-block">
+              <h3 class="detail-title">Dự án thực hành</h3>
+              <div class="project-list">${phase.projects.map((p) => `<article class="project-card">
+                <h4>${esc(p.name)}</h4>
+                ${p.description ? `<p>${esc(p.description)}</p>` : ""}
+                ${(p.acceptanceCriteria || []).length ? `<ul class="criteria">${p.acceptanceCriteria.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>` : ""}
+                ${p.evidence ? `<p class="project-evidence"><i class="bi bi-file-earmark-check" aria-hidden="true"></i> Minh chứng: ${esc(p.evidence)}</p>` : ""}
+              </article>`).join("")}</div>
+            </div>` : ""}
+            ${phase.milestone ? `<div class="detail-block"><h3 class="detail-title">Mốc nghiệm thu</h3><p class="detail-text">${esc(phase.milestone)}</p></div>` : ""}
+            ${(phase.checklist || []).length ? `<div class="detail-block">
+              <h3 class="detail-title">Checklist hoàn thành</h3>
+              <ul class="checklist">${phase.checklist.map((c) => `<li><i class="bi bi-check2" aria-hidden="true"></i> ${esc(c)}</li>`).join("")}</ul>
+            </div>` : ""}
+          </div>` : "";
+
+          return `<article class="phase-item ${isOpen ? "is-open" : ""} ${complete ? "is-complete" : ""}">
+            <div class="phase-node ${complete ? "is-complete" : ""}" aria-hidden="true">
+              ${complete ? '<i class="bi bi-check-lg"></i>' : index + 1}
+            </div>
+            <button type="button" class="phase-header" data-toggle="${esc(phase.id)}" aria-expanded="${isOpen}" aria-controls="detail-${esc(phase.id)}">
+              <span class="phase-header-main">
+                <span class="phase-eyebrow">Điểm ${index + 1} · ${esc(phase.monthRange)} · ${esc(phase.durationMonths || 5)} tháng</span>
+                <span class="phase-title">${esc(phase.title)}</span>
+                ${phase.goal ? `<span class="phase-summary">${esc(phase.goal.split(". ")[0])}</span>` : ""}
+              </span>
+              <span class="phase-header-side">
+                <span class="phase-count">${sd} / ${sa.length} bài</span>
+                <i class="bi bi-chevron-down phase-chevron" aria-hidden="true"></i>
+              </span>
+            </button>
+            ${detail}
+          </article>`;
+        }).join(""));
+
+        list.querySelectorAll("[data-toggle]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const id = btn.dataset.toggle;
+            expanded.has(id) ? expanded.delete(id) : expanded.add(id);
+            renderRoadmap();
+          });
+        });
+        list.querySelectorAll("[data-complete]").forEach((input) => {
+          input.addEventListener("change", async () => {
+            const id = input.dataset.complete;
+            state.completed = input.checked
+              ? [...new Set([...state.completed, id])]
+              : state.completed.filter((x) => x !== id);
+            await persist();
+            renderRoadmap();
+          });
+        });
+        list.querySelectorAll("[data-skip]").forEach((input) => {
+          input.addEventListener("change", () => {
+            if (input.checked) pendingSkip.delete(input.dataset.skip);
+            else pendingSkip.add(input.dataset.skip);
+            renderRoadmap();
+          });
+        });
+
+        const storageLabel = StudimapData.storeKind === "hybrid"
+          ? "Dữ liệu lưu trong SQLite"
+          : "Dữ liệu lưu trên trình duyệt này";
+        const baseNote = state.updatedAt
+          ? storageLabel + " · cập nhật " + new Date(state.updatedAt).toLocaleString("vi-VN")
+          : storageLabel;
+        $("#bottom-note").textContent = pct === 100
+          ? baseNote + " · Đã hoàn thành toàn bộ lộ trình"
+          : baseNote;
+      }
+
+      $("#btn-edit-toggle").addEventListener("click", () => setEditMode(!editMode));
+      $("#btn-cancel-edit").addEventListener("click", () => setEditMode(false));
+      $("#btn-save-edit").addEventListener("click", async () => {
+        state.skipped = [...pendingSkip];
+        await persist();
+        setEditMode(false);
+      });
+      $("#btn-restore").addEventListener("click", () => { pendingSkip.clear(); renderRoadmap(); });
+      $("#btn-skip-basic").addEventListener("click", () => {
+        allLessons().filter((l) => l.basic).forEach((l) => pendingSkip.add(l.id));
+        renderRoadmap();
+      });
+      $("#btn-reset-setup").addEventListener("click", async () => {
+        await store.clearState();
+        state = emptyState();
+        stages = [];
+        editMode = false;
+        pendingSkip = new Set();
+        expanded = new Set();
+        showScreen("onboarding");
+        renderWizard();
+      });
+
+      if (state.year && state.major && state.level) {
+        await enterRoadmap();
+      } else {
+        showScreen("onboarding");
+        renderWizard();
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,757 @@
+{
+  "id": "tri-tue-nhan-tao",
+  "slug": "tri-tue-nhan-tao",
+  "name": "Trí tuệ nhân tạo",
+  "shortName": "AI",
+  "icon": "bi-stars",
+  "tagline": "Từ toán và học máy đến LLM, Generative AI, MLOps và nghiên cứu.",
+  "summary": "Trí tuệ nhân tạo là chuyên ngành kết hợp toán học, khoa học dữ liệu và kỹ thuật phần mềm để xây dựng hệ thống có khả năng học, dự đoán, hiểu ngôn ngữ, nhìn thấy và tạo sinh nội dung. Lộ trình dưới đây đi từ Python, đại số tuyến tính, xác suất và học máy cổ điển, đến học sâu, thị giác máy tính, xử lý ngôn ngữ tự nhiên, transformer/LLM, RAG, fine-tuning, MLOps và trách nhiệm xã hội của AI. Từ giai đoạn 3, bạn chọn một hướng chính: ML Engineer, AI/LLM Application Engineer, CV/NLP Engineer, MLOps Engineer hoặc chuẩn bị nghiên cứu sau đại học.",
+  "idealFor": [
+    "Thích toán (đại số tuyến tính, xác suất, giải tích) và không ngại học lại nền tảng",
+    "Tò mò về cách mô hình học từ dữ liệu và vì sao chúng sai",
+    "Kiên nhẫn với thí nghiệm thất bại, biết đặt giả thuyết và đo lường",
+    "Muốn xây sản phẩm AI ứng dụng được, không chỉ chạy notebook demo",
+    "Quan tâm đến đạo đức AI, dữ liệu, quyền riêng tư và tác động xã hội"
+  ],
+  "realityCheck": "Phần lớn công việc AI hiện nay không phải là tự huấn luyện mô hình khổng lồ từ đầu. Người làm AI thực tế dành nhiều thời gian cho dữ liệu, đánh giá, thử nghiệm, triển khai, theo dõi chất lượng và làm rõ yêu cầu sản phẩm. Thị trường phân hóa rõ: AI Application/LLM Engineer và MLOps có nhu cầu cao và ít yêu cầu bằng cấp cao; Research Scientist, Algorithm Scientist tại phòng thí nghiệm lớn thường cần thạc sĩ/tiến sĩ, bài báo và nền toán rất vững. Đừng chỉ học 'prompt engineering' hay gọi API: nền tảng học máy, dữ liệu và đánh giá mới là thứ giữ bạn không bị thay thế.",
+  "duration": {
+    "minMonths": 24,
+    "recommendedMonths": 30,
+    "maxMonths": 36,
+    "hoursPerWeek": "14-16 giờ/tuần",
+    "scheduleNote": "Phân bổ gợi ý: 5 giờ toán và lý thuyết, 6-7 giờ code/thí nghiệm, 2-3 giờ làm dự án và viết báo cáo, 1-2 giờ đọc paper. Nếu học cao học hoặc nghiên cứu, cộng thêm 4-6 giờ/tuần cho đọc paper và làm đề tài từ tháng 18. Bạn không cần GPU mạnh: dùng Google Colab, Kaggle Notebook hoặc cloud credit/GPU thuê theo giờ khi cần."
+  },
+  "careerPaths": [
+    {
+      "id": "machine-learning-engineer",
+      "name": "Machine Learning Engineer",
+      "description": "Xây dựng, huấn luyện, đánh giá và triển khai mô hình học máy vào sản phẩm; tập trung vào chất lượng mô hình, hiệu năng và độ tin cậy.",
+      "entryRoles": ["Thực tập sinh ML Engineer", "Junior Machine Learning Engineer", "ML Engineer (fresher)"],
+      "keySkills": ["Python", "PyTorch/TensorFlow", "Học máy và học sâu", "SQL/data pipeline", "FastAPI/Docker", "MLOps cơ bản", "Đánh giá mô hình"],
+      "growthPath": "Junior ML Engineer → ML Engineer → Senior ML Engineer → Staff ML Engineer / ML Architect"
+    },
+    {
+      "id": "ai-llm-application",
+      "name": "AI / LLM Application Engineer",
+      "description": "Xây ứng dụng dựa trên mô hình ngôn ngữ lớn: RAG, trợ lý hỏi đáp, tự động hóa quy trình, agent và tích hợp vào sản phẩm thật.",
+      "entryRoles": ["Thực tập sinh AI Engineer", "Junior AI Application Engineer", "LLM Application Developer", "Generative AI Engineer (entry)"],
+      "keySkills": ["Python", "API LLM", "Prompt và evaluation", "RAG/vector database", "Fine-tuning cơ bản (LoRA)", "Backend API", "Bảo mật và guardrails", "Đo chi phí/độ trễ"],
+      "growthPath": "Junior AI Engineer → AI/LLM Engineer → Senior AI Engineer → AI Product Engineer / AI Tech Lead"
+    },
+    {
+      "id": "cv-nlp-engineer",
+      "name": "Computer Vision / NLP Engineer",
+      "description": "Chuyên sâu vào một loại dữ liệu: ảnh, video, âm thanh hoặc ngôn ngữ; xây mô hình nhận diện, phân loại, trích xuất thông tin hoặc tạo sinh.",
+      "entryRoles": ["Thực tập sinh CV/NLP", "Junior Computer Vision Engineer", "Junior NLP Engineer", "AI Engineer (specialized)"],
+      "keySkills": ["Deep learning", "CNN/ViT hoặc Transformer", "Tiền xử lý dữ liệu chuyên ngành", "Transfer learning", "Đánh giá theo miền", "Tối ưu suy luận", "Đọc paper"],
+      "growthPath": "Junior Engineer → CV/NLP Engineer → Senior Engineer → Lead/Principal Engineer hoặc Research Engineer"
+    },
+    {
+      "id": "mlops-engineer",
+      "name": "MLOps / AI Platform Engineer",
+      "description": "Xây nền tảng để đưa mô hình AI lên production: pipeline huấn luyện, quản lý phiên bản, triển khai, giám sát drift, tối ưu chi phí và bảo mật.",
+      "entryRoles": ["Thực tập sinh MLOps", "Junior MLOps Engineer", "ML Platform Engineer (entry)", "Data/ML Engineer chuyển hướng"],
+      "keySkills": ["Python/Go", "Docker/Kubernetes", "CI/CD", "MLflow/experiment tracking", "Cloud (AWS/Azure/GCP)", "Airflow/dbt", "Monitoring và bảo mật"],
+      "growthPath": "Junior MLOps → MLOps Engineer → Senior MLOps/Platform Engineer → AI Infrastructure Architect"
+    },
+    {
+      "id": "ai-research",
+      "name": "AI Research (hướng sau đại học)",
+      "description": "Nghiên cứu thuật toán, mô hình và lý thuyết học máy; thường đi kèm thạc sĩ/tiến sĩ, bài báo và kinh nghiệm tại phòng thí nghiệm.",
+      "entryRoles": ["Research Assistant", "Thực tập sinh R&D", "Junior Research Engineer", "Nghiên cứu sinh"],
+      "keySkills": ["Toán nâng cao", "Xác suất và tối ưu", "Đọc/viết paper", "Thiết kế thí nghiệm", "Học sâu nâng cao", "Viết code nghiên cứu", "Tiếng Anh học thuật"],
+      "growthPath": "Research Assistant → Research Engineer/PhD → Research Scientist → Senior/Principal Scientist"
+    }
+  ],
+  "skillsNeeded": {
+    "foundation": [
+      {
+        "name": "Python và lập trình khoa học",
+        "outcome": "Thành thạo Python, NumPy, pandas, Matplotlib; viết được script sạch, notebook tái lập được và biết tổ chức dự án."
+      },
+      {
+        "name": "Toán cho học máy",
+        "outcome": "Hiểu vector/ma trận, đạo hàm, gradient, xác suất, phân phối, kỳ vọng, phương sai và ước lượng; tự cài đặt được vài thuật toán ML đơn giản bằng NumPy."
+      },
+      {
+        "name": "Tư duy lập trình, cấu trúc dữ liệu và SQL",
+        "outcome": "Đủ vững để đọc code phức tạp, tối ưu vòng lặp, xử lý dữ liệu hiệu quả và truy vấn dữ liệu từ cơ sở dữ liệu."
+      },
+      {
+        "name": "Git, Linux và công cụ thí nghiệm",
+        "outcome": "Quản lý phiên bản code, notebook, dữ liệu và mô hình; làm việc trên terminal, môi trường ảo, Docker cơ bản."
+      },
+      {
+        "name": "Tư duy đánh giá và trách nhiệm với dữ liệu",
+        "outcome": "Hiểu baseline, overfitting, thiên lệch dữ liệu, quyền riêng tư và tác động xã hội của mô hình."
+      }
+    ],
+    "specialized": [
+      {
+        "name": "Học máy có giám sát và không giám sát",
+        "outcome": "Xây pipeline với scikit-learn: tiền xử lý, feature engineering, hồi quy, cây quyết định, ensemble, clustering và đánh giá đúng cách."
+      },
+      {
+        "name": "Học sâu với PyTorch/TensorFlow",
+        "outcome": "Hiểu mạng nơ-ron, hàm mất mát, lan truyền ngược, tối ưu hóa, regularization, CNN, RNN; tự viết training loop và debug mô hình."
+      },
+      {
+        "name": "Thị giác máy tính hoặc xử lý ngôn ngữ tự nhiên",
+        "outcome": "Xây được mô hình phân loại ảnh, phát hiện đối tượng hoặc phân tích văn bản; hiểu transfer learning và dữ liệu đặc thù của miền."
+      },
+      {
+        "name": "Transformer và mô hình ngôn ngữ lớn",
+        "outcome": "Hiểu attention, tokenization, embedding, pretraining, fine-tuning, decoding; biết giới hạn và cách đánh giá LLM."
+      },
+      {
+        "name": "Triển khai mô hình và MLOps cơ bản",
+        "outcome": "Đóng gói mô hình bằng FastAPI/Docker, quản lý phiên bản, tự động hóa huấn luyện/triển khai và theo dõi chất lượng."
+      }
+    ],
+    "advanced": [
+      {
+        "name": "Generative AI và ứng dụng LLM",
+        "outcome": "Thiết kế RAG, chọn embedding/vector DB, viết prompt có cấu trúc, fine-tune bằng LoRA/QLoRA, xây tập đánh giá và guardrails."
+      },
+      {
+        "name": "ML system design và tối ưu chi phí",
+        "outcome": "Thiết kế hệ thống ML end-to-end: thu thập dữ liệu, feature store, serving, A/B test, giám sát drift, latency, chi phí GPU/API."
+      },
+      {
+        "name": "Tối ưu mô hình và suy luận",
+        "outcome": "Hiểu quantization, pruning, distillation, batching, cache KV, chọn mô hình theo ràng buộc tài nguyên."
+      },
+      {
+        "name": "Học máy nâng cao và nghiên cứu",
+        "outcome": "Đọc paper, tái lập thí nghiệm nhỏ, hiểu các phương pháp như contrastive learning, diffusion, reinforcement learning ở mức nền tảng."
+      },
+      {
+        "name": "AI có trách nhiệm và quản trị",
+        "outcome": "Đánh giá thiên lệch, riêng tư, bản quyền, an toàn, giải thích mô hình và tuân thủ quy định hiện hành."
+      }
+    ],
+    "soft": [
+      {
+        "name": "Tư duy thực nghiệm và trung thực khoa học",
+        "outcome": "Đặt giả thuyết, thay đổi một biến mỗi lần, báo cáo kết quả xấu và không chọn lọc số liệu đẹp."
+      },
+      {
+        "name": "Giao tiếp kết quả với người không chuyên",
+        "outcome": "Trình bày mô hình bằng ngôn ngữ sản phẩm: nó giải quyết vấn đề gì, chính xác đến đâu, khi nào sai, chi phí bao nhiêu."
+      },
+      {
+        "name": "Đọc tài liệu và cập nhật liên tục",
+        "outcome": "Theo dõi paper, blog kỹ thuật, thay đổi API/model có chọn lọc; không chạy theo mọi trend."
+      },
+      {
+        "name": "Làm việc nhóm đa chức năng",
+        "outcome": "Phối hợp với data engineer, backend, product, pháp chế và người dùng để định nghĩa bài toán và tiêu chí thành công."
+      },
+      {
+        "name": "Quản lý sự không chắc chắn",
+        "outcome": "Chấp nhận thí nghiệm thất bại, biết dừng đúng lúc và chọn baseline đơn giản trước khi dùng mô hình phức tạp."
+      }
+    ]
+  },
+  "roadmap": [
+    {
+      "id": "ai-gd1",
+      "order": 1,
+      "title": "Giai đoạn 1 · Nền tảng toán, Python và tư duy dữ liệu",
+      "level": "Cơ bản",
+      "monthRange": "Tháng 1 - 6",
+      "startMonth": 1,
+      "endMonth": 6,
+      "weeks": 24,
+      "goal": "Xây nền tảng toán, lập trình và dữ liệu đủ vững để học học máy mà không bị 'học vẹt' công thức hay chỉ gọi thư viện.",
+      "skills": [
+        "Python và lập trình khoa học",
+        "Đại số tuyến tính",
+        "Giải tích và tối ưu cơ bản",
+        "Xác suất và thống kê",
+        "SQL và pandas nhập môn",
+        "Cấu trúc dữ liệu và thuật toán cơ bản",
+        "Git và Linux"
+      ],
+      "lessons": [
+        {
+          "id": "ai-l01",
+          "name": "Python cho học máy",
+          "details": "Cú pháp, kiểu dữ liệu, hàm, lớp, xử lý ngoại lệ, file, môi trường ảo, Jupyter Notebook và NumPy cơ bản.",
+          "basic": true
+        },
+        {
+          "id": "ai-l02",
+          "name": "Đại số tuyến tính cho AI",
+          "details": "Vector, ma trận, phép nhân ma trận, không gian vector, chuẩn, tích vô hướng, trị riêng/vector riêng ở mức ứng dụng.",
+          "basic": true
+        },
+        {
+          "id": "ai-l03",
+          "name": "Giải tích và tối ưu hóa nhập môn",
+          "details": "Đạo hàm, đạo hàm riêng, gradient, quy tắc chuỗi, cực trị, gradient descent và ý nghĩa hình học.",
+          "basic": true
+        },
+        {
+          "id": "ai-l04",
+          "name": "Xác suất và thống kê cho AI",
+          "details": "Biến ngẫu nhiên, phân phối, kỳ vọng, phương sai, xác suất có điều kiện, Bayes, ước lượng, kiểm định và tương quan.",
+          "basic": true
+        },
+        {
+          "id": "ai-l05",
+          "name": "Cấu trúc dữ liệu, thuật toán và độ phức tạp",
+          "details": "Mảng, hash map, cây, đồ thị, đệ quy, sắp xếp, tìm kiếm, Big-O; đủ để đọc code và tối ưu vòng lặp xử lý dữ liệu.",
+          "basic": true
+        },
+        {
+          "id": "ai-l06",
+          "name": "SQL, pandas và trực quan hóa dữ liệu",
+          "details": "SELECT/JOIN/GROUP BY, đọc CSV/JSON, làm sạch dữ liệu với pandas, thống kê mô tả và biểu đồ khám phá.",
+          "basic": true
+        },
+        {
+          "id": "ai-l07",
+          "name": "Git, Linux và quy trình làm việc tái lập",
+          "details": "Quản lý mã nguồn, yêu cầu môi trường, seed ngẫu nhiên, lưu kết quả thí nghiệm và tổ chức thư mục dự án.",
+          "basic": true
+        }
+      ],
+      "projects": [
+        {
+          "name": "Học máy từ con số 0 với NumPy",
+          "description": "Tự cài đặt hồi quy tuyến tính và logistic regression bằng NumPy, gồm hàm mất mát, gradient descent, đánh giá và trực quan hóa quá trình học.",
+          "acceptanceCriteria": [
+            "Không dùng scikit-learn cho phần cài đặt mô hình",
+            "So sánh kết quả với scikit-learn trên cùng dữ liệu",
+            "Có biểu đồ loss theo epoch và giải thích hiện tượng học quá chậm/quá nhanh",
+            "README trình bày công thức, cách suy ra gradient và kết quả"
+          ],
+          "evidence": "Notebook + báo cáo ngắn + seed cố định để chạy lại cho cùng kết quả."
+        },
+        {
+          "name": "Phân tích khám phá một bộ dữ liệu thực tế",
+          "description": "Chọn một bộ dữ liệu mở (bán hàng, khí hậu, sức khỏe, giáo dục), làm sạch và trả lời 5 câu hỏi bằng pandas, SQL và biểu đồ.",
+          "acceptanceCriteria": [
+            "Mô tả rõ nguồn dữ liệu, kích thước, cách thu thập và giới hạn",
+            "Xử lý dữ liệu thiếu, trùng lặp, ngoại lai và ghi lại quyết định",
+            "Có ít nhất 5 phát hiện, mỗi phát hiện đi kèm biểu đồ và kiểm chứng",
+            "Notebook chạy lại được từ đầu đến cuối"
+          ],
+          "evidence": "Repo/notebook + báo cáo 2-3 trang + bộ dữ liệu đã làm sạch."
+        }
+      ],
+      "milestone": "Tự cài đặt được hồi quy tuyến tính/logistic bằng NumPy, hiểu gradient descent và xác suất cơ bản, làm sạch thành thạo một bộ dữ liệu thực tế.",
+      "checklist": [
+        "Tôi giải thích được gradient descent hoạt động thế nào bằng hình ảnh và công thức",
+        "Tôi tự cài đặt được ít nhất 2 thuật toán ML đơn giản mà không dùng thư viện mô hình",
+        "Tôi giải thích được vì sao cần chia train/validation/test",
+        "Tôi làm sạch và khám phá được một bộ dữ liệu 10.000+ dòng",
+        "Tôi có ít nhất 2 dự án nền tảng với notebook tái lập được"
+      ]
+    },
+    {
+      "id": "ai-gd2",
+      "order": 2,
+      "title": "Giai đoạn 2 · Học máy và nền tảng học sâu",
+      "level": "Cốt lõi",
+      "monthRange": "Tháng 7 - 15",
+      "startMonth": 7,
+      "endMonth": 15,
+      "weeks": 36,
+      "goal": "Thành thạo quy trình học máy end-to-end với scikit-learn, hiểu và triển khai được mạng nơ-ron với PyTorch; xây 2 dự án có đánh giá nghiêm túc.",
+      "skills": [
+        "Học máy có giám sát và không giám sát",
+        "Feature engineering và đánh giá mô hình",
+        "scikit-learn",
+        "Học sâu với PyTorch",
+        "CNN và RNN cơ bản",
+        "Xử lý dữ liệu ảnh và văn bản",
+        "Phân tích lỗi mô hình"
+      ],
+      "lessons": [
+        {
+          "id": "ai-l08",
+          "name": "Học máy có giám sát",
+          "details": "Hồi quy tuyến tính, logistic, KNN, SVM, cây quyết định, random forest, gradient boosting; bias-variance, regularization, chọn mô hình.",
+          "basic": false
+        },
+        {
+          "id": "ai-l09",
+          "name": "Học máy không giám sát và giảm chiều dữ liệu",
+          "details": "K-Means, DBSCAN, phân cụm theo mật độ, PCA, t-SNE/UMAP ở mức ứng dụng và cách đánh giá cụm.",
+          "basic": false
+        },
+        {
+          "id": "ai-l10",
+          "name": "Feature engineering, đánh giá mô hình và phân tích lỗi",
+          "details": "Xử lý missing/outlier, encoding, scaling, cross-validation, precision/recall/F1, ROC-AUC, calibration, học lệch, error analysis.",
+          "basic": false
+        },
+        {
+          "id": "ai-l11",
+          "name": "Học sâu nền tảng và PyTorch",
+          "details": "Perceptron, MLP, hàm kích hoạt, backpropagation, tối ưu hóa, dropout, batch norm, DataLoader, training loop, lưu/tải checkpoint.",
+          "basic": false
+        },
+        {
+          "id": "ai-l12",
+          "name": "Mạng tích chập (CNN) và thị giác máy tính nhập môn",
+          "details": "Tích chập, pooling, kiến trúc CNN, transfer learning, augmentation, phân loại ảnh và đánh giá theo lớp.",
+          "basic": false
+        },
+        {
+          "id": "ai-l13",
+          "name": "Mạng hồi tiếp, embedding và xử lý chuỗi",
+          "details": "Tokenization, embedding, RNN/LSTM/GRU, sequence-to-sequence, attention nhập môn và ứng dụng phân tích văn bản.",
+          "basic": false
+        },
+        {
+          "id": "ai-l14",
+          "name": "Quy trình thí nghiệm và tái lập kết quả",
+          "details": "Đặt baseline, theo dõi thí nghiệm, quản lý seed, lưu siêu tham số, so sánh công bằng và viết báo cáo kết quả.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống học máy cổ điển end-to-end",
+          "description": "Chọn bài toán dự đoán có ý nghĩa (rời bỏ dịch vụ, giá nhà, gian lận, nhu cầu) và xây pipeline từ dữ liệu thô đến API demo.",
+          "acceptanceCriteria": [
+            "Có baseline đơn giản và ít nhất 3 mô hình được so sánh bằng cross-validation",
+            "Có phân tích lỗi theo nhóm và giải thích các đặc trưng quan trọng",
+            "Có kiểm tra data leakage và mô tả rõ cách chia dữ liệu",
+            "Có API FastAPI hoặc Streamlit demo và model card ngắn gọn"
+          ],
+          "evidence": "Repo, notebook EDA, báo cáo kết quả, link demo và video 2 phút."
+        },
+        {
+          "name": "Phân loại ảnh với CNN và phân tích lỗi",
+          "description": "Dùng transfer learning để phân loại một bộ ảnh thực tế (hoa, chữ số, biển báo, sản phẩm...) và phân tích mô hình sai ở đâu.",
+          "acceptanceCriteria": [
+            "So sánh ít nhất 2 kiến trúc hoặc 2 chiến lược transfer learning",
+            "Đánh giá bằng confusion matrix, precision/recall theo lớp và hiển thị mẫu sai",
+            "Có thí nghiệm augmentation hoặc regularization và giải thích tác động",
+            "Có demo suy luận ảnh tải lên và ghi chú giới hạn của mô hình"
+          ],
+          "evidence": "Notebook, checkpoint mô hình, báo cáo phân tích lỗi và demo video."
+        }
+      ],
+      "milestone": "Xây được 2 dự án ML/DL có đánh giá trung thực; giải thích được overfitting, data leakage, precision/recall và cách hoạt động của CNN; sử dụng PyTorch thành thạo.",
+      "checklist": [
+        "Tôi tự viết được training loop PyTorch và debug được mô hình không học",
+        "Tôi biết khi nào accuracy gây hiểu lầm và dùng metric phù hợp",
+        "Tôi có 2 dự án ML/DL với báo cáo phân tích lỗi rõ ràng",
+        "Tôi giải thích được vì sao baseline đơn giản quan trọng",
+        "Tôi đã đọc ít nhất 5 paper/blog kỹ thuật và tóm tắt lại được"
+      ]
+    },
+    {
+      "id": "ai-gd3",
+      "order": 3,
+      "title": "Giai đoạn 3 · AI hiện đại, LLM, MLOps và chuyên sâu",
+      "level": "Nâng cao",
+      "monthRange": "Tháng 16 - 27",
+      "startMonth": 16,
+      "endMonth": 27,
+      "weeks": 48,
+      "goal": "Nắm vững transformer/LLM, xây ứng dụng GenAI có đo lường và pipeline MLOps hoàn chỉnh; chọn hướng chuyên sâu và bắt đầu ứng tuyển thực tập từ tháng 22-24.",
+      "skills": [
+        "Transformer và LLM",
+        "RAG, prompt engineering, fine-tuning",
+        "Vector database và đánh giá LLM",
+        "MLOps và triển khai mô hình",
+        "Học sâu nâng cao (CV hoặc NLP)",
+        "Tối ưu suy luận và chi phí",
+        "AI có trách nhiệm",
+        "Phương pháp nghiên cứu"
+      ],
+      "lessons": [
+        {
+          "id": "ai-l15",
+          "name": "Transformer và mô hình ngôn ngữ lớn",
+          "details": "Self-attention, multi-head attention, positional encoding, kiến trúc encoder-decoder, tokenization, pretraining, instruction tuning, decoding và giới hạn của LLM.",
+          "basic": false
+        },
+        {
+          "id": "ai-l16",
+          "name": "Xử lý ngôn ngữ tự nhiên ứng dụng",
+          "details": "Phân loại văn bản, NER, tóm tắt, hỏi đáp, dịch máy, đánh giá bằng BLEU/ROUGE/F1 và các vấn đề dữ liệu tiếng Việt.",
+          "basic": false
+        },
+        {
+          "id": "ai-l17",
+          "name": "Thị giác máy tính nâng cao",
+          "details": "Phát hiện đối tượng, phân đoạn ảnh, Vision Transformer, video, model nhỏ chạy trên thiết bị và đánh giá theo miền.",
+          "basic": false
+        },
+        {
+          "id": "ai-l18",
+          "name": "Generative AI: prompt, RAG, agent và fine-tuning",
+          "details": "Thiết kế prompt có cấu trúc, chunking, embedding, vector database, retrieval, citation, tool calling, agent cơ bản, LoRA/QLoRA và khi nào nên fine-tune thay vì RAG.",
+          "basic": false
+        },
+        {
+          "id": "ai-l19",
+          "name": "Đánh giá hệ thống AI và LLM",
+          "details": "Xây tập đánh giá, tiêu chí chính xác/trung thực/an toàn, LLM-as-a-judge có kiểm chứng, đánh giá retrieval, đo hallucination, độ trễ, chi phí và trải nghiệm người dùng.",
+          "basic": false
+        },
+        {
+          "id": "ai-l20",
+          "name": "MLOps, triển khai và giám sát mô hình",
+          "details": "MLflow/experiment tracking, model registry, FastAPI, Docker, CI/CD, serving trên cloud, batch/real-time inference, monitoring data drift và rollback.",
+          "basic": false
+        },
+        {
+          "id": "ai-l21",
+          "name": "Tối ưu suy luận và huấn luyện",
+          "details": "Mixed precision, quantization, pruning, distillation, batching, KV cache, xử lý dữ liệu lớn, huấn luyện phân tán ở mức khái niệm và tối ưu chi phí.",
+          "basic": false
+        },
+        {
+          "id": "ai-l22",
+          "name": "AI có trách nhiệm, an toàn và pháp lý",
+          "details": "Thiên lệch, riêng tư, bảo mật prompt, prompt injection, rò rỉ dữ liệu, bản quyền, giải thích mô hình và quy định/quản trị AI hiện hành.",
+          "basic": false
+        },
+        {
+          "id": "ai-l23",
+          "name": "Phương pháp nghiên cứu và đọc paper",
+          "details": "Tìm câu hỏi nghiên cứu, đọc paper theo cấu trúc, đánh giá thí nghiệm, tái lập kết quả nhỏ, viết báo cáo và trình bày seminar (bắt buộc nếu theo hướng Research).",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Ứng dụng RAG/LLM có đo lường",
+          "description": "Xây trợ lý hỏi đáp trên một bộ tài liệu thật (luật, y khoa, tài liệu kỹ thuật, ghi chú học tập) với trích dẫn nguồn, đánh giá chất lượng và kiểm soát chi phí.",
+          "acceptanceCriteria": [
+            "Có pipeline ingest tài liệu, chunking, embedding, vector DB và truy xuất có trích dẫn",
+            "Có tập đánh giá 30-50 câu hỏi kèm đáp án chuẩn và đo retrieval/answer quality",
+            "Có guardrails cho prompt injection, dữ liệu nhạy cảm và câu hỏi ngoài phạm vi",
+            "Có báo cáo độ trễ, chi phí mỗi truy vấn và so sánh ít nhất 2 cấu hình",
+            "Có giao diện demo và tài liệu hướng dẫn triển khai"
+          ],
+          "evidence": "Repo, link demo, bộ đánh giá, báo cáo kết quả và video 3 phút."
+        },
+        {
+          "name": "Pipeline MLOps end-to-end",
+          "description": "Tự động hóa vòng đời một mô hình: chuẩn bị dữ liệu, huấn luyện, đánh giá, đăng ký mô hình, triển khai API, giám sát và tái huấn luyện khi có drift.",
+          "acceptanceCriteria": [
+            "Có pipeline chạy lại tự động bằng CI/CD hoặc workflow rõ ràng",
+            "Có model registry/versioning và so sánh thí nghiệm",
+            "Có API suy luận, health check, log dự đoán và dashboard giám sát cơ bản",
+            "Có kịch bản phát hiện drift hoặc suy giảm chất lượng và quy trình rollback",
+            "Có tài liệu chi phí và kiến trúc hệ thống"
+          ],
+          "evidence": "Repo hạ tầng, sơ đồ kiến trúc, ảnh chụp pipeline/dashboard và báo cáo vận hành."
+        },
+        {
+          "name": "Dự án chuyên sâu hoặc nghiên cứu (chọn 1)",
+          "description": "Chọn hướng CV/NLP chuyên sâu, tái lập một paper gần đây, tham gia cuộc thi Kaggle/benchmark hoặc nghiên cứu cùng giảng viên/phòng lab.",
+          "acceptanceCriteria": [
+            "Có câu hỏi rõ ràng, baseline và tiêu chí đánh giá trước khi làm",
+            "Có so sánh công bằng, báo cáo cả kết quả thất bại và thành công",
+            "Có báo cáo kỹ thuật 6-12 trang hoặc bài viết chuyên sâu",
+            "Có nhận xét từ mentor/giảng viên hoặc kết quả cuộc thi công khai"
+          ],
+          "evidence": "Repo, báo cáo/bài viết, slide seminar và phản hồi từ người hướng dẫn."
+        }
+      ],
+      "milestone": "Có 1 ứng dụng LLM/RAG được đánh giá nghiêm túc và 1 pipeline MLOps; chọn hướng chuyên sâu; bắt đầu ứng tuyển thực tập/junior từ tháng 22-24 và luyện phỏng vấn ML/system design.",
+      "checklist": [
+        "Tôi giải thích được attention và vì sao transformer mạnh với dữ liệu chuỗi",
+        "Tôi biết khi nào dùng RAG, khi nào fine-tune và khi nào chỉ cần prompt tốt",
+        "Tôi có bộ đánh giá cho ứng dụng AI thay vì chỉ demo vài câu hỏi mẫu",
+        "Tôi triển khai được mô hình qua API, có Docker và giám sát cơ bản",
+        "Tôi có ít nhất 1 dự án AI đủ sâu để thảo luận 20 phút trong phỏng vấn"
+      ]
+    },
+    {
+      "id": "ai-gd4",
+      "order": 4,
+      "title": "Giai đoạn 4 · Portfolio, chứng chỉ và chinh phục nhà tuyển dụng AI",
+      "level": "Sẵn sàng ứng tuyển",
+      "monthRange": "Tháng 28 - 30",
+      "startMonth": 28,
+      "endMonth": 30,
+      "weeks": 12,
+      "goal": "Đóng gói 3 case study AI có bằng chứng, hoàn thiện 1-2 chứng chỉ phù hợp, luyện phỏng vấn ML system design/coding và thực hiện chiến dịch ứng tuyển hoặc nộp hồ sơ nghiên cứu.",
+      "skills": [
+        "Portfolio và case study AI",
+        "Phỏng vấn ML theory và coding",
+        "ML system design",
+        "Take-home assignment",
+        "CV/research statement",
+        "Chiến dịch ứng tuyển"
+      ],
+      "lessons": [
+        {
+          "id": "ai-l24",
+          "name": "Xây portfolio 3 case study AI",
+          "details": "Chọn 3 dự án: ML cổ điển end-to-end, Deep Learning/CV/NLP và LLM/RAG hoặc MLOps. Mỗi case trình bày bài toán, dữ liệu, baseline, thí nghiệm, kết quả, chi phí, giới hạn và bài học.",
+          "basic": false
+        },
+        {
+          "id": "ai-l25",
+          "name": "Chứng chỉ trọng tâm theo hướng",
+          "details": "Nền tảng: AWS AI Practitioner hoặc Azure AI-900; triển khai: AWS ML Engineer Associate hoặc Azure AI-102; nâng cao/GenAI: Google Professional ML Engineer hoặc Databricks Generative AI Engineer Associate. Chọn tối đa 2.",
+          "basic": false
+        },
+        {
+          "id": "ai-l26",
+          "name": "Phỏng vấn coding, ML theory và ML system design",
+          "details": "Python/DSA, xác suất, ML fundamentals, câu hỏi mở về thiết kế hệ thống gợi ý, phát hiện gian lận, chatbot RAG, đánh giá mô hình, triển khai và chi phí.",
+          "basic": false
+        },
+        {
+          "id": "ai-l27",
+          "name": "CV, LinkedIn và câu chuyện nghề nghiệp",
+          "details": "CV 1 trang nhấn mạnh kết quả đo lường; portfolio online; LinkedIn và GitHub đồng bộ; chuẩn bị câu trả lời 'vì sao AI' và 'bạn đã triển khai gì thật?'.",
+          "basic": false
+        },
+        {
+          "id": "ai-l28",
+          "name": "Chiến dịch ứng tuyển hoặc hồ sơ nghiên cứu",
+          "details": "30-50 đơn cho vị trí phù hợp hoặc 5-8 hồ sơ thạc sĩ/tiến sĩ (SOP, thư giới thiệu, GRE/IELTS nếu trường yêu cầu); theo dõi phản hồi và rút kinh nghiệm.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Portfolio AI trực tuyến",
+          "description": "Trang portfolio gồm 3 case study, link demo, repo sạch và phần 'giới hạn & bài học'. Có bản tóm tắt tiếng Anh cho mỗi dự án.",
+          "acceptanceCriteria": [
+            "Mỗi dự án có baseline, số liệu đánh giá, phân tích lỗi và giới hạn rõ ràng",
+            "Có ít nhất 2 demo trực tuyến (API/Streamlit/Hugging Face Spaces)",
+            "Không có API key bí mật hoặc dữ liệu cá nhân trong repo",
+            "Mỗi case study trả lời được: giải quyết vấn đề gì, tốt đến đâu, chi phí bao nhiêu?"
+          ],
+          "evidence": "Link portfolio, repo GitHub, video demo và CV đồng bộ."
+        },
+        {
+          "name": "Chiến dịch ứng tuyển và mock interview",
+          "description": "Nộp 30-50 vị trí AI/ML/MLOps phù hợp; thực hiện ít nhất 4 buổi mock gồm coding, ML theory, ML system design và behavioral; làm 1-2 bài take-home.",
+          "acceptanceCriteria": [
+            "Tối thiểu 30 đơn ứng tuyển được theo dõi",
+            "Có ít nhất 4 buổi mock với ghi chú cải thiện",
+            "Trình bày một dự án AI trong 5 phút bằng cả tiếng Việt và tiếng Anh",
+            "Nhận ít nhất 1 offer hoặc 2 phản hồi tích cực từ vòng chuyên môn"
+          ],
+          "evidence": "Bảng pipeline, ghi chú mock, bài take-home và offer/phản hồi."
+        }
+      ],
+      "milestone": "Portfolio 3 case study AI, CV và kỹ năng phỏng vấn sẵn sàng; có 1-2 chứng chỉ phù hợp hoặc hồ sơ nghiên cứu hoàn chỉnh; nhận offer thực tập/junior hoặc được nhận vào chương trình sau đại học.",
+      "checklist": [
+        "Tôi có 3 dự án AI khác nhau, mỗi dự án có số liệu đánh giá trung thực",
+        "Tôi giải thích được bias-variance, overfitting, data leakage, precision/recall và cách đánh giá LLM",
+        "Tôi thiết kế được hệ thống RAG hoặc hệ thống ML đơn giản trên bảng trắng",
+        "Tôi trả lời được câu hỏi 'Chi phí, độ trễ và rủi ro của hệ thống bạn xây là gì?'",
+        "Tôi đã nộp tối thiểu 30 đơn hoặc 5-8 hồ sơ sau đại học và có phương án dự phòng"
+      ]
+    }
+  ],
+  "certifications": {
+    "note": "AI là ngành mà nhà tuyển dụng kiểm tra năng lực thực tế rất kỹ: dự án, toán, khả năng đánh giá mô hình và triển khai quan trọng hơn số chứng chỉ. Chứng chỉ nền tảng (AI Practitioner/AI-900) hữu ích để làm quen thuật ngữ cloud AI; chứng chỉ associate phù hợp khi bạn đã có dự án triển khai thật. Với Research Scientist, bằng thạc sĩ/tiến sĩ và công bố khoa học quan trọng hơn mọi chứng chỉ. Không nên học quá 2 chứng chỉ kỹ thuật trong 12 tháng.",
+    "degrees": [
+      {
+        "name": "Bằng Cử nhân/Kỹ sư Trí tuệ nhân tạo, Khoa học máy tính, Khoa học dữ liệu, CNTT hoặc ngành định lượng (Toán, Thống kê, Điện tử-Viễn thông)",
+        "level": "Đại học",
+        "priority": "Nền tảng ưu tiên hàng đầu",
+        "when": "Tốt nghiệp đại học",
+        "why": "Cung cấp nền tảng toán, lập trình, học máy và hệ thống. Phần lớn vị trí AI Engineer/ML Engineer chấp nhận bằng cử nhân nếu ứng viên có portfolio và kỹ năng triển khai tốt.",
+        "advice": "Nếu học ngành gần hoặc trái ngành, cần bù đại số tuyến tính, xác suất, giải tích, học máy và có ít nhất 2 dự án AI thực chất. Giữ GPA từ 3.0/4.0 nếu muốn học cao học; với đi làm, dự án và thực tập quan trọng hơn."
+      },
+      {
+        "name": "Thạc sĩ Trí tuệ nhân tạo / Khoa học máy tính / Học máy",
+        "level": "Sau đại học",
+        "priority": "Nâng cao, rất có lợi cho Research và R&D",
+        "when": "Học liên tục sau đại học hoặc sau 1-2 năm đi làm",
+        "why": "Nhiều vị trí Research Scientist, Algorithm Engineer, Applied Scientist và chương trình R&D tại tập đoàn công nghệ ưu tiên hoặc yêu cầu thạc sĩ/tiến sĩ. Thạc sĩ cũng giúp đi sâu vào lý thuyết học sâu, xác suất, tối ưu và nghiên cứu.",
+        "advice": "Không bắt buộc cho AI Application Engineer, MLOps Engineer hay ML Engineer ứng dụng. Nếu học, chọn chương trình có lab mạnh, đồ án thực tế, cơ hội trợ giảng/học bổng; đừng học chỉ để có bằng mà không làm nghiên cứu."
+      },
+      {
+        "name": "Tiến sĩ Trí tuệ nhân tạo / Khoa học máy tính",
+        "level": "Sau đại học",
+        "priority": "Tùy chọn cho Research Scientist, giảng viên, R&D chuyên sâu",
+        "when": "Sau thạc sĩ hoặc học thẳng nếu có nền tảng nghiên cứu và học bổng tốt",
+        "why": "Cần cho phần lớn vị trí giảng viên đại học, nghiên cứu viên chính và nhiều vị trí Research Scientist tại phòng thí nghiệm công nghiệp.",
+        "advice": "Chỉ nên theo đuổi nếu bạn thực sự thích làm nghiên cứu, chịu được sự không chắc chắn và có định hướng đề tài. Thử làm Research Assistant 6-12 tháng trước khi cam kết 4-5 năm."
+      }
+    ],
+    "recommended": [
+      {
+        "id": "aws-ai-practitioner",
+        "name": "AWS Certified AI Practitioner (AIF-C01)",
+        "provider": "Amazon Web Services (AWS)",
+        "priority": "Ưu tiên",
+        "suggestedWhen": "Tháng 10 - 18",
+        "why": "Chứng chỉ nền tảng về AI/ML và Generative AI trên AWS: khái niệm, dịch vụ, use case, an toàn và chi phí. Phù hợp để hệ thống hóa kiến thức cloud AI và làm đẹp CV fresher.",
+        "note": "Không đủ để chứng minh năng lực xây mô hình; phải đi kèm dự án. Có thể thay bằng Microsoft Azure AI Fundamentals (AI-900) hoặc Google Cloud Digital Leader/Generative AI learning path nếu thị trường mục tiêu dùng nền tảng khác."
+      },
+      {
+        "id": "aws-ml-engineer-associate",
+        "name": "AWS Certified Machine Learning Engineer - Associate (MLA-C01)",
+        "provider": "Amazon Web Services (AWS)",
+        "priority": "Ưu tiên",
+        "suggestedWhen": "Tháng 18 - 27",
+        "why": "Phù hợp với ML Engineer/MLOps: dữ liệu, feature engineering, huấn luyện, đánh giá, triển khai và giám sát mô hình trên AWS. Có giá trị thực hành cao hơn chứng chỉ AI Practitioner.",
+        "note": "Yêu cầu đã có kinh nghiệm với Python, ML và các dịch vụ AWS cơ bản (SageMaker, S3, Glue, CloudWatch...). Có thể thay bằng Azure AI-102 hoặc Google Professional ML Engineer nếu theo nền tảng đó."
+      },
+      {
+        "id": "azure-ai-engineer-associate",
+        "name": "Microsoft Certified: Azure AI Engineer Associate (AI-102)",
+        "provider": "Microsoft",
+        "priority": "Nên có",
+        "suggestedWhen": "Tháng 18 - 27",
+        "why": "Phù hợp với AI Application Engineer trên Azure: Azure AI Search, vision, language, OpenAI/Azure AI Foundry, bảo mật và triển khai giải pháp AI.",
+        "note": "Lựa chọn thay thế cho AWS MLA nếu doanh nghiệp mục tiêu dùng Azure. Có thể học cùng lúc với dự án RAG/LLM để áp dụng ngay."
+      },
+      {
+        "id": "google-professional-ml-engineer",
+        "name": "Google Cloud Professional Machine Learning Engineer",
+        "provider": "Google Cloud",
+        "priority": "Nên có cho mức nâng cao",
+        "suggestedWhen": "Tháng 24 - 33",
+        "why": "Chứng chỉ chuyên gia, đánh giá toàn diện thiết kế hệ thống ML, tự động hóa pipeline, tối ưu mô hình, giám sát và vận hành trên Google Cloud. Có giá trị cao cho ML Engineer/MLOps.",
+        "note": "Khó và đòi hỏi thực hành GCP thật. Chỉ chọn nếu doanh nghiệp mục tiêu dùng GCP hoặc bạn muốn làm dự án quốc tế; không nên là chứng chỉ đầu tiên."
+      },
+      {
+        "id": "databricks-generative-ai-engineer",
+        "name": "Databricks Certified Generative AI Engineer Associate",
+        "provider": "Databricks",
+        "priority": "Nên có cho hướng LLM/GenAI",
+        "suggestedWhen": "Tháng 24 - 33",
+        "why": "Tập trung vào ứng dụng LLM/GenAI: RAG, vector search, fine-tuning, đánh giá, agent và triển khai trên nền tảng Databricks. Phù hợp nếu bạn muốn làm AI Application Engineer trong doanh nghiệp dữ liệu lớn.",
+        "note": "Chỉ nên thi sau khi đã có một dự án RAG/LLM thực tế. Không thay thế nền tảng học máy và đánh giá mô hình."
+      },
+      {
+        "id": "deeplearning-ai-specialization",
+        "name": "DeepLearning.AI Deep Learning Specialization (hoặc TensorFlow Developer Professional Certificate)",
+        "provider": "DeepLearning.AI (Coursera)",
+        "priority": "Tùy chọn",
+        "suggestedWhen": "Tháng 7 - 15",
+        "why": "Lộ trình học có cấu trúc về mạng nơ-ron, CNN, RNN, tối ưu hóa và chiến lược dự án ML; hữu ích cho người mới cần khung học.",
+        "note": "Đây là chứng chỉ hoàn thành khóa học, không phải chứng chỉ chuyên môn được kiểm định độc lập. Giá trị nằm ở bài tập và dự án bạn làm, không nằm ở tấm bằng."
+      }
+    ],
+    "english": [
+      {
+        "name": "IELTS / TOEFL iBT",
+        "target": "IELTS 6.5+ (tốt nhất 7.0+ cho học bổng) hoặc TOEFL iBT 90+ nếu dự định học thạc sĩ/tiến sĩ quốc tế",
+        "when": "Thi từ tháng 15-21 nếu học cao học; trước khi ứng tuyển 3-6 tháng nếu đi làm",
+        "why": "Tài liệu AI, paper và khóa học chất lượng cao chủ yếu bằng tiếng Anh; chương trình sau đại học yêu cầu chứng chỉ tiếng Anh."
+      },
+      {
+        "name": "TOEIC hoặc tiếng Anh kỹ thuật cho đi làm",
+        "target": "TOEIC 750+ hoặc tương đương; đọc paper, viết mô tả thí nghiệm và trình bày dự án bằng tiếng Anh",
+        "when": "Thi trước khi ứng tuyển 3-6 tháng",
+        "why": "Phỏng vấn tại công ty đa quốc gia và làm việc với team toàn cầu yêu cầu đọc/viết tài liệu kỹ thuật và giao tiếp cơ bản bằng tiếng Anh."
+      },
+      {
+        "name": "Tiếng Anh học thuật cho nghiên cứu",
+        "target": "Đọc hiểu paper, viết abstract và trình bày seminar 10-15 phút",
+        "when": "Luyện từ giai đoạn 2-3",
+        "why": "Kỹ năng này quyết định tốc độ học và khả năng làm nghiên cứu, viết báo cáo hoặc luận văn."
+      }
+    ],
+    "suggestedSequence": [
+      "Tháng 7 - 15: DeepLearning.AI Deep Learning Specialization hoặc khóa học nền tảng nếu cần khung học (tùy chọn)",
+      "Tháng 10 - 18: AWS Certified AI Practitioner hoặc Microsoft AI-900",
+      "Tháng 18 - 27: AWS Machine Learning Engineer Associate hoặc Azure AI-102 (chọn 1 theo nền tảng mục tiêu)",
+      "Tháng 24 - 33: Google Professional ML Engineer hoặc Databricks Generative AI Engineer Associate (chỉ chọn nếu đúng hướng)",
+      "Không khuyến khích: thi 4-5 chứng chỉ AI khác nhau khi chưa có dự án triển khai thực tế; học thuộc câu hỏi thi mà không hiểu mô hình"
+    ]
+  },
+  "portfolio": {
+    "goal": "Chứng minh bạn không chỉ biết gọi API hay huấn luyện mô hình trên notebook, mà còn đánh giá trung thực, triển khai được và hiểu rủi ro, chi phí của hệ thống AI.",
+    "mustHave": [
+      "1 dự án ML cổ điển end-to-end có baseline, so sánh mô hình, phân tích lỗi và model card",
+      "1 dự án học sâu (CV/NLP) hoặc nghiên cứu có báo cáo thí nghiệm rõ ràng",
+      "1 dự án LLM/RAG được đánh giá với bộ câu hỏi, guardrails và phân tích chi phí/độ trễ",
+      "1 pipeline MLOps hoặc bằng chứng triển khai: FastAPI, Docker, CI/CD, monitoring",
+      "README chuyên nghiệp, video demo 2-3 phút và phần 'giới hạn & bài học' trung thực"
+    ],
+    "projectIdeas": [
+      "Trợ lý tra cứu tài liệu nội bộ bằng RAG có trích dẫn nguồn, phát hiện câu hỏi ngoài phạm vi và đánh giá câu trả lời",
+      "Hệ thống phát hiện bất thường trong giao dịch hoặc log hệ thống với phân tích lỗi theo nhóm",
+      "Phân loại/trích xuất thông tin hóa đơn, hợp đồng hoặc báo cáo y tế ẩn danh với đánh giá theo trường thông tin",
+      "Mô hình dự đoán rời bỏ khách hàng kèm dashboard giải thích yếu tố ảnh hưởng và khuyến nghị hành động",
+      "Pipeline tự động cập nhật mô hình khi có dữ liệu mới và giám sát data drift",
+      "Tái lập một paper nhỏ (vision, NLP hoặc tối ưu) và so sánh trung thực với kết quả công bố"
+    ],
+    "channels": [
+      "GitHub với repo được ghim, README có hình ảnh và kết quả",
+      "Hugging Face Spaces hoặc Streamlit/FastAPI demo trực tuyến",
+      "Notion/website portfolio có 3 case study ngắn gọn",
+      "LinkedIn và blog kỹ thuật (tùy chọn) để chia sẻ bài học triển khai"
+    ]
+  },
+  "jobReadiness": {
+    "entryRoles": [
+      "Thực tập sinh / Fresher Machine Learning Engineer",
+      "Junior AI Application Engineer / LLM Engineer",
+      "Junior Computer Vision / NLP Engineer",
+      "Junior MLOps / AI Platform Engineer",
+      "Research Assistant / Thực tập sinh R&D (nếu có nền tảng nghiên cứu)"
+    ],
+    "technicalInterview": [
+      "Python và coding: xử lý mảng/chuỗi, hash map, cây, DP cơ bản; code sạch và phân tích độ phức tạp",
+      "ML fundamentals: bias-variance, regularization, overfitting, cross-validation, precision/recall, ROC-AUC, các loại mô hình cây và linear model",
+      "Deep learning: backpropagation, CNN, RNN, attention, transformer, batch norm, dropout, các vấn đề khi huấn luyện",
+      "LLM/GenAI: RAG, embedding, vector search, prompt design, fine-tuning (LoRA/QLoRA), đánh giá hallucination, guardrails, chi phí/độ trễ",
+      "ML system design: thiết kế hệ thống gợi ý, phát hiện gian lận, chatbot hỏi đáp, pipeline huấn luyện/triển khai và giám sát",
+      "SQL và dữ liệu: JOIN, window function, xử lý dữ liệu thiếu, thiết kế bảng đánh giá",
+      "Take-home assignment: xây mô hình/demo trong 1-3 ngày và bảo vệ lựa chọn, giới hạn"
+    ],
+    "behavioralInterview": [
+      "Kể về một mô hình/dự án AI bạn làm; vì sao chọn baseline đó và kết quả có thực sự tốt không?",
+      "Kể về một lần mô hình của bạn thất bại hoặc cho kết quả sai; bạn phát hiện và xử lý thế nào?",
+      "Bạn cân bằng giữa độ chính xác, độ trễ, chi phí và trải nghiệm người dùng ra sao?",
+      "Bạn từng phát hiện thiên lệch dữ liệu hoặc rủi ro đạo đức chưa? Bạn đã làm gì?",
+      "Bạn học một paper/kỹ thuật mới như thế nào? Cho ví dụ cụ thể"
+    ],
+    "cvTips": [
+      "Nêu rõ hướng ứng tuyển: ML Engineer, AI Application Engineer, MLOps hay Research; không ghi chung chung 'AI Engineer'",
+      "Mỗi dự án ghi: bài toán → dữ liệu → mô hình → metric → triển khai → kết quả/chi phí",
+      "Tránh liệt kê mọi mô hình/thư viện bạn từng nghe; chỉ ghi thứ bạn dùng thật và giải thích được",
+      "Với công việc nghiên cứu, dùng CV học thuật riêng kèm công bố, poster, kinh nghiệm lab",
+      "Đính kèm GitHub/portfolio và video demo ngay đầu CV; chuẩn bị bản tiếng Anh nếu ứng tuyển công ty đa quốc gia"
+    ],
+    "whereToApply": [
+      "Công ty sản phẩm AI, công ty công nghệ lớn, fintech, thương mại điện tử, logistics, y tế số và giáo dục số",
+      "Phòng R&D của tập đoàn, viện nghiên cứu, trung tâm AI của trường đại học",
+      "Startup AI/GenAI, công ty tư vấn và tích hợp hệ thống AI",
+      "Công ty outsourcing có dự án AI/Data cho khách hàng quốc tế",
+      "LinkedIn, ITviec, TopDev, VietnamWorks, TopCV, cộng đồng AI và các chương trình thực tập R&D"
+    ],
+    "checklist": [
+      "Tôi có 3 dự án AI với số liệu đánh giá trung thực và demo chạy được",
+      "Tôi giải thích được các khái niệm ML/DL/LLM cốt lõi mà không học vẹt",
+      "Tôi làm được một bài coding medium và một bài ML system design cơ bản",
+      "Tôi có ít nhất 1 chứng chỉ phù hợp hoặc kinh nghiệm thực tập/research",
+      "Tôi có CV tiếng Việt và tiếng Anh được review bởi ít nhất 2 người",
+      "Tôi đã tham gia ít nhất 4 buổi mock interview và ghi lại điểm cần cải thiện",
+      "Tôi đã nộp tối thiểu 30 đơn hoặc 5-8 hồ sơ sau đại học đúng hạn"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Học AI có bắt buộc học thạc sĩ không?",
+      "answer": "Không bắt buộc cho phần lớn vị trí ứng dụng: AI/LLM Application Engineer, MLOps Engineer, nhiều vị trí ML Engineer và CV/NLP Engineer chấp nhận cử nhân có portfolio tốt. Tuy nhiên, Research Scientist, Algorithm Engineer tại phòng thí nghiệm lớn, giảng viên và một số chương trình R&D ưu tiên hoặc yêu cầu thạc sĩ/tiến sĩ. Hãy xác định mục tiêu cụ thể và xem 10-15 JD thực tế trước khi quyết định học cao học."
+    },
+    {
+      "question": "Toán yếu có học được AI không?",
+      "answer": "Có thể nếu bạn chịu bù nền tảng từ từ. Bạn không cần là thiên tài toán, nhưng cần hiểu đại số tuyến tính, đạo hàm, xác suất và thống kê ở mức ứng dụng để không trở thành người chỉ biết gọi API. Giai đoạn 1 dành ít nhất 4-5 tháng cho toán và Python; học kèm ví dụ lập trình bằng NumPy sẽ dễ hiểu hơn học công thức thuần túy."
+    },
+    {
+      "question": "Học AI có cần mua GPU đắt tiền không?",
+      "answer": "Không cần ở giai đoạn đầu. Google Colab, Kaggle Notebook, GPU cloud thuê theo giờ hoặc credit của các nhà cung cấp là đủ cho hầu hết dự án học tập. Hãy dùng mô hình nhỏ, transfer learning, dataset vừa phải và tận dụng API/LLM có sẵn trước khi nghĩ đến huấn luyện mô hình lớn. Đầu tư vào kiến thức tối ưu chi phí quan trọng hơn mua phần cứng."
+    },
+    {
+      "question": "AI Engineer khác Data Scientist thế nào?",
+      "answer": "Data Scientist thiên về đặt câu hỏi kinh doanh, thống kê, thí nghiệm và xây mô hình để tìm insight hoặc dự đoán; AI Engineer/ML Engineer thiên về kỹ thuật xây dựng, triển khai, tối ưu và vận hành hệ thống AI trong sản phẩm. Hai vai trò chồng lấn nhiều, đặc biệt ở công ty nhỏ. Khi làm portfolio, hãy chọn hướng chính và thể hiện rõ thế mạnh của mình."
+    }
+  ]
+}

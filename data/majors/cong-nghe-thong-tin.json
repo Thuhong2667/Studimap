@@ -1,0 +1,711 @@
+{
+  "id": "cong-nghe-thong-tin",
+  "slug": "cong-nghe-thong-tin",
+  "name": "Công nghệ thông tin",
+  "shortName": "CNTT",
+  "icon": "bi-code-square",
+  "tagline": "Nền tảng rộng, nhiều hướng đi: web, backend, mobile, DevOps và cloud.",
+  "summary": "Chuyên ngành CNTT trang bị kiến thức bao quát về lập trình, cơ sở dữ liệu, mạng máy tính, hệ điều hành và phát triển ứng dụng. Đây là lựa chọn phù hợp nếu bạn chưa muốn khóa mình vào một hướng hẹp: sau 1-2 năm học nền tảng, bạn có thể rẽ sang phát triển web, backend, mobile hoặc DevOps/cloud. Lộ trình dưới đây được thiết kế theo hướng 'T-shaped': vững nền tảng chung, chọn một hướng chuyên sâu từ giai đoạn 3 và xây portfolio đủ sức cạnh tranh cho vị trí thực tập, fresher, junior.",
+  "idealFor": [
+    "Thích làm ra sản phẩm có thể dùng được, nhìn thấy kết quả trực quan",
+    "Muốn giữ nhiều lựa chọn nghề nghiệp trước khi chọn chuyên sâu",
+    "Sẵn sàng tự học, làm dự án ngoài giờ học trên trường",
+    "Thích giải quyết vấn đề bằng công nghệ, chấp nhận debug và sửa lỗi nhiều lần"
+  ],
+  "realityCheck": "CNTT không chỉ là 'viết code'. Phần lớn thời gian của người đi làm là đọc yêu cầu, đọc code cũ, debug, viết test, trao đổi với đồng đội và học công cụ mới. Học rộng là lợi thế ở năm đầu, nhưng đến năm 3 bạn phải chọn một hướng đủ sâu để có portfolio thuyết phục. Bằng đại học giúp vượt bộ lọc CV ở nhiều doanh nghiệp, còn quyết định tuyển dụng lại nằm ở dự án, tư duy và khả năng học hỏi.",
+  "duration": {
+    "minMonths": 24,
+    "recommendedMonths": 30,
+    "maxMonths": 36,
+    "hoursPerWeek": "12-15 giờ/tuần",
+    "scheduleNote": "Phân bổ gợi ý: 7-9 giờ học kiến thức mới, 4-5 giờ làm dự án, 1-2 giờ ôn tập và viết ghi chú. Giai đoạn 3 có thể tăng lên 18-20 giờ/tuần nếu đang thực tập. Tổng thời lượng ước tính khoảng 1.500-1.800 giờ học có chủ đích."
+  },
+  "careerPaths": [
+    {
+      "id": "fullstack-web",
+      "name": "Full-stack Web Developer",
+      "description": "Xây dựng cả giao diện và backend cho ứng dụng web: từ trang landing page đến sản phẩm có đăng nhập, thanh toán, quản trị.",
+      "entryRoles": ["Thực tập sinh phát triển web", "Junior Full-stack Developer", "Frontend Developer"],
+      "keySkills": ["HTML/CSS/JavaScript", "React hoặc Vue", "Node.js/Java/PHP", "REST API", "SQL", "Docker cơ bản", "CI/CD"],
+      "growthPath": "Junior → Mid-level → Senior → Tech Lead hoặc chuyển sang Product/Architecture"
+    },
+    {
+      "id": "backend",
+      "name": "Backend Developer",
+      "description": "Thiết kế API, xử lý nghiệp vụ, tối ưu cơ sở dữ liệu và đảm bảo hệ thống ổn định, bảo mật, có thể mở rộng.",
+      "entryRoles": ["Thực tập sinh backend", "Junior Backend Developer", "Junior Software Engineer"],
+      "keySkills": ["Một ngôn ngữ backend (Java/Go/Node.js/Python)", "SQL nâng cao", "Thiết kế API", "Xác thực và phân quyền", "Testing", "Docker", "Message queue cơ bản"],
+      "growthPath": "Junior Backend → Backend Engineer → Senior Backend → System Architect"
+    },
+    {
+      "id": "mobile",
+      "name": "Mobile Developer",
+      "description": "Phát triển ứng dụng di động đa nền tảng hoặc native, quan tâm đến trải nghiệm người dùng, hiệu năng và vòng đời phát hành ứng dụng.",
+      "entryRoles": ["Thực tập sinh mobile", "Junior Flutter/React Native Developer", "Junior Android/iOS Developer"],
+      "keySkills": ["Flutter hoặc React Native", "State management", "Gọi API và xử lý offline", "UI/UX cơ bản", "Kiểm thử ứng dụng", "Phát hành app"],
+      "growthPath": "Junior Mobile → Mobile Engineer → Senior Mobile → Mobile Tech Lead"
+    },
+    {
+      "id": "devops-cloud",
+      "name": "DevOps / Cloud Engineer",
+      "description": "Tự động hóa triển khai, quản lý hạ tầng đám mây, giám sát hệ thống và rút ngắn thời gian đưa code lên môi trường thật.",
+      "entryRoles": ["Thực tập sinh DevOps", "Junior DevOps Engineer", "Cloud Support Engineer", "Site Reliability Engineer (SRE) tập sự"],
+      "keySkills": ["Linux", "Git", "Docker", "CI/CD", "Một cloud (AWS/Azure/GCP)", "Terraform", "Kubernetes", "Monitoring và logging"],
+      "growthPath": "Junior DevOps → DevOps Engineer → Senior DevOps/SRE → Platform Engineer / Cloud Architect"
+    }
+  ],
+  "skillsNeeded": {
+    "foundation": [
+      {
+        "name": "Tư duy lập trình và cấu trúc dữ liệu căn bản",
+        "outcome": "Tự tin với một ngôn ngữ (Python, JavaScript hoặc Java/C), dùng đúng mảng, hash map, stack, queue và phân tích Big-O."
+      },
+      {
+        "name": "Git và quy trình cộng tác",
+        "outcome": "Quản lý mã nguồn bằng branch, pull request, code review; không đưa khóa bí mật lên repo công khai."
+      },
+      {
+        "name": "SQL và thiết kế cơ sở dữ liệu quan hệ",
+        "outcome": "Thiết kế schema 5-10 bảng, viết JOIN/GROUP BY/subquery, hiểu transaction và index cơ bản."
+      },
+      {
+        "name": "Mạng máy tính, HTTP và Linux",
+        "outcome": "Hiểu luồng request từ trình duyệt tới server, đọc log, dùng curl/Postman, thao tác terminal."
+      },
+      {
+        "name": "HTML/CSS/JavaScript căn bản",
+        "outcome": "Tự làm trang web responsive, hiểu DOM, event, fetch API và bố cục Flexbox/Grid."
+      }
+    ],
+    "specialized": [
+      {
+        "name": "Phát triển ứng dụng web hoặc mobile",
+        "outcome": "Xây được ứng dụng có giao diện, xác thực, phân quyền, dữ liệu thật và deploy trực tuyến."
+      },
+      {
+        "name": "Thiết kế và bảo mật REST API",
+        "outcome": "Thiết kế endpoint nhất quán, validate dữ liệu, xử lý lỗi, xác thực JWT/session và phân quyền theo vai trò."
+      },
+      {
+        "name": "Kiểm thử và chất lượng mã nguồn",
+        "outcome": "Viết unit/integration test cho phần quan trọng, dùng lint/format, review code và xử lý bug có hệ thống."
+      },
+      {
+        "name": "Docker, CI/CD và triển khai cơ bản",
+        "outcome": "Đóng gói ứng dụng bằng Docker, cấu hình pipeline chạy test/build/deploy tự động, quản lý biến môi trường."
+      },
+      {
+        "name": "Làm việc nhóm theo Agile",
+        "outcome": "Ước lượng task, chia nhỏ công việc, họp stand-up, nhận/gửi code review và viết tài liệu kỹ thuật ngắn gọn."
+      }
+    ],
+    "advanced": [
+      {
+        "name": "Thiết kế hệ thống và kiến trúc phần mềm",
+        "outcome": "So sánh monolith và microservices, hiểu caching, message queue, load balancing, xử lý lỗi và khả năng mở rộng."
+      },
+      {
+        "name": "Tối ưu hiệu năng và quan sát hệ thống",
+        "outcome": "Tìm và sửa N+1 query, tối ưu index, đo thời gian phản hồi, đọc log/metric, đặt cảnh báo cơ bản."
+      },
+      {
+        "name": "Bảo mật ứng dụng",
+        "outcome": "Phòng tránh OWASP Top 10, quản lý secret, rate limiting, xác thực an toàn, cập nhật dependency."
+      },
+      {
+        "name": "Hạ tầng đám mây và tự động hóa",
+        "outcome": "Hiểu IAM, mạng VPC, compute, storage, database trên một cloud; dùng Terraform hoặc Kubernetes ở mức nền tảng nếu theo DevOps."
+      },
+      {
+        "name": "Ra quyết định kỹ thuật có bằng chứng",
+        "outcome": "Viết ADR/so sánh giải pháp, nêu rõ trade-off và đo lường kết quả trước-sau khi tối ưu."
+      }
+    ],
+    "soft": [
+      {
+        "name": "Giao tiếp kỹ thuật và viết tài liệu",
+        "outcome": "Viết README, mô tả bug, tài liệu API và trình bày kiến trúc dự án trong 5 phút."
+      },
+      {
+        "name": "Tiếng Anh kỹ thuật",
+        "outcome": "Đọc tài liệu chính thức, tìm lỗi bằng tiếng Anh, viết commit/README và trả lời phỏng vấn cơ bản."
+      },
+      {
+        "name": "Tư duy sản phẩm và người dùng",
+        "outcome": "Đặt câu hỏi về nhu cầu người dùng, ưu tiên tính năng theo giá trị và chi phí, không chỉ theo sở thích công nghệ."
+      },
+      {
+        "name": "Học hỏi liên tục và phản hồi",
+        "outcome": "Chủ động hỏi, nhận code review, ghi lại bài học sau mỗi dự án và duy trì nhịp học đều."
+      }
+    ]
+  },
+  "roadmap": [
+    {
+      "id": "cntt-gd1",
+      "order": 1,
+      "title": "Giai đoạn 1 · Nền tảng lập trình và tư duy máy tính",
+      "level": "Cơ bản",
+      "monthRange": "Tháng 1 - 6",
+      "startMonth": 1,
+      "endMonth": 6,
+      "weeks": 24,
+      "goal": "Xây nền tảng lập trình vững chắc, làm quen với web, dữ liệu, Git và môi trường Linux để học nâng cao mà không bị hổng kiến thức.",
+      "skills": [
+        "Tư duy lập trình",
+        "Cấu trúc dữ liệu và giải thuật căn bản",
+        "HTML/CSS/JavaScript cơ bản",
+        "Git và GitHub",
+        "SQL căn bản",
+        "Mạng máy tính, HTTP và Linux cơ bản"
+      ],
+      "lessons": [
+        {
+          "id": "cntt-l01",
+          "name": "Nhập môn lập trình với Python hoặc C",
+          "details": "Biến, kiểu dữ liệu, điều kiện, vòng lặp, hàm, mảng, chuỗi, đọc ghi file và xử lý lỗi. Chọn một ngôn ngữ và học thật chắc cú pháp trước khi học framework.",
+          "basic": true
+        },
+        {
+          "id": "cntt-l02",
+          "name": "Cấu trúc dữ liệu và giải thuật căn bản",
+          "details": "Big-O, mảng, danh sách liên kết, stack, queue, hash table, tìm kiếm, sắp xếp, đệ quy, BFS/DFS. Luyện 100-150 bài easy/medium.",
+          "basic": true
+        },
+        {
+          "id": "cntt-l03",
+          "name": "HTML, CSS và JavaScript cơ bản",
+          "details": "Cấu trúc trang, semantic HTML, Flexbox/Grid, responsive, DOM, event, fetch API và JSON. Chưa cần framework ở giai đoạn này.",
+          "basic": true
+        },
+        {
+          "id": "cntt-l04",
+          "name": "Git, GitHub và quy trình làm việc cá nhân",
+          "details": "Commit, branch, merge, pull request, giải quyết conflict, .gitignore, viết README và bảo vệ khóa bí mật.",
+          "basic": true
+        },
+        {
+          "id": "cntt-l05",
+          "name": "Cơ sở dữ liệu quan hệ và SQL căn bản",
+          "details": "Mô hình quan hệ, khóa, chuẩn hóa cơ bản, SELECT/JOIN/GROUP BY, INSERT/UPDATE/DELETE, transaction và index nhập môn.",
+          "basic": true
+        },
+        {
+          "id": "cntt-l06",
+          "name": "Mạng máy tính, HTTP và Linux căn bản",
+          "details": "IP, DNS, TCP/UDP, HTTP/HTTPS, status code, CORS; lệnh Linux thường dùng, SSH, quyền file và biến môi trường.",
+          "basic": true
+        }
+      ],
+      "projects": [
+        {
+          "name": "Trang web cá nhân responsive",
+          "description": "Xây trang giới thiệu bản thân bằng HTML/CSS/JavaScript thuần, deploy miễn phí lên GitHub Pages hoặc Vercel.",
+          "acceptanceCriteria": [
+            "Responsive tốt ở 360px, 768px và 1280px",
+            "Có ít nhất 1 tương tác JavaScript (menu, dark mode hoặc lọc dự án)",
+            "Điểm Lighthouse Performance/Accessibility tối thiểu 90",
+            "README mô tả cách chạy và công nghệ sử dụng"
+          ],
+          "evidence": "Link demo trực tuyến + repo GitHub + ảnh chụp Lighthouse."
+        },
+        {
+          "name": "Ứng dụng quản lý đầu việc nhỏ có cơ sở dữ liệu",
+          "description": "Làm ứng dụng CLI hoặc web đơn giản để quản lý công việc/sinh viên: thêm, sửa, xóa, tìm kiếm, thống kê; dữ liệu lưu trong SQLite hoặc MySQL.",
+          "acceptanceCriteria": [
+            "Có thiết kế bảng và file schema.sql rõ ràng",
+            "Xử lý validate dữ liệu đầu vào và thông báo lỗi thân thiện",
+            "Có ít nhất 5 truy vấn SQL có JOIN hoặc GROUP BY",
+            "Có ít nhất 5 unit test cho phần xử lý chính"
+          ],
+          "evidence": "Repo có source code, schema, seed data, test và README hướng dẫn chạy."
+        }
+      ],
+      "milestone": "Hoàn thành 2 dự án nền tảng, giải 100-150 bài tập lập trình, sử dụng thành thạo Git và giải thích được luồng dữ liệu từ trình duyệt → API → cơ sở dữ liệu.",
+      "checklist": [
+        "Tôi tự viết được chương trình 200-300 dòng mà không cần copy nguyên mẫu",
+        "Tôi dùng thành thạo ít nhất 10 lệnh Git và đã tạo pull request",
+        "Tôi viết được SELECT với JOIN, GROUP BY và subquery cơ bản",
+        "Tôi đã deploy ít nhất 1 trang web công khai",
+        "Tôi có nhật ký học tập 6 tháng và biết mình còn yếu phần nào"
+      ]
+    },
+    {
+      "id": "cntt-gd2",
+      "order": 2,
+      "title": "Giai đoạn 2 · Phát triển ứng dụng thực chiến và làm việc nhóm",
+      "level": "Cốt lõi",
+      "monthRange": "Tháng 7 - 15",
+      "startMonth": 7,
+      "endMonth": 15,
+      "weeks": 36,
+      "goal": "Thành thạo một stack phát triển ứng dụng hoàn chỉnh, biết kiểm thử, triển khai và làm việc nhóm theo quy trình phần mềm hiện đại.",
+      "skills": [
+        "JavaScript/TypeScript hoặc ngôn ngữ backend chính",
+        "Frontend framework (React/Vue) hoặc mobile framework",
+        "Backend API, xác thực và phân quyền",
+        "SQL nâng cao, ORM và migration",
+        "Kiểm thử tự động",
+        "Docker, CI/CD và deploy cloud cơ bản",
+        "Agile/Scrum và code review"
+      ],
+      "lessons": [
+        {
+          "id": "cntt-l07",
+          "name": "JavaScript ES6+ và TypeScript",
+          "details": "Closure, async/await, promise, module, destructuring, kiểu dữ liệu trong TypeScript và cấu hình dự án hiện đại.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l08",
+          "name": "Frontend framework: React hoặc Vue",
+          "details": "Component, props, state, hook, routing, form, gọi API, quản lý state và tổ chức thư mục dự án.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l09",
+          "name": "Backend API với Node.js/Express, Java Spring Boot hoặc tương đương",
+          "details": "Tầng controller-service-repository, REST API, validation, xử lý lỗi tập trung, logging, upload file và phân trang.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l10",
+          "name": "Xác thực, phân quyền và bảo mật cơ bản",
+          "details": "Session vs JWT, hash mật khẩu, refresh token, phân quyền theo vai trò, CORS, HTTPS, quản lý biến môi trường và secret.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l11",
+          "name": "SQL nâng cao, ORM, migration và transaction",
+          "details": "Index, execution plan cơ bản, window function, transaction, khóa ngoại, migration và tránh N+1 query.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l12",
+          "name": "Kiểm thử đơn vị, integration test và E2E cơ bản",
+          "details": "Jest/Vitest/JUnit, mock, test API bằng Supertest/RestAssured, Playwright/Cypress cho luồng quan trọng.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l13",
+          "name": "Docker, GitHub Actions và triển khai ứng dụng",
+          "details": "Dockerfile, docker compose, biến môi trường, pipeline test → build → deploy, deploy lên Vercel/Render/Railway hoặc VPS.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l14",
+          "name": "Agile/Scrum, Git flow và code review",
+          "details": "User story, acceptance criteria, sprint, stand-up, ước lượng story point, nhánh tính năng, pull request và phản hồi code review.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Ứng dụng full-stack có xác thực và phân quyền",
+          "description": "Chọn một bài toán gần gũi (quản lý khóa học, đặt lịch, quản lý chi tiêu, sàn bán sách cũ) và xây hoàn chỉnh từ giao diện đến API, cơ sở dữ liệu.",
+          "acceptanceCriteria": [
+            "Có đăng ký, đăng nhập, đặt lại mật khẩu hoặc xác thực email ở mức demo",
+            "Có ít nhất 2 vai trò (người dùng/quản trị) và kiểm tra quyền ở phía server",
+            "API có validation, xử lý lỗi thống nhất và tài liệu Swagger/OpenAPI hoặc Postman collection",
+            "Có unit test và integration test cho các luồng chính, coverage tối thiểu 60%",
+            "CI chạy test tự động, ứng dụng được deploy công khai"
+          ],
+          "evidence": "Link demo, repo GitHub, sơ đồ ERD, tài liệu API và ảnh chụp pipeline CI."
+        },
+        {
+          "name": "Dự án nhóm 3-4 người theo một sprint 2 tuần",
+          "description": "Cùng nhóm xây một tính năng nhỏ trong ứng dụng có sẵn hoặc sản phẩm mới; mỗi người nhận task, tạo pull request và review chéo.",
+          "acceptanceCriteria": [
+            "Có bảng phân công, issue rõ ràng và ít nhất 2 vòng code review",
+            "Mỗi thành viên có commit chất lượng và thuyết trình được phần mình làm",
+            "Có biên bản họp, quyết định kỹ thuật và phần tổng kết bài học",
+            "Không có secret hoặc dữ liệu nhạy cảm trong repo"
+          ],
+          "evidence": "Repo nhóm, lịch sử pull request, biên bản họp và slide demo 5 phút."
+        }
+      ],
+      "milestone": "Deploy được một ứng dụng full-stack hoàn chỉnh có xác thực, test và CI; giải thích được luồng dữ liệu, thiết kế cơ sở dữ liệu và lý do chọn công nghệ.",
+      "checklist": [
+        "Tôi có ít nhất 1 dự án full-stack deploy công khai",
+        "Tôi viết được test cho API và một luồng người dùng quan trọng",
+        "Tôi đã tham gia ít nhất 10 vòng code review",
+        "Tôi đọc được log lỗi từ CI và tự sửa pipeline bị đỏ",
+        "Tôi giải thích được sự khác nhau giữa session, JWT và OAuth2 ở mức khái niệm"
+      ]
+    },
+    {
+      "id": "cntt-gd3",
+      "order": 3,
+      "title": "Giai đoạn 3 · Chọn hướng chuyên sâu, capstone và thực tập",
+      "level": "Nâng cao",
+      "monthRange": "Tháng 16 - 27",
+      "startMonth": 16,
+      "endMonth": 27,
+      "weeks": 48,
+      "goal": "Chọn một hướng đi chính (web full-stack, backend, mobile hoặc DevOps/cloud), xây dự án có độ khó và có trải nghiệm thực tế qua thực tập, freelance hoặc dự án thật.",
+      "skills": [
+        "Thiết kế hệ thống và kiến trúc",
+        "Tối ưu hiệu năng, caching, bảo mật",
+        "CI/CD nâng cao, Docker Compose, cloud",
+        "Kubernetes/Terraform (nhánh DevOps)",
+        "Code review, tài liệu kiến trúc và ước lượng",
+        "Phỏng vấn thuật toán, SQL và system design cơ bản"
+      ],
+      "lessons": [
+        {
+          "id": "cntt-l15",
+          "name": "Chọn hướng chuyên sâu và lập kế hoạch học 9 tháng",
+          "details": "So sánh yêu cầu tuyển dụng thực tế của 10-15 JD cho hướng đã chọn; chọn 2-3 công nghệ cốt lõi, không chạy theo mọi framework mới.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l16",
+          "name": "Thiết kế hệ thống căn bản",
+          "details": "Monolith vs microservices, phân tầng, cache Redis, message queue, load balancing, idempotency, xử lý lỗi và trade-off.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l17",
+          "name": "Hiệu năng, quan sát hệ thống và xử lý sự cố",
+          "details": "Đo p95/p99 latency, tối ưu query và bundle, structured logging, metric, health check, alerting và điều tra lỗi.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l18",
+          "name": "Bảo mật ứng dụng theo OWASP Top 10",
+          "details": "Injection, broken access control, XSS, CSRF, SSRF, quản lý secret, rate limiting, dependency scanning và nguyên tắc đặc quyền tối thiểu.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l19",
+          "name": "Cloud nền tảng: AWS, Azure hoặc GCP",
+          "details": "IAM, mạng, compute, object storage, managed database, chi phí cơ bản và kiến trúc triển khai ứng dụng.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l20",
+          "name": "Nhánh DevOps: Kubernetes, Terraform và pipeline nâng cao",
+          "details": "Pod, Deployment, Service, Ingress, ConfigMap/Secret; hạ tầng dưới dạng mã với Terraform; môi trường staging/production.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l21",
+          "name": "Luyện phỏng vấn kỹ thuật",
+          "details": "DSA theo mẫu, SQL, câu hỏi ngôn ngữ/framework, debug code, system design mức fresher và câu hỏi hành vi STAR.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Capstone sản phẩm thật",
+          "description": "Một sản phẩm do bạn dẫn dắt, có ít nhất 10-30 người dùng thật hoặc một cộng đồng nguồn mở sử dụng. Có thể là công cụ quản lý học tập, ứng dụng đặt lịch, extension hữu ích hoặc dịch vụ nhỏ.",
+          "acceptanceCriteria": [
+            "Có tối thiểu 1 tính năng khó vượt xa CRUD (thanh toán sandbox, realtime, tìm kiếm, báo cáo, đồng bộ offline...)",
+            "Có phân quyền, audit log hoặc biện pháp bảo mật phù hợp với dữ liệu xử lý",
+            "Có CI/CD, môi trường staging/production, monitoring và kế hoạch rollback",
+            "Có tài liệu kiến trúc, ADR, hướng dẫn vận hành và bài học sau khi có người dùng thật",
+            "Có số liệu đo lường: số người dùng, p95 latency, tỷ lệ lỗi hoặc kết quả trước-sau tối ưu"
+          ],
+          "evidence": "Repo, link sản phẩm, sơ đồ kiến trúc, dashboard metric và bài viết case study 800-1.200 từ."
+        },
+        {
+          "name": "Trải nghiệm thực tế: thực tập, freelance hoặc đóng góp mã nguồn mở",
+          "description": "Tối thiểu 2-3 tháng làm việc trong môi trường có quy trình: nhận task, làm việc với code cũ, review và release. Nếu chưa xin được thực tập, hãy nhận 1-2 dự án freelance nhỏ hoặc đóng góp có ý nghĩa cho dự án mã nguồn mở.",
+          "acceptanceCriteria": [
+            "Có ít nhất 3 pull request/merge request được chấp nhận",
+            "Có thư xác nhận hoặc review từ mentor/quản lý dự án",
+            "Ghi lại 3 vấn đề thực tế đã xử lý và kết quả đo lường được",
+            "Không vi phạm bảo mật hoặc để lộ dữ liệu khách hàng"
+          ],
+          "evidence": "Thư xác nhận, link pull request, nhật ký công việc và mô tả ngắn trong CV."
+        }
+      ],
+      "milestone": "Có 1 capstone nổi bật và 1 trải nghiệm thực tế; chọn được hướng đi chính; bắt đầu nộp thực tập/junior từ tháng 22-24 và luyện phỏng vấn 2 buổi/tuần.",
+      "checklist": [
+        "Tôi đã chọn 1 hướng chính và học sâu ít nhất 6 tháng",
+        "Tôi có dự án có người dùng thật hoặc trải nghiệm thực tập 2-3 tháng",
+        "Tôi giải thích được kiến trúc dự án, điểm yếu và cách khắc phục",
+        "Tôi làm được bài test kỹ thuật 2-3 giờ dưới áp lực thời gian",
+        "Tôi có ít nhất 1 lá thư giới thiệu hoặc đánh giá từ mentor"
+      ]
+    },
+    {
+      "id": "cntt-gd4",
+      "order": 4,
+      "title": "Giai đoạn 4 · Đóng gói portfolio, chứng chỉ và chinh phục nhà tuyển dụng",
+      "level": "Sẵn sàng ứng tuyển",
+      "monthRange": "Tháng 28 - 30",
+      "startMonth": 28,
+      "endMonth": 30,
+      "weeks": 12,
+      "goal": "Chuyển toàn bộ kinh nghiệm thành hồ sơ thuyết phục, hoàn thiện 1-2 chứng chỉ có giá trị và thực hiện chiến dịch ứng tuyển có kỷ luật để nhận offer phù hợp.",
+      "skills": [
+        "Viết CV và portfolio theo hướng kết quả",
+        "Kể chuyện dự án và trả lời phỏng vấn hành vi",
+        "Phỏng vấn coding, SQL và system design",
+        "Chọn lọc và hoàn thiện chứng chỉ",
+        "Quản lý pipeline ứng tuyển và đàm phán offer"
+      ],
+      "lessons": [
+        {
+          "id": "cntt-l22",
+          "name": "Portfolio và case study dự án",
+          "details": "Chọn 2-3 dự án mạnh nhất; mỗi dự án trình bày bối cảnh, vai trò, kiến trúc, thách thức, giải pháp, kết quả đo được và bài học. Dọn repo, viết README chuyên nghiệp.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l23",
+          "name": "Chứng chỉ trọng tâm và lộ trình thi",
+          "details": "Chọn tối đa 1-2 chứng chỉ khớp hướng đi; lập kế hoạch ôn 6-10 tuần, làm đề thi thử và ghi chú kiến thức áp dụng được vào công việc.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l24",
+          "name": "Luyện phỏng vấn coding, SQL và system design",
+          "details": "150-200 bài DSA trọng tâm, 30 câu SQL, 5-7 câu system design mức fresher; luyện nói to suy nghĩ và nhận góp ý.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l25",
+          "name": "CV, LinkedIn và thương hiệu cá nhân",
+          "details": "CV 1 trang, từ khóa ATS, động từ hành động, số liệu kết quả; LinkedIn đồng bộ với CV; viết 2-3 bài chia sẻ kỹ thuật ngắn.",
+          "basic": false
+        },
+        {
+          "id": "cntt-l26",
+          "name": "Chiến dịch ứng tuyển và theo dõi pipeline",
+          "details": "Danh sách 30-50 vị trí phù hợp, phân tầng theo mức độ ưu tiên, xin referral, theo dõi trạng thái và rút kinh nghiệm sau mỗi vòng.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hồ sơ ứng tuyển hoàn chỉnh",
+          "description": "Bộ hồ sơ gồm CV, portfolio online, LinkedIn, 2 case study dự án và bộ câu trả lời phỏng vấn hành vi đã luyện tập.",
+          "acceptanceCriteria": [
+            "CV 1 trang, không có kỹ năng nào không giải thích được",
+            "Portfolio có link demo, repo và mô tả kết quả đo lường được",
+            "Có 3-5 câu chuyện STAR cho các câu hỏi thường gặp",
+            "Ít nhất 2 người (mentor/bạn cùng ngành) đã review hồ sơ"
+          ],
+          "evidence": "Link portfolio, CV bản PDF và biên bản góp ý."
+        },
+        {
+          "name": "Chiến dịch ứng tuyển 30+ vị trí",
+          "description": "Ứng tuyển có hệ thống vào các vị trí thực tập, fresher hoặc junior phù hợp; ghi chép mỗi đơn và kết quả phản hồi.",
+          "acceptanceCriteria": [
+            "Tối thiểu 30 đơn ứng tuyển chất lượng hoặc 20 đơn kèm referral",
+            "Tối thiểu 3 buổi mock interview, có ghi chú cải thiện",
+            "Có bảng theo dõi trạng thái và tỷ lệ phản hồi",
+            "Nhận được ít nhất 1 offer hoặc 3 vòng phỏng vấn thực tế"
+          ],
+          "evidence": "Bảng theo dõi ứng tuyển, email/offer và nhật ký phỏng vấn."
+        }
+      ],
+      "milestone": "Portfolio, CV và kỹ năng phỏng vấn sẵn sàng; hoàn thành 1-2 chứng chỉ trọng tâm; nhận offer thực tập/fresher hoặc có kế hoạch rõ ràng nếu kéo dài sang tháng 31-36.",
+      "checklist": [
+        "Portfolio của tôi có 2 dự án nổi bật với link demo và repo sạch",
+        "Tôi đã hoàn thành ít nhất 1 chứng chỉ nằm trong mục tiêu nghề nghiệp",
+        "Tôi có CV được ít nhất 2 người review",
+        "Tôi đã tham gia ít nhất 3 buổi mock interview",
+        "Tôi đã nộp tối thiểu 30 đơn và biết mình cần cải thiện điểm nào"
+      ]
+    }
+  ],
+  "certifications": {
+    "note": "Với ngành CNTT, thứ tự ưu tiên là: bằng đại học + portfolio dự án + kinh nghiệm thực tập > chứng chỉ chuyên môn. Chứng chỉ cloud/DevOps có thể giúp CV vượt bộ lọc và chứng minh kiến thức hệ thống, nhưng chỉ nên lấy 1-2 chứng chỉ gắn với hướng đi. Đừng lấy chứng chỉ chỉ vì muốn có thêm dòng trong CV.",
+    "degrees": [
+      {
+        "name": "Bằng Kỹ sư/Cử nhân Công nghệ thông tin (hoặc ngành gần: KTPM, KHMT, HTTT)",
+        "level": "Đại học",
+        "priority": "Nền tảng ưu tiên hàng đầu",
+        "when": "Tốt nghiệp đại học",
+        "why": "Phần lớn tập đoàn, doanh nghiệp FDI, ngân hàng, khu vực công và chương trình fresher dùng bằng đại học làm điều kiện lọc CV. Bằng cấp cũng tạo nền tảng hệ thống để học nhanh hơn.",
+        "advice": "Không nhất thiết phải là trường top nếu bạn có portfolio và thực tập tốt. Giữ GPA ở mức ổn (từ 2.8-3.0/4.0 nếu có thể), đừng để môn học ảnh hưởng quá nhiều đến thời gian làm dự án."
+      },
+      {
+        "name": "Thạc sĩ Công nghệ thông tin / Khoa học máy tính / Khoa học dữ liệu",
+        "level": "Sau đại học",
+        "priority": "Nâng cao, tùy chọn",
+        "when": "Sau 1-2 năm đi làm hoặc học liên tục nếu muốn theo nghiên cứu",
+        "why": "Có lợi thế cho R&D, kiến trúc hệ thống, data/AI, giảng dạy hoặc làm việc ở thị trường quốc tế. Không bắt buộc để trở thành lập trình viên giỏi.",
+        "advice": "Chỉ nên học nếu mục tiêu nghề nghiệp thực sự cần. Chọn chương trình có học bổng/trợ giảng hoặc liên kết doanh nghiệp; tránh học thạc sĩ chỉ để 'trốn việc làm'."
+      },
+      {
+        "name": "MBA hoặc Thạc sĩ Quản trị công nghệ",
+        "level": "Sau đại học",
+        "priority": "Tùy chọn cho hướng quản lý",
+        "when": "Sau 3-5+ năm kinh nghiệm, khi hướng tới Engineering Manager, Product Manager hoặc khởi nghiệp",
+        "why": "Bổ sung kiến thức tài chính, chiến lược, quản trị con người và sản phẩm — những phần kỹ sư thuần thường thiếu.",
+        "advice": "Không cần thiết cho 5-7 năm đầu. Kinh nghiệm dẫn dắt nhóm và kết quả dự án quan trọng hơn bằng MBA ở giai đoạn đầu."
+      }
+    ],
+    "recommended": [
+      {
+        "id": "aws-cloud-practitioner",
+        "name": "AWS Certified Cloud Practitioner (CLF-C02)",
+        "provider": "Amazon Web Services (AWS)",
+        "priority": "Ưu tiên",
+        "suggestedWhen": "Tháng 12 - 18",
+        "why": "Chứng chỉ cloud nền tảng, dễ tiếp cận, giúp hiểu các khái niệm compute, storage, database, security, chi phí và từ khóa cloud thường xuất hiện trong JD.",
+        "note": "Có thể thay bằng Microsoft Azure Fundamentals (AZ-900) hoặc Google Cloud Digital Leader nếu thị trường/doanh nghiệp mục tiêu dùng nền tảng khác. Không cần học cả ba."
+      },
+      {
+        "id": "aws-developer-or-architect-associate",
+        "name": "AWS Certified Developer - Associate (DVA-C02) hoặc AWS Certified Solutions Architect - Associate (SAA-C03)",
+        "provider": "Amazon Web Services (AWS)",
+        "priority": "Ưu tiên",
+        "suggestedWhen": "Tháng 18 - 27",
+        "why": "Chứng minh kiến thức thực hành cloud ở mức associate: triển khai ứng dụng, IAM, lưu trữ, messaging, bảo mật và kiến trúc. Rất phù hợp cho backend/full-stack/cloud.",
+        "note": "Chọn DVA nếu thiên về phát triển ứng dụng, SAA nếu thiên về kiến trúc/hạ tầng. Học kèm lab thật, không chỉ học đề."
+      },
+      {
+        "id": "github-foundations",
+        "name": "GitHub Foundations",
+        "provider": "GitHub",
+        "priority": "Nên có",
+        "suggestedWhen": "Tháng 9 - 15",
+        "why": "Xác nhận kiến thức về Git, GitHub, quy trình cộng tác, quản lý dự án và bảo mật cơ bản; khá phù hợp cho sinh viên mới đi làm.",
+        "note": "Không bắt buộc nếu bạn đã có lịch sử đóng góp GitHub và pull request thuyết phục. Có thể học GitHub Actions sau nếu theo DevOps."
+      },
+      {
+        "id": "oracle-java-se-developer",
+        "name": "Oracle Certified Professional: Java SE Developer (phiên bản LTS hiện hành)",
+        "provider": "Oracle",
+        "priority": "Tùy chọn",
+        "suggestedWhen": "Tháng 15 - 24",
+        "why": "Hữu ích nếu bạn theo backend Java và muốn chứng minh kiến thức ngôn ngữ, OOP, collections, concurrency, stream ở mức chuyên sâu.",
+        "note": "Chỉ đáng đầu tư nếu mục tiêu công việc yêu cầu Java rõ ràng. Một dự án Spring Boot tốt cộng với giải thích được JVM, GC và design pattern thường có giá trị tương đương."
+      },
+      {
+        "id": "cka",
+        "name": "Certified Kubernetes Administrator (CKA)",
+        "provider": "Linux Foundation / CNCF",
+        "priority": "Tùy chọn",
+        "suggestedWhen": "Tháng 24 - 33",
+        "why": "Chứng chỉ thực hành có giá trị cao cho DevOps/SRE; yêu cầu thao tác Kubernetes thật trong môi trường thi.",
+        "note": "Chỉ học sau khi đã vững Linux, Docker, networking và CI/CD. Là chứng chỉ nâng cao, không phù hợp để học đầu tiên."
+      },
+      {
+        "id": "hashicorp-terraform-associate",
+        "name": "HashiCorp Certified: Terraform Associate",
+        "provider": "HashiCorp",
+        "priority": "Tùy chọn",
+        "suggestedWhen": "Tháng 24 - 33",
+        "why": "Phù hợp hướng DevOps/Cloud để chứng minh khả năng quản lý hạ tầng dưới dạng mã, state, module và quy trình làm việc nhóm.",
+        "note": "Học song song với dự án Terraform thật trên AWS/Azure/GCP. Không cần thi nếu bạn theo hướng web/mobile thuần."
+      }
+    ],
+    "english": [
+      {
+        "name": "TOEIC hoặc IELTS (hoặc chứng chỉ tương đương)",
+        "target": "TOEIC 650-750+ hoặc IELTS 6.0-6.5+ khi tốt nghiệp; TOEIC 800+ / IELTS 7.0 nếu nhắm công ty đa quốc gia, onsite hoặc du học",
+        "when": "Bắt đầu học từ tháng 1, thi thử từ tháng 12-15, thi chính thức trước khi ứng tuyển 3-6 tháng",
+        "why": "Tiếng Anh kỹ thuật là điều kiện sống còn để đọc docs và làm việc với team quốc tế; chứng chỉ tiếng Anh giúp vượt bộ lọc tại nhiều doanh nghiệp lớn."
+      },
+      {
+        "name": "Ngoại ngữ 2 theo thị trường mục tiêu",
+        "target": "Nhật: JLPT N3-N2 (một số vị trí chấp nhận N4 kèm tiếng Anh); Hàn: TOPIK 4+; Đức: tiếng Đức B1-B2 nếu muốn làm tại doanh nghiệp địa phương",
+        "when": "Bắt đầu từ tháng 15-18 nếu xác định thị trường",
+        "why": "Nhiều doanh nghiệp FDI tuyển fresher CNTT dựa trên tiếng Anh + ngoại ngữ 2 + nền tảng kỹ thuật; đây là lợi thế cạnh tranh rõ rệt."
+      }
+    ],
+    "suggestedSequence": [
+      "Tháng 9 - 15: GitHub Foundations hoặc học chứng chỉ cloud nền tảng nếu đã có nền tảng web/backend",
+      "Tháng 12 - 18: AWS Cloud Practitioner hoặc Azure AZ-900/GCP Digital Leader",
+      "Tháng 18 - 27: AWS Developer Associate hoặc Solutions Architect Associate (chọn 1 theo hướng)",
+      "Tháng 20 - 24: Thi tiếng Anh (TOEIC/IELTS) nếu chưa có",
+      "Tháng 24 - 33: CKA hoặc Terraform Associate nếu theo DevOps; hoặc Oracle Java nếu theo backend Java",
+      "Không khuyến khích: thi quá 2-3 chứng chỉ kỹ thuật trong 12 tháng mà không có dự án tương ứng"
+    ]
+  },
+  "portfolio": {
+    "goal": "Chứng minh bạn có thể tạo ra sản phẩm chạy được, làm việc nhóm và giải quyết vấn đề thực tế — không chỉ hoàn thành khóa học.",
+    "mustHave": [
+      "2-3 dự án nổi bật: 1 dự án nền tảng, 1 dự án full-stack có xác thực, 1 capstone hoặc dự án chuyên sâu",
+      "README chuyên nghiệp cho từng repo: mục tiêu, kiến trúc, công nghệ, cách chạy, ảnh demo, kết quả và bài học",
+      "Link demo trực tuyến hoặc video demo 2-3 phút đối với dự án cần môi trường phức tạp",
+      "Hồ sơ cá nhân ngắn gọn (website/Notion/LinkedIn) liên kết tới GitHub và CV",
+      "Minh chứng làm việc nhóm: pull request, issue, code review, thư xác nhận thực tập"
+    ],
+    "projectIdeas": [
+      "Ứng dụng quản lý học tập có lịch, nhắc việc, thống kê tiến độ và chia sẻ nhóm",
+      "Sàn bán sách cũ có tìm kiếm, giỏ hàng, thanh toán sandbox và quản trị đơn hàng",
+      "Công cụ tự động hóa quy trình nhỏ: đồng bộ lịch, nhắc deadline, báo cáo tuần từ dữ liệu mở",
+      "Ứng dụng mobile theo dõi thói quen có hoạt động offline và đồng bộ khi có mạng",
+      "Hệ thống giám sát uptime đơn giản kèm dashboard, cảnh báo và phân tích log"
+    ],
+    "channels": [
+      "GitHub cá nhân với repo được ghim (pinned repositories)",
+      "Website portfolio tự làm hoặc Notion page gọn gàng",
+      "LinkedIn với phần dự án, kỹ năng và bài viết kỹ thuật",
+      "CV PDF 1 trang đồng bộ với portfolio"
+    ]
+  },
+  "jobReadiness": {
+    "entryRoles": [
+      "Thực tập sinh phát triển phần mềm / Fresher Developer",
+      "Junior Full-stack / Frontend / Backend Developer",
+      "Junior Mobile Developer",
+      "Junior DevOps / Cloud Support Engineer",
+      "IT Support / Application Support (nếu muốn đi từ vận hành)"
+    ],
+    "technicalInterview": [
+      "Cấu trúc dữ liệu và giải thuật: mảng, hash map, stack/queue, cây, BFS/DFS, two pointers, sliding window",
+      "Ngôn ngữ và framework: giải thích cơ chế, không chỉ kể tên API",
+      "SQL: JOIN, GROUP BY, subquery, index, transaction; có thể yêu cầu viết truy vấn trực tiếp",
+      "Thiết kế API, xác thực/phân quyền, xử lý lỗi và bảo mật cơ bản",
+      "Debug: đọc code/log và tìm lỗi; giải thích một dự án trong CV",
+      "System design mức fresher: thiết kế URL shortener, todo app, hệ thống đặt hàng đơn giản",
+      "Bài test take-home 2-6 giờ hoặc live coding 45-60 phút"
+    ],
+    "behavioralInterview": [
+      "Kể về một dự án bạn tâm đắc nhất và vai trò cụ thể của bạn",
+      "Mô tả một lỗi khó bạn từng debug; bạn đã tìm ra bằng cách nào?",
+      "Kể về lần bạn nhận phản hồi tiêu cực hoặc xung đột trong nhóm",
+      "Bạn học công nghệ mới như thế nào trong 2 tuần? Cho ví dụ",
+      "Vì sao bạn chọn hướng web/backend/mobile/DevOps và vì sao chọn công ty này?"
+    ],
+    "cvTips": [
+      "Đặt mục tiêu nghề nghiệp rõ ràng, tối đa 1-2 dòng, khớp với vị trí ứng tuyển",
+      "Với mỗi dự án, ghi công nghệ + vai trò + kết quả đo lường được (ví dụ: giảm thời gian tải từ 2,5s xuống 0,9s)",
+      "Không liệt kê kỹ năng chỉ ở mức 'biết'; nhóm theo mức độ thành thạo nếu cần",
+      "Đưa link GitHub/portfolio ở đầu CV; giữ CV 1 trang với fresher",
+      "Tùy chỉnh CV theo từng nhóm JD, dùng từ khóa của vị trí ứng tuyển"
+    ],
+    "whereToApply": [
+      "Chương trình thực tập/fresher của doanh nghiệp sản phẩm, công ty outsourcing, ngân hàng và tập đoàn",
+      "Startup và công ty công nghệ nhỏ (học nhanh, phạm vi việc rộng, cần xác minh môi trường học hỏi)",
+      "Cộng đồng mã nguồn mở, câu lạc bộ công nghệ trường, cuộc thi hackathon",
+      "Giới thiệu nội bộ (referral) qua cựu sinh viên, mentor, LinkedIn",
+      "Nền tảng tuyển dụng: LinkedIn, TopDev, ITviec, VietnamWorks, TopCV và trang tuyển dụng của công ty"
+    ],
+    "checklist": [
+      "Tôi có ít nhất 2 dự án chất lượng với link demo và README rõ ràng",
+      "Tôi giải thích được mọi dòng công nghệ ghi trong CV",
+      "Tôi làm được 1 bài coding test 60-90 phút mà không tra cứu",
+      "Tôi đã có 1-2 chứng chỉ hoặc kinh nghiệm thực tập liên quan trực tiếp",
+      "Tôi có CV tiếng Việt và tiếng Anh được review bởi 2 người",
+      "Tôi đã nộp ít nhất 30 đơn và có bảng theo dõi phản hồi",
+      "Tôi chuẩn bị được câu trả lời cho câu hỏi 'Vì sao chúng tôi nên chọn bạn?' trong 2 phút"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Ngành CNTT rộng như vậy có nên học hết web, mobile, AI, DevOps không?",
+      "answer": "Không. Giai đoạn 1-2 học nền tảng chung và thử một dự án web/backend để biết mình hợp gì. Từ tháng 16, chọn một hướng chính và đầu tư sâu ít nhất 9-12 tháng. Biết nhiều công nghệ ở mức bề mặt không hiệu quả bằng một portfolio sâu, có kết quả đo lường."
+    },
+    {
+      "question": "Không có bằng đại học CNTT có xin việc được không?",
+      "answer": "Trong ngành có những người không có bằng đại học vẫn làm tốt, đặc biệt ở startup và qua giới thiệu. Tuy nhiên, nhiều doanh nghiệp lớn, ngân hàng và công ty đa quốc gia vẫn lọc CV theo bằng cấp. Nếu bạn đang học đại học, hãy hoàn thành bằng để không tự đóng cửa; nếu học trái ngành, cần portfolio, thực tập và chứng chỉ mạnh hơn mức trung bình để bù lại."
+    },
+    {
+      "question": "Có nên học chứng chỉ AWS ngay từ năm 1-2 không?",
+      "answer": "Không nên bắt đầu bằng chứng chỉ cloud khi chưa biết lập trình, Linux và mạng. Hãy học nền tảng và làm ít nhất 1 dự án deploy thật trước. Từ tháng 12-18, Cloud Practitioner là lựa chọn hợp lý; sau đó mới nâng lên Developer Associate hoặc Solutions Architect Associate."
+    },
+    {
+      "question": "30 tháng có đủ nếu tôi chỉ có 10 giờ/tuần?",
+      "answer": "10 giờ/tuần vẫn học được nhưng nên kéo dài sang 36 tháng và giảm phạm vi: chọn 1 hướng từ sớm, bỏ bớt chứng chỉ không cần thiết, ưu tiên 3 dự án chất lượng. Điều quan trọng là duy trì đều đặn và có minh chứng đầu ra, không phải chạy đua cho hết giáo trình."
+    }
+  ]
+}

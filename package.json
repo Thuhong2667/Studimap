@@ -1,0 +1,14 @@
+{
+  "name": "studimap",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Studimap - lộ trình định hướng nghề nghiệp cho sinh viên (SQLite + Node built-in)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "seed": "node server.mjs --seed"
+  }
+}

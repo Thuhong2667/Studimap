@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-27",
+  "locale": "vi-VN",
+  "title": "Lộ trình định hướng nghề nghiệp cho các chuyên ngành Công nghệ thông tin",
+  "description": "Bộ dữ liệu lộ trình 2-3 năm từ cơ bản đến nâng cao cho 6 chuyên ngành CNTT, gồm kỹ năng cần thiết, dự án thực hành, bằng cấp và chứng chỉ nên cân nhắc để tăng lợi thế khi xin việc.",
+  "usage": {
+    "recommendedMonths": 30,
+    "minMonths": 24,
+    "maxMonths": 36,
+    "hoursPerWeek": "12-15 giờ/tuần",
+    "fastTrackNote": "Có thể rút ngắn còn 24-27 tháng nếu đã vững nền tảng lập trình, học tăng tốc 18-20 giờ/tuần hoặc được miễn trừ học phần. Kéo dài tối đa 36 tháng nếu vừa học vừa thực tập/làm bán thời gian.",
+    "principles": [
+      "Học qua dự án: mỗi giai đoạn phải có sản phẩm hoặc minh chứng đầu ra.",
+      "Nắm chắc nền tảng trước khi học framework: ngôn ngữ, dữ liệu, mạng, Git, Linux, tư duy giải quyết vấn đề.",
+      "Chọn một hướng chính ở giai đoạn 3, không dàn trải nhiều hướng cùng lúc.",
+      "Chứng chỉ là điểm cộng, không thay thế bằng cấp, portfolio và kinh nghiệm thực tập.",
+      "Mỗi học kỳ nên có ít nhất một dự án cá nhân hoặc đóng góp nhóm có thể đưa vào CV.",
+      "Bắt đầu tìm kiếm thực tập từ tháng 18-24, không đợi đến giai đoạn cuối."
+    ]
+  },
+  "commonFoundation": {
+    "id": "nen-tang-chung",
+    "file": "common-foundation.json",
+    "title": "Nền tảng chung cho mọi chuyên ngành CNTT",
+    "appliesTo": "all"
+  },
+  "stages": [
+    {
+      "order": 1,
+      "id": "nen-tang",
+      "name": "Nền tảng",
+      "level": "Cơ bản",
+      "monthRange": "Tháng 1 - 6",
+      "weeks": 24,
+      "outcome": "Tư duy lập trình, Git, SQL, mạng, Linux và một dự án nhỏ có thể demo."
+    },
+    {
+      "order": 2,
+      "id": "cot-loi",
+      "name": "Cốt lõi",
+      "level": "Cốt lõi",
+      "monthRange": "Tháng 7 - 15",
+      "weeks": 36,
+      "outcome": "Kỹ năng chuyên môn chính, làm việc nhóm, sản phẩm hoàn chỉnh đầu tiên và nền tảng tiếng Anh."
+    },
+    {
+      "order": 3,
+      "id": "nang-cao",
+      "name": "Nâng cao & thực chiến",
+      "level": "Nâng cao",
+      "monthRange": "Tháng 16 - 27",
+      "weeks": 48,
+      "outcome": "Chọn hướng chuyên sâu, dự án capstone, thực tập/freelance và bắt đầu luyện phỏng vấn."
+    },
+    {
+      "order": 4,
+      "id": "san-sang-ung-tuyen",
+      "name": "Sẵn sàng ứng tuyển",
+      "level": "Sẵn sàng ứng tuyển",
+      "monthRange": "Tháng 28 - 30",
+      "weeks": 12,
+      "outcome": "Portfolio, CV, chứng chỉ trọng tâm, mock interview và chiến dịch ứng tuyển có theo dõi."
+    }
+  ],
+  "majors": [
+    {
+      "id": "cong-nghe-thong-tin",
+      "name": "Công nghệ thông tin",
+      "shortName": "CNTT",
+      "icon": "bi-code-square",
+      "file": "majors/cong-nghe-thong-tin.json",
+      "tagline": "Nền tảng rộng, nhiều hướng đi: web, backend, mobile, DevOps và cloud.",
+      "durationMonths": 30,
+      "careerPaths": [
+        "Full-stack Web Developer",
+        "Backend Developer",
+        "Mobile Developer",
+        "DevOps / Cloud Engineer"
+      ],
+      "certificationHighlights": [
+        "AWS Certified Cloud Practitioner",
+        "AWS Certified Developer - Associate",
+        "Certified Kubernetes Administrator (CKA)"
+      ]
+    },
+    {
+      "id": "khoa-hoc-du-lieu",
+      "name": "Khoa học dữ liệu",
+      "shortName": "KHDL",
+      "icon": "bi-bar-chart-line",
+      "file": "majors/khoa-hoc-du-lieu.json",
+      "tagline": "Biến dữ liệu thô thành quyết định: phân tích, dashboard, pipeline và học máy.",
+      "durationMonths": 30,
+      "careerPaths": [
+        "Data Analyst",
+        "Data Engineer",
+        "Data Scientist",
+        "BI / Analytics Engineer"
+      ],
+      "certificationHighlights": [
+        "Microsoft PL-300: Power BI Data Analyst Associate",
+        "AWS Certified Data Engineer - Associate",
+        "Google Cloud Professional Data Engineer"
+      ]
+    },
+    {
+      "id": "khoa-hoc-may-tinh",
+      "name": "Khoa học máy tính",
+      "shortName": "KHMT",
+      "icon": "bi-cpu",
+      "file": "majors/khoa-hoc-may-tinh.json",
+      "tagline": "Tư duy thuật toán và hệ thống: nền tảng để đi sâu kỹ thuật hoặc nghiên cứu.",
+      "durationMonths": 30,
+      "careerPaths": [
+        "Software Engineer",
+        "Systems / Infrastructure Engineer",
+        "Algorithms & Performance Engineer",
+        "AI Research / Graduate Study"
+      ],
+      "certificationHighlights": [
+        "Không có chứng chỉ bắt buộc",
+        "AWS Certified Solutions Architect - Associate (tùy chọn)",
+        "Thạc sĩ / Tiến sĩ KHMT (cho hướng nghiên cứu)"
+      ]
+    },
+    {
+      "id": "tri-tue-nhan-tao",
+      "name": "Trí tuệ nhân tạo",
+      "shortName": "AI",
+      "icon": "bi-stars",
+      "file": "majors/tri-tue-nhan-tao.json",
+      "tagline": "Từ toán và học máy đến LLM, Generative AI, MLOps và nghiên cứu.",
+      "durationMonths": 30,
+      "careerPaths": [
+        "Machine Learning Engineer",
+        "AI / LLM Application Engineer",
+        "Computer Vision / NLP Engineer",
+        "MLOps Engineer",
+        "AI Research (hướng sau đại học)"
+      ],
+      "certificationHighlights": [
+        "AWS Certified AI Practitioner",
+        "AWS Certified Machine Learning Engineer - Associate",
+        "Google Cloud Professional Machine Learning Engineer"
+      ]
+    },
+    {
+      "id": "ky-thuat-phan-mem",
+      "name": "Kỹ thuật phần mềm",
+      "shortName": "KTPM",
+      "icon": "bi-tools",
+      "file": "majors/ky-thuat-phan-mem.json",
+      "tagline": "Xây phần mềm đúng, đủ chất lượng và bền vững: quy trình, kiến trúc, kiểm thử, DevOps.",
+      "durationMonths": 30,
+      "careerPaths": [
+        "Backend Engineer",
+        "Frontend Engineer",
+        "Full-stack Engineer",
+        "QA / Test Automation Engineer",
+        "DevOps Engineer"
+      ],
+      "certificationHighlights": [
+        "ISTQB Certified Tester Foundation Level (CTFL)",
+        "Professional Scrum Master I (PSM I)",
+        "AWS Certified Developer - Associate"
+      ]
+    },
+    {
+      "id": "he-thong-thong-tin",
+      "name": "Hệ thống thông tin",
+      "shortName": "HTTT",
+      "icon": "bi-diagram-3",
+      "file": "majors/he-thong-thong-tin.json",
+      "tagline": "Cầu nối giữa công nghệ và kinh doanh: phân tích nghiệp vụ, ERP/CRM, BI và quản trị dự án CNTT.",
+      "durationMonths": 30,
+      "careerPaths": [
+        "Business Analyst / System Analyst",
+        "ERP / CRM Functional Consultant",
+        "BI / Data Analyst",
+        "IT Product Owner / Project Coordinator",
+        "IT Governance & Audit"
+      ],
+      "certificationHighlights": [
+        "IIBA Entry Certificate in Business Analysis (ECBA)",
+        "Microsoft PL-300: Power BI Data Analyst Associate",
+        "ITIL 4 Foundation"
+      ]
+    }
+  ],
+  "disclaimer": "Dữ liệu mang tính định hướng, được tổng hợp từ yêu cầu tuyển dụng phổ biến và khung chương trình đào tạo CNTT. Tên chứng chỉ, điều kiện thi và chính sách của nhà cung cấp có thể thay đổi; hãy kiểm tra website chính thức trước khi đăng ký. Không có chứng chỉ hay bằng cấp nào đảm bảo việc làm nếu thiếu năng lực thực hành và portfolio."
+}

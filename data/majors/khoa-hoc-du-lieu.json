@@ -1,0 +1,729 @@
+{
+  "id": "khoa-hoc-du-lieu",
+  "slug": "khoa-hoc-du-lieu",
+  "name": "Khoa học dữ liệu",
+  "shortName": "KHDL",
+  "icon": "bi-bar-chart-line",
+  "tagline": "Biến dữ liệu thô thành quyết định: phân tích, dashboard, pipeline và học máy.",
+  "summary": "Khoa học dữ liệu là sự giao thoa giữa toán/thống kê, lập trình và tư duy kinh doanh. Sinh viên KHDL học cách thu thập, làm sạch, phân tích dữ liệu, xây dashboard, thiết kế thí nghiệm và phát triển mô hình học máy để trả lời câu hỏi thực tế. Lộ trình dưới đây bắt đầu từ Python, SQL và thống kê, tiến dần tới BI, A/B testing, học máy, data pipeline và MLOps; đến giai đoạn 3 bạn chọn một hướng chính: Data Analyst, Data Engineer, Data Scientist hoặc Analytics Engineer.",
+  "idealFor": [
+    "Thích tìm quy luật trong dữ liệu và đặt câu hỏi 'vì sao'",
+    "Hứng thú với toán, thống kê nhưng không muốn chỉ làm toán thuần túy",
+    "Kiên nhẫn với dữ liệu bẩn, công việc làm sạch và kiểm chứng giả thuyết",
+    "Muốn kết hợp kỹ thuật với kinh doanh, sản phẩm hoặc ra quyết định",
+    "Sẵn sàng giải thích kết quả cho người không chuyên bằng biểu đồ và câu chuyện rõ ràng"
+  ],
+  "realityCheck": "Công việc thực tế dành 60-80% thời gian cho việc hiểu yêu cầu, làm sạch dữ liệu, kiểm tra chất lượng và trao đổi với stakeholder — không phải lúc nào cũng huấn luyện mô hình AI. Data Analyst và Data Engineer là hai cửa vào phổ biến hơn cho sinh viên mới; nhiều vị trí Data Scientist yêu cầu bằng thạc sĩ hoặc kinh nghiệm phân tích vững. Hãy chọn hướng theo thế mạnh của bạn: thích kể chuyện với dữ liệu → Analyst/BI; thích hệ thống và pipeline → Data Engineer; thích mô hình và nghiên cứu → Data Scientist/ML.",
+  "duration": {
+    "minMonths": 24,
+    "recommendedMonths": 30,
+    "maxMonths": 36,
+    "hoursPerWeek": "12-15 giờ/tuần",
+    "scheduleNote": "Phân bổ gợi ý: 5-6 giờ học kiến thức toán/thống kê/lập trình, 5-6 giờ thực hành trên dữ liệu thật, 2-3 giờ viết báo cáo và xây portfolio. Nếu muốn theo Data Scientist/ML, nên dành thêm thời gian cho toán và học máy ở giai đoạn 3."
+  },
+  "careerPaths": [
+    {
+      "id": "data-analyst",
+      "name": "Data Analyst",
+      "description": "Trả lời câu hỏi kinh doanh bằng dữ liệu: viết SQL, làm sạch dữ liệu, xây báo cáo, phân tích nguyên nhân và đề xuất hành động.",
+      "entryRoles": ["Thực tập sinh Data Analyst", "Junior Data Analyst", "Business Data Analyst", "Reporting Analyst"],
+      "keySkills": ["SQL thành thạo", "Excel/Google Sheets", "Power BI hoặc Tableau", "Thống kê mô tả và suy luận cơ bản", "A/B testing", "Data storytelling"],
+      "growthPath": "Junior Analyst → Data Analyst → Senior Analyst → Analytics Lead / Product Analyst / chuyển sang Data Science"
+    },
+    {
+      "id": "data-engineer",
+      "name": "Data Engineer",
+      "description": "Xây dựng và vận hành hệ thống dữ liệu: thu thập, lưu trữ, biến đổi, kiểm soát chất lượng và đảm bảo dữ liệu sẵn sàng cho phân tích.",
+      "entryRoles": ["Thực tập sinh Data Engineer", "Junior Data Engineer", "ETL Developer", "Analytics Engineer (entry)"],
+      "keySkills": ["Python", "SQL nâng cao", "Mô hình hóa dữ liệu", "Airflow/dbt", "Cloud data warehouse", "Spark cơ bản", "Docker", "Data quality"],
+      "growthPath": "Junior Data Engineer → Data Engineer → Senior Data Engineer → Data Platform Lead / Analytics Engineer"
+    },
+    {
+      "id": "data-scientist",
+      "name": "Data Scientist",
+      "description": "Kết hợp thống kê, học máy và kiến thức miền để dự đoán, phân loại, thử nghiệm và đưa ra khuyến nghị dựa trên bằng chứng.",
+      "entryRoles": ["Thực tập sinh Data Science", "Junior Data Scientist", "Machine Learning Analyst", "Decision Scientist"],
+      "keySkills": ["Xác suất thống kê", "Python/pandas/scikit-learn", "Học máy", "Thiết kế thí nghiệm", "Feature engineering", "Trình bày kết quả", "Viết báo cáo kỹ thuật"],
+      "growthPath": "Junior Data Scientist → Data Scientist → Senior Data Scientist → Lead/Principal Data Scientist hoặc chuyển sang ML Engineer"
+    },
+    {
+      "id": "analytics-engineer",
+      "name": "BI / Analytics Engineer",
+      "description": "Chuẩn hóa dữ liệu và tầng ngữ nghĩa để tổ chức tự phục vụ phân tích: kết hợp kỹ năng SQL/data modeling với BI và dbt.",
+      "entryRoles": ["BI Analyst", "Junior Analytics Engineer", "Data Analyst (BI focus)", "Power BI Developer"],
+      "keySkills": ["SQL nâng cao", "Data modeling (star schema)", "dbt", "Power BI/Tableau", "Data governance cơ bản", "Stakeholder communication"],
+      "growthPath": "BI Analyst → Analytics Engineer → Senior Analytics Engineer → Analytics Lead"
+    }
+  ],
+  "skillsNeeded": {
+    "foundation": [
+      {
+        "name": "Python cho phân tích dữ liệu",
+        "outcome": "Thành thạo cú pháp, kiểu dữ liệu, hàm, vòng lặp, xử lý file CSV/JSON và viết script sạch; sẵn sàng học pandas/NumPy."
+      },
+      {
+        "name": "SQL và tư duy cơ sở dữ liệu",
+        "outcome": "Viết JOIN, GROUP BY, subquery, CTE, window function; hiểu schema, khóa, index và chất lượng dữ liệu."
+      },
+      {
+        "name": "Toán và thống kê nền tảng",
+        "outcome": "Hiểu xác suất, phân phối, thống kê mô tả, suy luận thống kê, kiểm định giả thuyết, hồi quy và ý nghĩa thực tế của chúng."
+      },
+      {
+        "name": "Excel/Google Sheets",
+        "outcome": "Dùng Pivot Table, hàm tra cứu, Power Query hoặc công thức mảng để làm sạch và khám phá dữ liệu nhanh."
+      },
+      {
+        "name": "Git và tư duy dữ liệu có trách nhiệm",
+        "outcome": "Quản lý phiên bản notebook/script; hiểu dữ liệu cá nhân, quyền riêng tư, thiên lệch và không bóp méo kết quả."
+      }
+    ],
+    "specialized": [
+      {
+        "name": "Làm sạch, biến đổi và khám phá dữ liệu",
+        "outcome": "Dùng pandas/NumPy để xử lý dữ liệu thiếu, trùng lặp, ngoại lai, kiểu dữ liệu sai; trả lời câu hỏi bằng EDA."
+      },
+      {
+        "name": "Trực quan hóa và BI",
+        "outcome": "Thiết kế dashboard có mục tiêu, chọn đúng loại biểu đồ, xây data model và viết DAX/calculated field cơ bản trong Power BI/Tableau."
+      },
+      {
+        "name": "Thống kê suy luận và A/B testing",
+        "outcome": "Đặt giả thuyết, chọn mẫu, ước lượng khoảng tin cậy, kiểm định phù hợp, tính cỡ mẫu và giải thích kết quả không suy diễn nhân quả sai."
+      },
+      {
+        "name": "Học máy cơ bản và đánh giá mô hình",
+        "outcome": "Xây baseline, huấn luyện hồi quy/logistic/cây quyết định, đánh giá bằng cross-validation, precision/recall, ROC-AUC và phân tích lỗi."
+      },
+      {
+        "name": "Data pipeline và kho dữ liệu",
+        "outcome": "Hiểu ETL/ELT, mô hình hóa chiều, kho dữ liệu cloud, orchestration bằng Airflow, dbt và kiểm soát chất lượng dữ liệu."
+      }
+    ],
+    "advanced": [
+      {
+        "name": "Thiết kế pipeline có thể vận hành",
+        "outcome": "Xây pipeline idempotent, có retry, monitoring, kiểm tra schema/dữ liệu và tài liệu hóa; biết khi nào dùng batch, khi nào streaming."
+      },
+      {
+        "name": "ML nâng cao và MLOps nhập môn",
+        "outcome": "Feature engineering, gradient boosting, time series, model registry, đóng gói API, giám sát drift và tái huấn luyện."
+      },
+      {
+        "name": "Thiết kế thí nghiệm và nhân quả cơ bản",
+        "outcome": "Phân biệt tương quan và nhân quả, hiểu selection bias, novelty effect và các phương pháp quasi-experiment ở mức khái niệm."
+      },
+      {
+        "name": "Quản trị dữ liệu và bảo mật",
+        "outcome": "Phân loại dữ liệu, phân quyền, ẩn danh hóa, chất lượng dữ liệu, lineage và tuân thủ quy định bảo vệ dữ liệu cá nhân."
+      },
+      {
+        "name": "Tối ưu chi phí và hiệu năng dữ liệu",
+        "outcome": "Hiểu partition, clustering, hiệu năng truy vấn, chi phí lưu trữ/tính toán trên cloud và đánh đổi giữa độ tươi dữ liệu với chi phí."
+      }
+    ],
+    "soft": [
+      {
+        "name": "Tư duy phản biện và trung thực với dữ liệu",
+        "outcome": "Không chọn lọc kết quả có lợi; nêu rõ giả định, giới hạn, cỡ mẫu và độ không chắc chắn."
+      },
+      {
+        "name": "Kể chuyện bằng dữ liệu",
+        "outcome": "Trình bày 1 báo cáo trong 5 phút: câu hỏi → phát hiện → bằng chứng → khuyến nghị → rủi ro."
+      },
+      {
+        "name": "Giao tiếp với stakeholder",
+        "outcome": "Hỏi đúng câu hỏi kinh doanh, thống nhất định nghĩa chỉ số, quản lý kỳ vọng và nói 'không đủ dữ liệu để kết luận' khi cần."
+      },
+      {
+        "name": "Tiếng Anh kỹ thuật và tài liệu",
+        "outcome": "Đọc tài liệu thư viện, viết README/notebook dễ hiểu, trình bày insight bằng tiếng Anh đơn giản."
+      }
+    ]
+  },
+  "roadmap": [
+    {
+      "id": "khdl-gd1",
+      "order": 1,
+      "title": "Giai đoạn 1 · Nền tảng toán, Python và dữ liệu",
+      "level": "Cơ bản",
+      "monthRange": "Tháng 1 - 6",
+      "startMonth": 1,
+      "endMonth": 6,
+      "weeks": 24,
+      "goal": "Nắm vững Python, SQL, thống kê mô tả và tư duy dữ liệu để có thể tự làm sạch và khám phá một bộ dữ liệu nhỏ.",
+      "skills": [
+        "Python cơ bản",
+        "Excel/Google Sheets",
+        "SQL nền tảng",
+        "Xác suất và thống kê mô tả",
+        "Đại số tuyến tính cơ bản",
+        "Git",
+        "Đạo đức dữ liệu"
+      ],
+      "lessons": [
+        {
+          "id": "khdl-l01",
+          "name": "Python cho người mới bắt đầu",
+          "details": "Cú pháp, kiểu dữ liệu, list/dict, hàm, vòng lặp, xử lý file CSV/JSON, virtual environment và Jupyter Notebook.",
+          "basic": true
+        },
+        {
+          "id": "khdl-l02",
+          "name": "Excel và Google Sheets thực chiến",
+          "details": "Pivot Table, VLOOKUP/XLOOKUP, INDEX-MATCH, hàm điều kiện, Power Query cơ bản, làm sạch dữ liệu và biểu đồ.",
+          "basic": true
+        },
+        {
+          "id": "khdl-l03",
+          "name": "SQL nền tảng",
+          "details": "SELECT, WHERE, ORDER BY, JOIN, GROUP BY, HAVING, subquery, NULL và các hàm tổng hợp thường gặp.",
+          "basic": true
+        },
+        {
+          "id": "khdl-l04",
+          "name": "Xác suất và thống kê mô tả",
+          "details": "Biến cố, xác suất có điều kiện, phân phối, trung bình/trung vị/phương sai, độ lệch chuẩn, phân vị và phát hiện ngoại lai.",
+          "basic": true
+        },
+        {
+          "id": "khdl-l05",
+          "name": "Đại số tuyến tính và giải tích cơ bản",
+          "details": "Vector, ma trận, tích vô hướng, chuẩn, đạo hàm và gradient — nền tảng cho hồi quy và học máy.",
+          "basic": true
+        },
+        {
+          "id": "khdl-l06",
+          "name": "Git, notebook sạch và tư duy dữ liệu có trách nhiệm",
+          "details": "Quản lý phiên bản, cấu trúc thư mục dự án; quyền riêng tư, dữ liệu cá nhân, thiên lệch mẫu và liêm chính dữ liệu.",
+          "basic": true
+        }
+      ],
+      "projects": [
+        {
+          "name": "Phân tích dữ liệu bán hàng bằng Excel và Python",
+          "description": "Dùng một bộ dữ liệu bán hàng công khai (hoặc tự tạo) để làm sạch, khám phá và trả lời 5 câu hỏi kinh doanh.",
+          "acceptanceCriteria": [
+            "Làm sạch được dữ liệu thiếu, trùng lặp và sai kiểu dữ liệu",
+            "Có 5-7 chỉ số quan trọng được định nghĩa rõ ràng",
+            "Có ít nhất 4 biểu đồ phù hợp và 3 phát hiện có bằng chứng",
+            "Notebook chạy lại từ đầu đến cuối không lỗi"
+          ],
+          "evidence": "Notebook + file dữ liệu đã làm sạch + báo cáo 2 trang PDF hoặc Markdown."
+        },
+        {
+          "name": "Phân tích dữ liệu mở bằng SQL",
+          "description": "Import một bộ dữ liệu mở vào PostgreSQL/MySQL và viết bộ truy vấn trả lời các câu hỏi về xu hướng, nhóm và bất thường.",
+          "acceptanceCriteria": [
+            "Có ERD hoặc mô tả schema rõ ràng",
+            "Có ít nhất 10 truy vấn sử dụng JOIN, GROUP BY, CTE hoặc window function cơ bản",
+            "Có 3 phát hiện kèm truy vấn chứng minh",
+            "README giải thích cách tạo database và chạy lại"
+          ],
+          "evidence": "Repo SQL gồm schema.sql, seed.sql, queries.sql và báo cáo ngắn."
+        }
+      ],
+      "milestone": "Tự tin với Python, SQL và thống kê mô tả; làm sạch được một bộ dữ liệu bẩn và kể được 3 câu chuyện có bằng chứng.",
+      "checklist": [
+        "Tôi viết được script Python 100-150 dòng để đọc, làm sạch và tổng hợp dữ liệu",
+        "Tôi giải được 15-20 bài SQL cơ bản mà không cần xem đáp án",
+        "Tôi giải thích được trung bình, trung vị, độ lệch chuẩn và phân vị khác nhau thế nào",
+        "Tôi đã hoàn thành 2 dự án nhỏ với dữ liệu thật",
+        "Tôi biết dữ liệu nào không được phép công khai hoặc chia sẻ tùy tiện"
+      ]
+    },
+    {
+      "id": "khdl-gd2",
+      "order": 2,
+      "title": "Giai đoạn 2 · Phân tích dữ liệu, BI và thống kê ứng dụng",
+      "level": "Cốt lõi",
+      "monthRange": "Tháng 7 - 15",
+      "startMonth": 7,
+      "endMonth": 15,
+      "weeks": 36,
+      "goal": "Thành thạo quy trình phân tích từ câu hỏi kinh doanh đến dashboard và kết luận thống kê; xây được 2 sản phẩm phân tích có thể trình bày trong phỏng vấn.",
+      "skills": [
+        "pandas và NumPy",
+        "Làm sạch và EDA",
+        "Trực quan hóa dữ liệu",
+        "Power BI hoặc Tableau",
+        "SQL nâng cao",
+        "Thống kê suy luận và kiểm định giả thuyết",
+        "A/B testing",
+        "Hồi quy cơ bản",
+        "Data storytelling"
+      ],
+      "lessons": [
+        {
+          "id": "khdl-l07",
+          "name": "pandas và NumPy thực chiến",
+          "details": "Series/DataFrame, merge/join, groupby, pivot, xử lý thời gian, dữ liệu thiếu, outlier, pipeline làm sạch có thể tái sử dụng.",
+          "basic": false
+        },
+        {
+          "id": "khdl-l08",
+          "name": "EDA và trực quan hóa dữ liệu",
+          "details": "Matplotlib, Seaborn, Plotly; chọn biểu đồ theo loại dữ liệu và mục tiêu; nguyên tắc thiết kế biểu đồ trung thực, dễ đọc.",
+          "basic": false
+        },
+        {
+          "id": "khdl-l09",
+          "name": "Power BI hoặc Tableau",
+          "details": "Kết nối dữ liệu, data model, quan hệ bảng, measure/calculated field, DAX cơ bản, dashboard nhiều trang, bộ lọc và drill-down.",
+          "basic": false
+        },
+        {
+          "id": "khdl-l10",
+          "name": "SQL nâng cao cho phân tích",
+          "details": "CTE, window function, xếp hạng, tính lũy kế, cohort, funnel, tối ưu truy vấn cơ bản và xử lý dữ liệu bán cấu trúc.",
+          "basic": false
+        },
+        {
+          "id": "khdl-l11",
+          "name": "Thống kê suy luận và kiểm định giả thuyết",
+          "details": "Lấy mẫu, khoảng tin cậy, p-value, lỗi loại I/II, kiểm định t/chi-square, tương quan, hồi quy tuyến tính và giả định.",
+          "basic": false
+        },
+        {
+          "id": "khdl-l12",
+          "name": "A/B testing và thiết kế thí nghiệm",
+          "details": "Giả thuyết, chỉ số thành công, tính cỡ mẫu, phân bổ ngẫu nhiên, kiểm tra SRM, novelty effect, đọc kết quả và ra quyết định.",
+          "basic": false
+        },
+        {
+          "id": "khdl-l13",
+          "name": "Kể chuyện bằng dữ liệu và viết báo cáo",
+          "details": "Cấu trúc báo cáo: bối cảnh → câu hỏi → phương pháp → phát hiện → khuyến nghị → rủi ro; trình bày cho người không chuyên.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Dashboard BI cho doanh nghiệp giả lập",
+          "description": "Chọn một doanh nghiệp (bán lẻ, giáo dục, tài chính cá nhân) và xây dashboard 3 trang cho ban lãnh đạo: tổng quan, xu hướng, chuyên sâu.",
+          "acceptanceCriteria": [
+            "Có data model rõ ràng, ít nhất 8-12 measure hữu ích",
+            "Mỗi trang trả lời một nhóm câu hỏi kinh doanh cụ thể",
+            "Có ít nhất 3 khuyến nghị hành động dựa trên dữ liệu",
+            "Dashboard có thể lọc theo thời gian/khu vực/nhóm hàng và được trình bày trong 5 phút"
+          ],
+          "evidence": "File .pbix/.twbx hoặc link dashboard, ảnh chụp, video demo 3 phút và tài liệu giải thích chỉ số."
+        },
+        {
+          "name": "Phân tích kết quả A/B test",
+          "description": "Dùng bộ dữ liệu A/B test công khai hoặc mô phỏng để đánh giá một thay đổi sản phẩm: nút CTA mới, luồng thanh toán mới hoặc gợi ý cá nhân hóa.",
+          "acceptanceCriteria": [
+            "Nêu rõ giả thuyết, chỉ số chính, chỉ số bảo vệ và cỡ mẫu cần thiết",
+            "Kiểm tra phân bổ mẫu, outlier và điều kiện áp dụng kiểm định",
+            "Kết luận có ý nghĩa thống kê và ý nghĩa thực tế, kèm khoảng tin cậy",
+            "Nêu rõ giới hạn: thời gian, novelty effect, phân khúc người dùng"
+          ],
+          "evidence": "Notebook phân tích + báo cáo 5-7 slide + quyết định đề xuất rõ ràng."
+        }
+      ],
+      "milestone": "Có 1 dashboard BI và 1 báo cáo A/B test hoàn chỉnh; giải thích được p-value, khoảng tin cậy, correlation ≠ causation và viết được SQL cửa sổ.",
+      "checklist": [
+        "Tôi xây được dashboard có data model và measure thay vì chỉ kéo thả biểu đồ",
+        "Tôi tự tin trả lời câu hỏi 'Kết quả này có ý nghĩa thống kê không? Có đáng hành động không?'",
+        "Tôi viết được 20+ truy vấn SQL nâng cao",
+        "Tôi đã trình bày ít nhất 2 báo cáo phân tích trước người khác",
+        "Tôi có ít nhất 2 dự án phân tích đủ tốt để đưa vào CV"
+      ]
+    },
+    {
+      "id": "khdl-gd3",
+      "order": 3,
+      "title": "Giai đoạn 3 · Học máy, data pipeline và chọn hướng chuyên sâu",
+      "level": "Nâng cao",
+      "monthRange": "Tháng 16 - 27",
+      "startMonth": 16,
+      "endMonth": 27,
+      "weeks": 48,
+      "goal": "Xây dựng năng lực chuyên sâu theo hướng đã chọn, hoàn thành dự án ML end-to-end và pipeline dữ liệu; có trải nghiệm thực tế qua thực tập hoặc dự án có người dùng.",
+      "skills": [
+        "Học máy cơ bản và đánh giá mô hình",
+        "Feature engineering",
+        "ETL/ELT, dbt và Airflow",
+        "Cloud data warehouse",
+        "Spark/PySpark cơ bản",
+        "MLOps nhập môn",
+        "Quản trị chất lượng dữ liệu"
+      ],
+      "lessons": [
+        {
+          "id": "khdl-l14",
+          "name": "Học máy có giám sát và không giám sát",
+          "details": "Linear/logistic regression, cây quyết định, random forest, gradient boosting, K-Means, DBSCAN; quy trình train/validation/test.",
+          "basic": false
+        },
+        {
+          "id": "khdl-l15",
+          "name": "Feature engineering, đánh giá mô hình và phân tích lỗi",
+          "details": "Xử lý missing/outlier, encoding, scaling, leakage, cross-validation, precision/recall, ROC-AUC, calibration, bias-variance và model card.",
+          "basic": false
+        },
+        {
+          "id": "khdl-l16",
+          "name": "Data engineering nền tảng: ETL/ELT, data warehouse và modeling",
+          "details": "Batch vs streaming, mô hình chiều (star schema), SCD cơ bản, data lakehouse, partitioning và chất lượng dữ liệu.",
+          "basic": false
+        },
+        {
+          "id": "khdl-l17",
+          "name": "dbt, Airflow và orchestration",
+          "details": "Viết model dbt, test dữ liệu, lineage; DAG Airflow, scheduling, retry, backfill và giám sát pipeline.",
+          "basic": false
+        },
+        {
+          "id": "khdl-l18",
+          "name": "Cloud data warehouse và Spark cơ bản",
+          "details": "BigQuery/Snowflake/Redshift, phân quyền, tối ưu chi phí truy vấn; PySpark cho xử lý dữ liệu lớn và hiểu khi nào cần Spark.",
+          "basic": false
+        },
+        {
+          "id": "khdl-l19",
+          "name": "MLOps nhập môn và triển khai mô hình",
+          "details": "Experiment tracking, đóng gói model, FastAPI/Streamlit demo, Docker, versioning dữ liệu/mô hình, monitoring cơ bản.",
+          "basic": false
+        },
+        {
+          "id": "khdl-l20",
+          "name": "Chuyên sâu theo hướng: Analyst / BI / DE / DS",
+          "details": "Chọn một hướng và hoàn thành 2-3 khóa/chứng chỉ tương ứng; đọc 5-10 JD thực tế để xác định khoảng trống kỹ năng.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Dự án học máy end-to-end",
+          "description": "Chọn một bài toán dự đoán có ý nghĩa (rời bỏ dịch vụ, giá nhà, nhu cầu bán hàng, phân loại khách hàng) và đi trọn vòng đời từ dữ liệu đến demo.",
+          "acceptanceCriteria": [
+            "Xác định rõ bài toán, metric phù hợp, baseline đơn giản và tiêu chí thành công",
+            "EDA có mục tiêu, xử lý leakage và giải thích các đặc trưng quan trọng",
+            "So sánh ít nhất 3 mô hình bằng cross-validation, có phân tích lỗi",
+            "Có model card: dữ liệu, giả định, hiệu năng, thiên lệch, giới hạn sử dụng",
+            "Có demo FastAPI/Streamlit chạy được và README tái lập kết quả"
+          ],
+          "evidence": "Repo, notebook sạch, model artifact, link demo, báo cáo 5-7 trang và video demo 2 phút."
+        },
+        {
+          "name": "Pipeline dữ liệu tự động có kiểm soát chất lượng",
+          "description": "Thu thập dữ liệu từ API/CSV, nạp vào cloud warehouse hoặc PostgreSQL, biến đổi bằng dbt, chạy theo lịch bằng Airflow và xuất dashboard.",
+          "acceptanceCriteria": [
+            "Pipeline chạy lại an toàn, có retry và logging",
+            "Có ít nhất 5 test dữ liệu (null, unique, accepted values, quan hệ bảng)",
+            "Có sơ đồ lineage và tài liệu mô tả các bảng",
+            "Có dashboard tiêu thụ dữ liệu cuối và thông báo khi pipeline lỗi"
+          ],
+          "evidence": "Repo hạ tầng, sơ đồ DAG, ảnh chụp Airflow/dbt docs và báo cáo chi phí/thời gian chạy."
+        }
+      ],
+      "milestone": "Có 1 dự án ML end-to-end và 1 pipeline dữ liệu; chọn được hướng chuyên sâu; bắt đầu ứng tuyển thực tập/junior từ tháng 22-24.",
+      "checklist": [
+        "Tôi giải thích được sự khác nhau giữa Data Analyst, Data Engineer và Data Scientist bằng dự án cụ thể",
+        "Tôi phát hiện và xử lý được data leakage trong một bài toán thực tế",
+        "Tôi viết được model dbt và DAG Airflow đơn giản",
+        "Tôi có ít nhất 1 dự án có thể demo trực tiếp cho nhà tuyển dụng",
+        "Tôi đã có trải nghiệm thực tập, freelance hoặc dự án tình nguyện 2-3 tháng"
+      ]
+    },
+    {
+      "id": "khdl-gd4",
+      "order": 4,
+      "title": "Giai đoạn 4 · Portfolio, chứng chỉ và chinh phục nhà tuyển dụng",
+      "level": "Sẵn sàng ứng tuyển",
+      "monthRange": "Tháng 28 - 30",
+      "startMonth": 28,
+      "endMonth": 30,
+      "weeks": 12,
+      "goal": "Đóng gói 3 case study mạnh, hoàn thiện chứng chỉ phù hợp với hướng đi và luyện phỏng vấn SQL, case study, thống kê để nhận offer.",
+      "skills": [
+        "Portfolio và case study dữ liệu",
+        "Phỏng vấn SQL trực tiếp",
+        "Case interview phân tích",
+        "Take-home assignment",
+        "CV và LinkedIn theo hướng tác động",
+        "Chiến dịch ứng tuyển"
+      ],
+      "lessons": [
+        {
+          "id": "khdl-l21",
+          "name": "Xây portfolio 3 case study",
+          "details": "Mỗi case study gồm: câu hỏi kinh doanh, dữ liệu, phương pháp, phát hiện, khuyến nghị, giới hạn. Chọn 1 dashboard, 1 phân tích thống kê/ML, 1 pipeline hoặc dự án chuyên sâu.",
+          "basic": false
+        },
+        {
+          "id": "khdl-l22",
+          "name": "Chứng chỉ trọng tâm theo hướng đi",
+          "details": "DA/BI: PL-300 hoặc Tableau; DE/AE: AWS Data Engineer Associate, dbt hoặc Databricks; DS/ML: AWS ML Engineer Associate hoặc Google Professional ML Engineer. Chỉ chọn 1-2 chứng chỉ.",
+          "basic": false
+        },
+        {
+          "id": "khdl-l23",
+          "name": "Luyện phỏng vấn SQL và take-home",
+          "details": "50-70 câu SQL (window function, cohort, funnel), 2-3 bài take-home trong 4-6 giờ, trình bày lại suy luận và kiểm tra kết quả.",
+          "basic": false
+        },
+        {
+          "id": "khdl-l24",
+          "name": "Case interview và câu hỏi thống kê, sản phẩm",
+          "details": "Luyện câu hỏi: chỉ số nào quan trọng, làm sao đo lường, thiết kế A/B test, giải thích p-value, xử lý dữ liệu thiếu, đánh đổi mô hình.",
+          "basic": false
+        },
+        {
+          "id": "khdl-l25",
+          "name": "CV, LinkedIn và chiến dịch ứng tuyển",
+          "details": "CV 1 trang nhấn mạnh tác động định lượng; portfolio online; nộp 30-50 vị trí phù hợp và theo dõi phản hồi.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Portfolio dữ liệu trực tuyến",
+          "description": "Trang portfolio gọn gàng (Notion/website) trưng bày 3 case study với hình ảnh dashboard, quyết định đề xuất và link repo; phù hợp cả tiếng Việt và tiếng Anh.",
+          "acceptanceCriteria": [
+            "Mỗi case study có tóm tắt 3 dòng và kết quả nổi bật",
+            "Có ít nhất 1 dashboard và 1 notebook/ML demo có thể mở trực tiếp",
+            "Không lộ dữ liệu nhạy cảm hoặc thông tin khách hàng",
+            "Mỗi câu chuyện trả lời được: 'Vậy thì sao?' và 'Nên làm gì tiếp theo?'"
+          ],
+          "evidence": "Link portfolio, 3 case study đầy đủ và bản CV đồng bộ."
+        },
+        {
+          "name": "Chiến dịch ứng tuyển và mock interview",
+          "description": "Ứng tuyển vào các vị trí Data Analyst/BI/DE/DS phù hợp trình độ; thực hiện ít nhất 3 buổi mock với bạn bè/mentor, ghi âm và rút kinh nghiệm.",
+          "acceptanceCriteria": [
+            "Tối thiểu 30 đơn ứng tuyển được theo dõi trong bảng",
+            "Hoàn thành ít nhất 2 bài take-home thực tế",
+            "Có 3 buổi mock interview với ghi chú cải thiện cụ thể",
+            "Nhận ít nhất 1 offer hoặc phản hồi tích cực ở vòng chuyên môn"
+          ],
+          "evidence": "Bảng pipeline, bài take-home đã nộp, biên bản mock và offer/phản hồi."
+        }
+      ],
+      "milestone": "Portfolio 3 case study, CV và kỹ năng phỏng vấn SQL/case sẵn sàng; hoàn thành 1-2 chứng chỉ trọng tâm; nhận offer thực tập/junior hoặc có kế hoạch học tiếp rõ ràng.",
+      "checklist": [
+        "Tôi có 3 case study khác nhau, mỗi case có kết quả định lượng và khuyến nghị",
+        "Tôi giải được bài SQL phức tạp trong 20-30 phút và giải thích được cách tối ưu",
+        "Tôi kể được câu chuyện A/B test hoặc thí nghiệm với đầy đủ giả thuyết, cỡ mẫu và kết luận",
+        "Tôi trả lời được câu hỏi 'Vì sao chọn DA/DE/DS?' bằng dự án thực tế",
+        "Tôi đã nộp tối thiểu 30 đơn và có ít nhất 1 offer hoặc lộ trình cải thiện cụ thể"
+      ]
+    }
+  ],
+  "certifications": {
+    "note": "KHDL là ngành mà nhà tuyển dụng đánh giá rất cao portfolio và khả năng tư duy hơn số lượng chứng chỉ. Chứng chỉ BI (PL-300) hữu ích cho Analyst; chứng chỉ cloud data (AWS/Azure/GCP/Databricks) hữu ích cho Data Engineer; chứng chỉ ML nâng cao chỉ nên thi khi đã có dự án thật. Bằng thạc sĩ là lợi thế rõ rệt cho Data Scientist/R&D nhưng không bắt buộc cho mọi vị trí.",
+    "degrees": [
+      {
+        "name": "Bằng Cử nhân/Kỹ sư Khoa học dữ liệu, Khoa học máy tính, CNTT, Toán-Thống kê hoặc ngành định lượng",
+        "level": "Đại học",
+        "priority": "Nền tảng ưu tiên hàng đầu",
+        "when": "Tốt nghiệp đại học",
+        "why": "Các vị trí Data Analyst/BI có thể tuyển từ nhiều ngành nếu kỹ năng SQL/BI tốt, nhưng Data Scientist và Data Engineer thường ưu tiên nền tảng định lượng, lập trình và thống kê từ đại học.",
+        "advice": "Nếu học trái ngành, hãy bổ sung chứng chỉ thống kê/SQL/BI và portfolio mạnh. Nếu đang học KHDL, đừng bỏ qua thống kê suy luận và cơ sở dữ liệu vì đây là phần phân biệt bạn với người chỉ biết công cụ."
+      },
+      {
+        "name": "Thạc sĩ Khoa học dữ liệu / Trí tuệ nhân tạo / Thống kê / Business Analytics",
+        "level": "Sau đại học",
+        "priority": "Nâng cao, rất phổ biến với Data Scientist và R&D",
+        "when": "Học liên tục sau đại học hoặc sau 1-2 năm đi làm",
+        "why": "Nhiều vị trí Data Scientist, Decision Scientist, Research Scientist và chương trình quốc tế ưu tiên bằng thạc sĩ; đây cũng là con đường vào các bài toán nhân quả, học sâu, tối ưu và nghiên cứu.",
+        "advice": "Không cần thạc sĩ để làm Data Analyst, BI hoặc Data Engineer. Nếu học, ưu tiên chương trình có thực hành, capstone với doanh nghiệp, học bổng/trợ giảng; đừng học chỉ để có bằng mà không xây được portfolio."
+      },
+      {
+        "name": "MBA hoặc Thạc sĩ Business Analytics / Quản trị dữ liệu",
+        "level": "Sau đại học",
+        "priority": "Tùy chọn cho hướng sản phẩm, tư vấn hoặc quản lý",
+        "when": "Sau 3-5 năm kinh nghiệm, hướng tới Analytics Manager, Product Manager hoặc Consultant",
+        "why": "Bổ sung tư duy chiến lược, tài chính, quản trị thay đổi và giao tiếp với lãnh đạo — lợi thế khi chuyển từ chuyên môn sang quản lý.",
+        "advice": "Không cần cho giai đoạn đầu sự nghiệp. Kinh nghiệm làm dự án có tác động kinh doanh và khả năng trình bày trước lãnh đạo quan trọng hơn."
+      }
+    ],
+    "recommended": [
+      {
+        "id": "google-data-analytics",
+        "name": "Google Data Analytics Professional Certificate",
+        "provider": "Google (Coursera)",
+        "priority": "Tùy chọn",
+        "suggestedWhen": "Tháng 3 - 8",
+        "why": "Lộ trình nhập môn có cấu trúc tốt cho người mới: bảng tính, SQL, R, làm sạch dữ liệu và capstone. Hữu ích để tạo đà học và có dự án đầu tiên.",
+        "note": "Đây là chứng chỉ hoàn thành khóa học, không phải chứng chỉ chuyên môn được kiểm định bởi tổ chức nghề nghiệp. Không đủ để thay thế portfolio; chỉ nên học nếu bạn cần khung học có hướng dẫn."
+      },
+      {
+        "id": "pl-300",
+        "name": "Microsoft Certified: Power BI Data Analyst Associate (PL-300)",
+        "provider": "Microsoft",
+        "priority": "Ưu tiên",
+        "suggestedWhen": "Tháng 10 - 18",
+        "why": "Chứng chỉ BI được thị trường Việt Nam công nhận rộng rãi, phù hợp cho Data Analyst, BI Analyst và Analytics Engineer. Kiểm tra cả data modeling, DAX, visualization và quản trị workspace.",
+        "note": "Nếu doanh nghiệp mục tiêu dùng Tableau, có thể thay bằng Tableau Desktop Specialist hoặc Tableau Certified Data Analyst."
+      },
+      {
+        "id": "tableau-certified-data-analyst",
+        "name": "Tableau Desktop Specialist hoặc Tableau Certified Data Analyst",
+        "provider": "Tableau (Salesforce)",
+        "priority": "Tùy chọn",
+        "suggestedWhen": "Tháng 10 - 18",
+        "why": "Lựa chọn thay thế PL-300 cho hướng BI dùng Tableau; phù hợp với các công ty sản phẩm, tài chính, tư vấn hoặc thị trường quốc tế dùng Tableau.",
+        "note": "Chỉ chọn một trong hai hướng Power BI hoặc Tableau để tránh dàn trải. Tableau Desktop Specialist phù hợp mức nhập môn; Certified Data Analyst khó và toàn diện hơn."
+      },
+      {
+        "id": "aws-data-engineer-associate",
+        "name": "AWS Certified Data Engineer - Associate (DEA-C01)",
+        "provider": "Amazon Web Services (AWS)",
+        "priority": "Ưu tiên",
+        "suggestedWhen": "Tháng 18 - 27",
+        "why": "Chứng chỉ phù hợp cho Data Engineer: ingestion, transformation, pipeline, data store, chất lượng dữ liệu, bảo mật và vận hành trên AWS.",
+        "note": "Cần thực hành với S3, Glue, Athena, Redshift, Kinesis, EMR/Lambda ở mức nền tảng. Có thể thay bằng Google Cloud Professional Data Engineer nếu theo GCP, hoặc Databricks nếu theo lakehouse."
+      },
+      {
+        "id": "databricks-data-engineer-associate",
+        "name": "Databricks Certified Data Engineer Associate",
+        "provider": "Databricks",
+        "priority": "Nên có",
+        "suggestedWhen": "Tháng 18 - 27",
+        "why": "Phù hợp với doanh nghiệp dùng Databricks/lakehouse: Spark, Delta Lake, ETL pipeline, governance và vận hành job.",
+        "note": "Lựa chọn thay thế hoặc bổ sung cho AWS DEA nếu JD yêu cầu Databricks. Không nên thi cả hai trong cùng thời điểm."
+      },
+      {
+        "id": "dbt-analytics-engineering",
+        "name": "dbt Analytics Engineering Certification",
+        "provider": "dbt Labs",
+        "priority": "Nên có",
+        "suggestedWhen": "Tháng 18 - 27",
+        "why": "Chứng chỉ thực hành cho Analytics Engineer: modeling, testing, documentation, lineage, biến môi trường và triển khai dbt.",
+        "note": "Rất phù hợp nếu bạn muốn làm cầu nối giữa Data Engineer và BI. Học kèm một dự án dbt thật trên warehouse cloud."
+      },
+      {
+        "id": "aws-ml-engineer-associate",
+        "name": "AWS Certified Machine Learning Engineer - Associate (MLA-C01)",
+        "provider": "Amazon Web Services (AWS)",
+        "priority": "Nên có cho hướng Data Scientist / ML",
+        "suggestedWhen": "Tháng 24 - 33",
+        "why": "Kiểm tra khả năng chuẩn bị dữ liệu, huấn luyện, triển khai và giám sát mô hình ML trên AWS — phù hợp khi bạn muốn nối Data Science với vận hành.",
+        "note": "Thay thế bằng Google Cloud Professional Machine Learning Engineer nếu theo GCP/Azure. Chỉ thi sau khi đã có ít nhất 1 dự án ML end-to-end."
+      },
+      {
+        "id": "google-professional-data-engineer",
+        "name": "Google Cloud Professional Data Engineer",
+        "provider": "Google Cloud",
+        "priority": "Tùy chọn nâng cao",
+        "suggestedWhen": "Tháng 24 - 33",
+        "why": "Chứng chỉ chuyên gia có giá trị cao cho Data Engineer trên GCP: thiết kế pipeline, chọn dịch vụ lưu trữ, bảo mật, tối ưu chi phí và vận hành dữ liệu.",
+        "note": "Mức chuyên gia, yêu cầu thực hành sâu. Chỉ chọn nếu doanh nghiệp mục tiêu dùng GCP hoặc bạn muốn làm việc với khách hàng quốc tế."
+      }
+    ],
+    "english": [
+      {
+        "name": "TOEIC hoặc IELTS",
+        "target": "TOEIC 700+ hoặc IELTS 6.0-6.5 khi tốt nghiệp; IELTS 7.0+ nếu muốn làm cho công ty đa quốc gia hoặc học thạc sĩ quốc tế",
+        "when": "Thi trước khi ứng tuyển 3-6 tháng",
+        "why": "Tài liệu học máy, thống kê và cloud phần lớn bằng tiếng Anh; phỏng vấn tại công ty đa quốc gia thường có phần trình bày case study bằng tiếng Anh."
+      },
+      {
+        "name": "Tiếng Anh học thuật cho báo cáo và thuyết trình",
+        "target": "Viết được abstract, mô tả phương pháp và trình bày dashboard/case study trong 5-7 phút",
+        "when": "Luyện từ giai đoạn 2",
+        "why": "Khả năng giải thích mô hình và giới hạn của phân tích quan trọng không kém kỹ năng lập trình."
+      }
+    ],
+    "suggestedSequence": [
+      "Tháng 3 - 8: Google Data Analytics Professional Certificate (nếu cần khung nhập môn)",
+      "Tháng 10 - 18: Microsoft PL-300 hoặc Tableau Desktop Specialist (chọn 1)",
+      "Tháng 15 - 18: Thi tiếng Anh nếu chưa có",
+      "Tháng 18 - 27: AWS Data Engineer Associate / Databricks Data Engineer Associate / dbt (chọn 1-2 theo hướng DE/AE)",
+      "Tháng 24 - 33: AWS ML Engineer Associate hoặc Google Professional Data Engineer / Google Professional ML Engineer (chỉ nếu theo hướng tương ứng)",
+      "Không khuyến khích: lấy chứng chỉ ML khi chưa tự xây được một mô hình end-to-end và giải thích được đánh giá mô hình"
+    ]
+  },
+  "portfolio": {
+    "goal": "Cho nhà tuyển dụng thấy bạn có thể đi từ câu hỏi kinh doanh → dữ liệu → phân tích → khuyến nghị, chứ không chỉ biết dùng công cụ.",
+    "mustHave": [
+      "1 dashboard BI có data model, measure và khuyến nghị hành động",
+      "1 phân tích thống kê hoặc A/B test có kết luận rõ ràng và giới hạn",
+      "1 dự án ML end-to-end hoặc pipeline dữ liệu (tùy hướng)",
+      "Notebook/script chạy lại được, có README mô tả dữ liệu và phương pháp",
+      "Bài trình bày 5 phút cho mỗi case study, có phiên bản tiếng Anh ngắn"
+    ],
+    "projectIdeas": [
+      "Phân tích hành vi người dùng và đề xuất cải thiện phễu chuyển đổi cho một ứng dụng giả lập",
+      "Dashboard theo dõi doanh thu, tồn kho và khách hàng thân thiết cho chuỗi bán lẻ nhỏ",
+      "Dự đoán nhu cầu bán hàng theo tuần với dữ liệu thời gian và phân tích lỗi theo mùa",
+      "Pipeline tự động lấy dữ liệu từ API công khai, làm sạch và cập nhật dashboard mỗi ngày",
+      "Phân tích A/B test cho trang thanh toán, kèm tính cỡ mẫu và khuyến nghị triển khai",
+      "Phân khúc khách hàng bằng RFM/K-Means và đề xuất chiến dịch cho từng nhóm"
+    ],
+    "channels": [
+      "GitHub với repo được ghim và README nổi bật",
+      "Notion/website portfolio có 3 case study",
+      "LinkedIn đăng tóm tắt dự án kèm hình ảnh dashboard",
+      "Kaggle hoặc blog cá nhân nếu muốn chia sẻ kiến thức"
+    ]
+  },
+  "jobReadiness": {
+    "entryRoles": [
+      "Thực tập sinh / Fresher Data Analyst",
+      "BI Analyst / Reporting Analyst",
+      "Thực tập sinh Data Engineer / ETL Developer",
+      "Junior Data Scientist (cạnh tranh hơn, thường yêu cầu portfolio hoặc thạc sĩ)",
+      "Product Analyst / Growth Analyst"
+    ],
+    "technicalInterview": [
+      "SQL trực tiếp: JOIN, GROUP BY, CTE, window function, tìm duplicate, tính retention/cohort",
+      "Python/pandas: đọc dữ liệu, làm sạch, nhóm và tổng hợp, tránh vòng lặp chậm",
+      "Thống kê: p-value, khoảng tin cậy, lỗi loại I/II, cỡ mẫu A/B test, tương quan và nhân quả",
+      "Case study: chọn chỉ số, đánh giá sức khỏe sản phẩm, điều tra sụt giảm doanh thu, thiết kế thí nghiệm",
+      "ML: baseline, overfitting, cross-validation, precision/recall, data leakage, cách đánh giá mô hình",
+      "Data engineering (nếu DE): thiết kế pipeline, idempotency, schema evolution, chất lượng dữ liệu",
+      "Take-home assignment 4-8 giờ kèm buổi bảo vệ kết quả"
+    ],
+    "behavioralInterview": [
+      "Kể về một phân tích của bạn đã thay đổi quyết định hoặc phát hiện điều bất ngờ",
+      "Bạn từng phát hiện dữ liệu sai hoặc thiên lệch chưa? Bạn xử lý thế nào?",
+      "Bạn giải thích một kết quả thống kê phức tạp cho người không chuyên ra sao?",
+      "Kể về lần bạn phải nói 'chưa đủ dữ liệu để kết luận' trước áp lực phải có câu trả lời",
+      "Bạn ưu tiên điều gì khi một yêu cầu phân tích quá mơ hồ hoặc quá lớn?"
+    ],
+    "cvTips": [
+      "Ghi rõ hướng ứng tuyển (DA/BI/DE/DS) ngay đầu CV; không ghi chung chung 'Data Scientist'",
+      "Mỗi dự án viết theo cấu trúc: bài toán → phương pháp → kết quả định lượng → công cụ",
+      "Chỉ liệt kê công cụ bạn thực sự dùng trong dự án; không ghi 'thành thạo Python' nếu chưa từng làm sạch dữ liệu thật",
+      "Với Analyst/BI, đặt SQL và Power BI/Tableau lên đầu; với DE, đặt SQL, Python, pipeline, cloud lên đầu",
+      "Đính kèm link portfolio và GitHub; chuẩn bị bản tiếng Anh nếu ứng tuyển công ty đa quốc gia"
+    ],
+    "whereToApply": [
+      "Doanh nghiệp bán lẻ, thương mại điện tử, fintech, ngân hàng, bảo hiểm, logistics và công ty sản phẩm",
+      "Công ty tư vấn, outsourcing và trung tâm dữ liệu/AI",
+      "Startup giai đoạn tăng trưởng cần người làm phân tích và dashboard",
+      "Chương trình thực tập/fresher của các tập đoàn và ngân hàng",
+      "LinkedIn, ITviec, TopDev, VietnamWorks, TopCV và cộng đồng dữ liệu (data community, Kaggle, meetup)"
+    ],
+    "checklist": [
+      "Tôi có 3 case study khác nhau, mỗi case có kết quả định lượng",
+      "Tôi giải được 1 bài SQL window function trong 20 phút và giải thích được",
+      "Tôi làm được bài take-home trong 4-6 giờ và bảo vệ được lựa chọn của mình",
+      "Tôi giải thích được p-value, khoảng tin cậy, correlation ≠ causation cho người không chuyên",
+      "Tôi có ít nhất 1 chứng chỉ phù hợp hướng đi hoặc đang trong quá trình thi",
+      "Tôi có CV tiếng Việt và tiếng Anh, được ít nhất 2 người review",
+      "Tôi đã nộp tối thiểu 30 đơn và theo dõi tỷ lệ phản hồi"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Data Analyst, Data Engineer và Data Scientist khác nhau thế nào?",
+      "answer": "Data Analyst tập trung trả lời câu hỏi hiện tại bằng SQL, dashboard và phân tích; Data Engineer xây hạ tầng và pipeline để dữ liệu đến đúng nơi, đúng giờ; Data Scientist dùng thống kê và học máy để dự đoán, thử nghiệm và lượng hóa tác động. Ở công ty nhỏ, một người có thể làm nhiều vai trò, nhưng khi chuẩn bị CV bạn vẫn nên chọn một hướng chính."
+    },
+    {
+      "question": "Ngành KHDL có bắt buộc học thạc sĩ không?",
+      "answer": "Không bắt buộc cho Data Analyst, BI, Analytics Engineer và nhiều vị trí Data Engineer. Với Data Scientist, Research Scientist hoặc các bài toán học sâu, nhân quả, tối ưu, bằng thạc sĩ là lợi thế lớn và đôi khi là yêu cầu. Nếu chưa chắc, hãy đi làm 1-2 năm để hiểu mình thiếu gì rồi hẵng học; đừng học thạc sĩ chỉ để trì hoãn việc xin việc."
+    },
+    {
+      "question": "Nên học Power BI hay Tableau trước?",
+      "answer": "Hãy xem 10-15 JD ở thị trường mục tiêu. Tại Việt Nam, Power BI đang được dùng rộng rãi và dễ tiếp cận; Tableau mạnh ở một số công ty quốc tế, tài chính và tư vấn. Học chắc một công cụ, hiểu data modeling và tư duy trực quan hóa, sau đó chuyển sang công cụ còn lại chỉ mất vài tuần."
+    },
+    {
+      "question": "Tôi học trái ngành, liệu có thể vào KHDL không?",
+      "answer": "Có, đặc biệt với Data Analyst/BI. Bạn cần bù nền tảng SQL, thống kê, Excel/Power BI và xây 2-3 dự án phân tích thật. Với Data Engineer/Data Scientist, yêu cầu lập trình và toán cao hơn, nên chuẩn bị lâu hơn (30-36 tháng) và cân nhắc học thêm chứng chỉ hoặc văn bằng thứ hai nếu muốn cạnh tranh ở vị trí chuyên sâu."
+    }
+  ]
+}
