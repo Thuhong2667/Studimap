@@ -10,7 +10,9 @@ import { DatabaseSync } from "node:sqlite";
 
 const ROOT = import.meta.dirname;
 const DATA_DIR = path.join(ROOT, "data");
-const DB_PATH = path.join(DATA_DIR, "studimap.sqlite");
+const DB_PATH = process.env.VERCEL
+  ? "/tmp/studimap.sqlite"
+  : path.join(DATA_DIR, "studimap.sqlite");
 
 const args = process.argv.slice(2);
 const forceSeed = args.includes("--seed");
