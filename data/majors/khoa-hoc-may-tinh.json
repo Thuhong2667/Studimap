@@ -1,0 +1,714 @@
+{
+  "id": "khoa-hoc-may-tinh",
+  "slug": "khoa-hoc-may-tinh",
+  "name": "Khoa học máy tính",
+  "shortName": "KHMT",
+  "icon": "bi-cpu",
+  "tagline": "Tư duy thuật toán và hệ thống: nền tảng để đi sâu kỹ thuật hoặc nghiên cứu.",
+  "summary": "Khoa học máy tính là chuyên ngành nặng về nền tảng lý thuyết và hệ thống: toán rời rạc, cấu trúc dữ liệu và giải thuật, kiến trúc máy tính, hệ điều hành, mạng, cơ sở dữ liệu, lý thuyết tính toán, trình biên dịch, học máy và hệ phân tán. Sinh viên KHMT có nền tảng tốt để làm kỹ sư phần mềm, kỹ sư hệ thống, chuyên gia thuật toán/hiệu năng, hoặc học lên thạc sĩ/tiến sĩ để làm nghiên cứu. Lộ trình dưới đây cân bằng giữa tư duy thuật toán, dự án hệ thống độ khó cao và chuẩn bị cho cả hai con đường đi làm và học cao học.",
+  "idealFor": [
+    "Thích toán, logic, chứng minh và câu hỏi 'vì sao thuật toán này hiệu quả?'",
+    "Tò mò về cách máy tính, hệ điều hành, trình biên dịch và hệ phân tán hoạt động bên dưới",
+    "Sẵn sàng dành thời gian cho bài toán khó, đọc tài liệu học thuật và nghiên cứu độc lập",
+    "Muốn có nền tảng linh hoạt để đi làm kỹ thuật hoặc học lên cao",
+    "Không ngại viết code từ đầu thay vì chỉ gọi thư viện có sẵn"
+  ],
+  "realityCheck": "KHMT không đồng nghĩa với 'chỉ nghiên cứu' hay 'chỉ giảng dạy'. Phần lớn sinh viên KHMT ra trường vẫn làm kỹ sư phần mềm, kỹ sư dữ liệu, kỹ sư hệ thống hoặc chuyên gia bảo mật. Tuy nhiên, chương trình KHMT thường ít dạy quy trình làm sản phẩm, framework web và kỹ năng làm việc nhóm như KTPM; bạn phải chủ động bù bằng dự án, thực tập và đóng góp mã nguồn mở. Nếu bạn chỉ học để qua môn mà không xây portfolio, bằng KHMT sẽ không tự động đảm bảo việc làm. Ngược lại, nền tảng thuật toán và hệ thống vững giúp bạn thích nghi và đi xa hơn trong 5-10 năm.",
+  "duration": {
+    "minMonths": 24,
+    "recommendedMonths": 30,
+    "maxMonths": 36,
+    "hoursPerWeek": "12-16 giờ/tuần",
+    "scheduleNote": "Phân bổ gợi ý: 5-6 giờ luyện toán/thuật toán, 4-5 giờ làm dự án hệ thống, 2-3 giờ đọc tài liệu/paper và 1-2 giờ viết ghi chú. Nếu muốn học cao học hoặc làm nghiên cứu, cần cộng thêm 4-6 giờ/tuần cho đọc paper, seminar và làm đề tài từ tháng 18."
+  },
+  "careerPaths": [
+    {
+      "id": "software-engineer",
+      "name": "Software Engineer / Backend Engineer",
+      "description": "Dùng nền tảng thuật toán, hệ điều hành, mạng và cơ sở dữ liệu để xây dịch vụ backend, API và hệ thống có độ tin cậy cao.",
+      "entryRoles": ["Thực tập sinh Software Engineer", "Junior Software Engineer", "Junior Backend Engineer", "Graduate Software Engineer"],
+      "keySkills": ["Cấu trúc dữ liệu và giải thuật", "Lập trình thành thạo ít nhất 1 ngôn ngữ", "Hệ điều hành và mạng", "Cơ sở dữ liệu", "Thiết kế hệ thống cơ bản", "Testing", "Git/Linux"],
+      "growthPath": "Junior SWE → Software Engineer → Senior Engineer → Staff/Principal Engineer hoặc Tech Lead"
+    },
+    {
+      "id": "systems-infrastructure",
+      "name": "Systems / Infrastructure Engineer",
+      "description": "Làm việc ở tầng thấp: hệ điều hành, ảo hóa, container, lưu trữ, mạng, hiệu năng và độ tin cậy của hệ thống.",
+      "entryRoles": ["Thực tập sinh Systems", "Junior Linux/Systems Engineer", "Cloud Infrastructure Engineer", "Site Reliability Engineer (entry)"],
+      "keySkills": ["Linux nâng cao", "Kiến trúc máy tính", "Mạng", "C/C++ hoặc Go/Rust", "Docker/Kubernetes", "Terraform", "Observability", "Bảo mật hệ thống"],
+      "growthPath": "Junior Systems → Systems Engineer → Senior Systems/SRE → Infrastructure Architect / Platform Lead"
+    },
+    {
+      "id": "algorithms-performance",
+      "name": "Algorithms & Performance Engineer",
+      "description": "Tối ưu thuật toán và hiệu năng cho bài toán có ràng buộc khắt khe: tìm kiếm, xếp hạng, tối ưu tổ hợp, xử lý tín hiệu, tài chính hoặc game.",
+      "entryRoles": ["Junior Algorithm Engineer", "Performance Engineer", "Optimization Engineer", "Software Engineer (specialized)"],
+      "keySkills": ["Giải thuật nâng cao", "Xác suất và tối ưu", "Phân tích độ phức tạp", "C/C++/Rust/Go", "Profiling và benchmarking", "Parallel/GPU computing cơ bản"],
+      "growthPath": "Junior Engineer → Algorithm/Performance Engineer → Senior → Principal Engineer / Research Engineer"
+    },
+    {
+      "id": "ai-research-graduate",
+      "name": "AI/ML Research hoặc học cao học",
+      "description": "Đi sâu vào nghiên cứu học máy, hệ phân tán, lý thuyết tính toán, bảo mật hoặc khoa học dữ liệu thông qua thạc sĩ/tiến sĩ và kinh nghiệm nghiên cứu.",
+      "entryRoles": ["Research Assistant", "Thực tập sinh R&D", "Junior Research Engineer", "Nghiên cứu sinh sau đại học"],
+      "keySkills": ["Toán nâng cao", "Học máy/DL", "Phương pháp nghiên cứu", "Đọc và viết paper", "Thống kê", "Lập trình thí nghiệm", "Tiếng Anh học thuật"],
+      "growthPath": "Research Assistant → Research Engineer/PhD → Research Scientist → Principal Scientist / Giảng viên"
+    }
+  ],
+  "skillsNeeded": {
+    "foundation": [
+      {
+        "name": "Toán rời rạc và tư duy chứng minh",
+        "outcome": "Hiểu logic, tập hợp, quan hệ, quy nạp, đếm, đồ thị; trình bày được chứng minh đơn giản và nhận ra lỗi lập luận."
+      },
+      {
+        "name": "Lập trình hệ thống và lập trình tổng quát",
+        "outcome": "Thành thạo ít nhất một ngôn ngữ như C/C++ hoặc Python, hiểu quản lý bộ nhớ, con trỏ, kiểu dữ liệu và tổ chức chương trình."
+      },
+      {
+        "name": "Cấu trúc dữ liệu và giải thuật nền tảng",
+        "outcome": "Cài đặt và phân tích mảng, danh sách liên kết, stack, queue, hash table, cây, đồ thị, sắp xếp, tìm kiếm, đệ quy và Big-O."
+      },
+      {
+        "name": "Kiến trúc máy tính và hệ điều hành nhập môn",
+        "outcome": "Hiểu dữ liệu được biểu diễn thế nào, CPU thực thi lệnh ra sao, tiến trình, bộ nhớ ảo và hệ thống file."
+      },
+      {
+        "name": "Toán nền tảng: giải tích, đại số tuyến tính, xác suất",
+        "outcome": "Sử dụng được đạo hàm, ma trận, xác suất có điều kiện và thống kê mô tả trong các môn nâng cao và học máy."
+      }
+    ],
+    "specialized": [
+      {
+        "name": "Giải thuật nâng cao",
+        "outcome": "Thành thạo quy hoạch động, tham lam, chia để trị, đồ thị nâng cao, luồng, cây khung, tìm kiếm chuỗi và nhận diện bài toán NP-hard."
+      },
+      {
+        "name": "Hệ điều hành và lập trình hệ thống",
+        "outcome": "Hiểu tiến trình, luồng, đồng bộ, deadlock, bộ nhớ ảo, hệ thống file; viết được chương trình dùng system call, socket, đa tiến trình/đa luồng."
+      },
+      {
+        "name": "Mạng máy tính và bảo mật nền tảng",
+        "outcome": "Hiểu TCP/IP, HTTP, DNS, routing, TLS ở mức khái niệm; nhận biết các lỗ hổng phổ biến và nguyên lý mã hóa."
+      },
+      {
+        "name": "Cơ sở dữ liệu và hệ quản trị cơ sở dữ liệu",
+        "outcome": "Thiết kế schema, viết SQL, hiểu transaction, index, isolation level và đánh đổi giữa chuẩn hóa với hiệu năng."
+      },
+      {
+        "name": "Lý thuyết tính toán và trình biên dịch",
+        "outcome": "Hiểu automata, ngôn ngữ hình thức, tính quyết định; xây được lexer, parser và trình thông dịch/trình biên dịch nhỏ."
+      },
+      {
+        "name": "Học máy và trí tuệ nhân tạo nhập môn",
+        "outcome": "Hiểu học có giám sát/không giám sát, hàm mất mát, tối ưu, đánh giá mô hình và giới hạn của mô hình."
+      }
+    ],
+    "advanced": [
+      {
+        "name": "Hệ phân tán",
+        "outcome": "Hiểu consistency, replication, consensus, partitioning, đồng hồ logic, CAP và thiết kế hệ thống chịu lỗi."
+      },
+      {
+        "name": "Kỹ thuật hiệu năng và lập trình song song",
+        "outcome": "Profiling, đo benchmark, tối ưu cache/bộ nhớ, đa luồng, GPU cơ bản và đánh đổi giữa tốc độ, độ phức tạp và chi phí."
+      },
+      {
+        "name": "Học máy nâng cao và học sâu",
+        "outcome": "Xây mô hình từ đầu, hiểu backpropagation, regularization, tối ưu, transformer ở mức nền tảng và phương pháp đánh giá nghiêm túc."
+      },
+      {
+        "name": "Mật mã và an ninh hệ thống",
+        "outcome": "Hiểu mã hóa đối xứng/bất đối xứng, hash, chữ ký số, PKI và các mô hình mối đe dọa cơ bản."
+      },
+      {
+        "name": "Phương pháp nghiên cứu khoa học",
+        "outcome": "Đọc hiểu paper, đặt câu hỏi nghiên cứu, thiết kế thí nghiệm, trình bày kết quả trung thực và viết báo cáo học thuật."
+      }
+    ],
+    "soft": [
+      {
+        "name": "Trừu tượng hóa và giải thích kỹ thuật",
+        "outcome": "Biến bài toán phức tạp thành mô hình đơn giản, giải thích thuật toán/hệ thống cho người khác bằng hình vẽ và ví dụ."
+      },
+      {
+        "name": "Đọc tài liệu và tự học",
+        "outcome": "Đọc được tài liệu kỹ thuật, paper và mã nguồn lớn; biết tìm câu trả lời trong nguồn gốc thay vì chỉ dựa vào diễn đàn."
+      },
+      {
+        "name": "Viết tài liệu kỹ thuật và báo cáo",
+        "outcome": "Viết README, báo cáo thí nghiệm, mô tả kiến trúc và bài học rút ra một cách rõ ràng, có bằng chứng."
+      },
+      {
+        "name": "Tiếng Anh học thuật và giao tiếp",
+        "outcome": "Đọc paper, nghe seminar, viết tóm tắt và trình bày bằng tiếng Anh ở mức cơ bản đến trung cấp."
+      },
+      {
+        "name": "Làm việc nhóm và phản biện khoa học",
+        "outcome": "Đưa ra và tiếp nhận phản biện dựa trên bằng chứng; phối hợp trong dự án nhóm mà không phụ thuộc vào một người."
+      }
+    ]
+  },
+  "roadmap": [
+    {
+      "id": "khmt-gd1",
+      "order": 1,
+      "title": "Giai đoạn 1 · Toán rời rạc và lập trình nền tảng",
+      "level": "Cơ bản",
+      "monthRange": "Tháng 1 - 6",
+      "startMonth": 1,
+      "endMonth": 6,
+      "weeks": 24,
+      "goal": "Xây nền tảng toán học và lập trình đủ chắc để học các môn hệ thống, thuật toán nâng cao và nghiên cứu sau này.",
+      "skills": [
+        "Lập trình C/C++ hoặc Python",
+        "Toán rời rạc và logic",
+        "Cấu trúc dữ liệu và giải thuật 1",
+        "Kiến trúc máy tính nhập môn",
+        "Git và Linux",
+        "Tiếng Anh học thuật"
+      ],
+      "lessons": [
+        {
+          "id": "khmt-l01",
+          "name": "Nhập môn lập trình với C/C++ hoặc Python",
+          "details": "Cú pháp, kiểu dữ liệu, hàm, mảng, chuỗi, con trỏ/tham chiếu (với C/C++), xử lý ngoại lệ, đọc ghi file và tổ chức chương trình nhiều file.",
+          "basic": true
+        },
+        {
+          "id": "khmt-l02",
+          "name": "Toán rời rạc và logic",
+          "details": "Mệnh đề, suy luận, lượng từ, tập hợp, quan hệ, hàm, quy nạp, đếm, nguyên lý Dirichlet, đồ thị và cây.",
+          "basic": true
+        },
+        {
+          "id": "khmt-l03",
+          "name": "Cấu trúc dữ liệu và giải thuật 1",
+          "details": "Big-O, mảng, danh sách liên kết, stack, queue, hash table, cây BST, heap, sắp xếp, tìm kiếm, đệ quy và BFS/DFS.",
+          "basic": true
+        },
+        {
+          "id": "khmt-l04",
+          "name": "Kiến trúc máy tính nhập môn",
+          "details": "Biểu diễn số, cổng logic, kiến trúc tập lệnh, thanh ghi, bộ nhớ, cache, pipeline ở mức khái niệm và hợp ngữ cơ bản.",
+          "basic": true
+        },
+        {
+          "id": "khmt-l05",
+          "name": "Git, Linux và công cụ lập trình",
+          "details": "Dòng lệnh Linux, Makefile, compiler, debugger (gdb), quản lý phiên bản và cách đọc tài liệu kỹ thuật.",
+          "basic": true
+        },
+        {
+          "id": "khmt-l06",
+          "name": "Tiếng Anh học thuật và kỹ năng ghi chú toán",
+          "details": "Đọc giáo trình tiếng Anh, viết định nghĩa/định lý ngắn gọn, ghi chú chứng minh và tự kiểm tra lại bằng ví dụ.",
+          "basic": true
+        }
+      ],
+      "projects": [
+        {
+          "name": "Thư viện cấu trúc dữ liệu tự cài đặt",
+          "description": "Tự cài đặt linked list, stack, queue, hash table, BST và heap bằng C/C++ hoặc ngôn ngữ bậc thấp tương đương, không dùng thư viện có sẵn cho phần lõi.",
+          "acceptanceCriteria": [
+            "Có đầy đủ thao tác chèn, xóa, tìm kiếm và duyệt cho từng cấu trúc",
+            "Có unit test cho trường hợp biên (rỗng, trùng, xóa đầu/cuối)",
+            "Có phân tích độ phức tạp trung bình/xấu nhất trong README",
+            "Không rò rỉ bộ nhớ với các thao tác cơ bản (dùng valgrind/ASan nếu học C/C++)"
+          ],
+          "evidence": "Repo có source code, test, README và báo cáo benchmark nhỏ."
+        },
+        {
+          "name": "Bộ công cụ thuật toán đồ thị trực quan",
+          "description": "Cài đặt BFS, DFS, Dijkstra, Bellman-Ford, Kruskal/Prim và tô màu đồ thị; trực quan hóa quá trình chạy trên đồ thị nhỏ.",
+          "acceptanceCriteria": [
+            "Đọc được đồ thị từ file và kiểm tra dữ liệu đầu vào",
+            "Cài đặt đúng ít nhất 5 thuật toán và so sánh độ phức tạp",
+            "Có giao diện dòng lệnh hoặc giao diện đồ họa đơn giản để chạy demo",
+            "Có bộ test với đồ thị có trọng số âm, chu trình và đồ thị không liên thông"
+          ],
+          "evidence": "Repo, ảnh/GIF demo và bảng so sánh thời gian chạy trên các kích thước đồ thị."
+        }
+      ],
+      "milestone": "Tự cài đặt các cấu trúc dữ liệu cơ bản không dùng thư viện; giải 150-200 bài thuật toán easy/medium; trình bày được chứng minh quy nạp và phân tích Big-O.",
+      "checklist": [
+        "Tôi giải thích được vì sao hash table trung bình O(1) nhưng xấu nhất có thể O(n)",
+        "Tôi tự cài đặt được BST, heap và hash table mà không copy mã nguồn",
+        "Tôi làm được bài toán đồ thị cơ bản trong 30-45 phút",
+        "Tôi dùng thành thạo Git, Makefile và debugger",
+        "Tôi đọc được một chương giáo trình tiếng Anh mà không cần dịch từng câu"
+      ]
+    },
+    {
+      "id": "khmt-gd2",
+      "order": 2,
+      "title": "Giai đoạn 2 · Hệ thống lõi và lý thuyết nền tảng",
+      "level": "Cốt lõi",
+      "monthRange": "Tháng 7 - 15",
+      "startMonth": 7,
+      "endMonth": 15,
+      "weeks": 36,
+      "goal": "Hiểu cách máy tính và hệ điều hành vận hành, nắm chắc giải thuật nâng cao, cơ sở dữ liệu, mạng và lý thuyết tính toán; bắt đầu viết chương trình hệ thống thực sự.",
+      "skills": [
+        "Giải thuật nâng cao",
+        "Hệ điều hành",
+        "Mạng máy tính",
+        "Hệ quản trị cơ sở dữ liệu",
+        "Lập trình hướng đối tượng và kỹ thuật phần mềm",
+        "Xác suất và thống kê",
+        "Lý thuyết tính toán",
+        "Lập trình hệ thống bằng C/C++"
+      ],
+      "lessons": [
+        {
+          "id": "khmt-l07",
+          "name": "Cấu trúc dữ liệu và giải thuật 2",
+          "details": "Quy hoạch động, tham lam, chia để trị, đồ thị nâng cao, cây khung nhỏ nhất, đường đi ngắn nhất, chu trình Euler, tìm kiếm chuỗi và giới thiệu NP-đầy đủ.",
+          "basic": false
+        },
+        {
+          "id": "khmt-l08",
+          "name": "Hệ điều hành",
+          "details": "Tiến trình, luồng, lập lịch CPU, đồng bộ hóa, semaphore, mutex, deadlock, quản lý bộ nhớ, bộ nhớ ảo, hệ thống file và I/O.",
+          "basic": false
+        },
+        {
+          "id": "khmt-l09",
+          "name": "Mạng máy tính",
+          "details": "Mô hình phân tầng, Ethernet, IP, định tuyến, TCP/UDP, congestion control, DNS, HTTP, socket programming và an toàn mạng cơ bản.",
+          "basic": false
+        },
+        {
+          "id": "khmt-l10",
+          "name": "Hệ quản trị cơ sở dữ liệu",
+          "details": "Mô hình quan hệ, đại số quan hệ, SQL, chuẩn hóa, transaction, ACID, isolation level, index (B+ tree), query planning cơ bản.",
+          "basic": false
+        },
+        {
+          "id": "khmt-l11",
+          "name": "Lập trình hướng đối tượng và kỹ thuật phần mềm",
+          "details": "Đóng gói, kế thừa, đa hình, composition, SOLID, design pattern cơ bản, testing, Git flow và làm việc nhóm.",
+          "basic": false
+        },
+        {
+          "id": "khmt-l12",
+          "name": "Xác suất và thống kê cho KHMT",
+          "details": "Biến ngẫu nhiên, phân phối, kỳ vọng, phương sai, ước lượng, kiểm định, hồi quy và ứng dụng trong phân tích thuật toán/học máy.",
+          "basic": false
+        },
+        {
+          "id": "khmt-l13",
+          "name": "Lý thuyết tính toán và ngôn ngữ hình thức",
+          "details": "Automata hữu hạn, biểu thức chính quy, văn phạm phi ngữ cảnh, máy Turing, tính quyết định, giảm dẫn và lớp phức tạp P/NP.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Mini shell trên Linux",
+          "description": "Xây chương trình shell đơn giản bằng C hiểu lệnh, chạy tiến trình con, pipe, chuyển hướng I/O, tín hiệu và một số lệnh nội trú.",
+          "acceptanceCriteria": [
+            "Hỗ trợ pipe, redirection >, <, >> và chạy nền cơ bản",
+            "Xử lý được Ctrl+C mà không làm chết shell cha",
+            "Có ít nhất 10 test tự động hoặc script kiểm thử",
+            "README nêu rõ giới hạn và cách biên dịch"
+          ],
+          "evidence": "Repo C có Makefile, test script, demo video 2 phút và giải thích kiến trúc tiến trình."
+        },
+        {
+          "name": "HTTP server đa luồng đơn giản",
+          "description": "Cài đặt HTTP server phục vụ file tĩnh và một vài endpoint JSON bằng socket, thread pool hoặc event loop; không dùng framework web có sẵn.",
+          "acceptanceCriteria": [
+            "Xử lý được ít nhất GET, POST, mã trạng thái 200/404/500 và content-type",
+            "Có xử lý đồng thời và giới hạn tài nguyên hợp lý",
+            "Có benchmark số request/giây ở mức cơ bản và phân tích nút cổ chai",
+            "Có test cho request malformed và đường dẫn không hợp lệ"
+          ],
+          "evidence": "Repo, kết quả benchmark, sơ đồ luồng xử lý request và nhật ký lỗi."
+        }
+      ],
+      "milestone": "Hoàn thành 2 dự án hệ thống bằng C/C++/Go, hiểu sâu nội dung hệ điều hành và mạng, giải thích được các khái niệm lý thuyết tính toán cơ bản.",
+      "checklist": [
+        "Tôi giải thích được quá trình từ lệnh gõ vào terminal đến khi tiến trình con kết thúc",
+        "Tôi tự cài đặt hoặc mô phỏng được các thuật toán đồ thị nâng cao và DP",
+        "Tôi viết được chương trình dùng socket, thread và system call",
+        "Tôi hiểu vì sao cần isolation level trong cơ sở dữ liệu",
+        "Tôi có ít nhất 1 dự án hệ thống độ khó cao để đưa vào CV"
+      ]
+    },
+    {
+      "id": "khmt-gd3",
+      "order": 3,
+      "title": "Giai đoạn 3 · Chuyên sâu hệ thống, nghiên cứu và dự án độ khó cao",
+      "level": "Nâng cao",
+      "monthRange": "Tháng 16 - 27",
+      "startMonth": 16,
+      "endMonth": 27,
+      "weeks": 48,
+      "goal": "Chọn hướng đi làm kỹ thuật chuyên sâu hoặc học cao học; xây dự án thể hiện tư duy hệ thống và năng lực nghiên cứu, đồng thời có trải nghiệm thực tế.",
+      "skills": [
+        "Trình biên dịch",
+        "Hệ phân tán",
+        "Học máy và học sâu",
+        "Mật mã và an ninh hệ thống",
+        "Đánh giá hiệu năng và tối ưu",
+        "Phương pháp nghiên cứu",
+        "Lập trình song song"
+      ],
+      "lessons": [
+        {
+          "id": "khmt-l14",
+          "name": "Giải thuật nâng cao và tối ưu",
+          "details": "Luồng cực đại, matching, quy hoạch động nâng cao, hình học tính toán, xấp xỉ, ngẫu nhiên hóa, đánh đổi độ phức tạp và phân tích thực nghiệm.",
+          "basic": false
+        },
+        {
+          "id": "khmt-l15",
+          "name": "Nguyên lý trình biên dịch",
+          "details": "Phân tích từ vựng, phân tích cú pháp, AST, kiểm tra kiểu, sinh mã, máy ảo ngăn xếp, tối ưu cơ bản và quản lý lỗi.",
+          "basic": false
+        },
+        {
+          "id": "khmt-l16",
+          "name": "Hệ phân tán",
+          "details": "Mô hình lỗi, RPC, replication, consistency, consensus (Raft/Paxos ở mức khái niệm), partitioning, CAP/PACELC, đồng hồ logic và thiết kế hệ thống chịu lỗi.",
+          "basic": false
+        },
+        {
+          "id": "khmt-l17",
+          "name": "Học máy và học sâu nền tảng",
+          "details": "Hồi quy, cây quyết định, SVM, mạng nơ-ron, backpropagation, CNN/RNN/Transformer ở mức nền tảng, regularization và đánh giá mô hình.",
+          "basic": false
+        },
+        {
+          "id": "khmt-l18",
+          "name": "Mật mã và an ninh hệ thống",
+          "details": "Mã hóa đối xứng/bất đối xứng, hash, MAC, chữ ký số, PKI/TLS, mô hình mối đe dọa, tràn bộ đệm, SQL injection và nguyên tắc thiết kế an toàn.",
+          "basic": false
+        },
+        {
+          "id": "khmt-l19",
+          "name": "Hiệu năng, song song và tăng tốc",
+          "details": "Profiling, cache, SIMD, đa luồng, khóa/tranh chấp, mô hình bộ nhớ, GPU/CUDA nhập môn và nguyên tắc đo benchmark công bằng.",
+          "basic": false
+        },
+        {
+          "id": "khmt-l20",
+          "name": "Phương pháp nghiên cứu và đọc paper",
+          "details": "Tìm câu hỏi nghiên cứu, đọc paper theo 3 lượt, tóm tắt phương pháp/thí nghiệm/hạn chế, tái lập kết quả, viết báo cáo và trình bày seminar.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Trình thông dịch hoặc trình biên dịch cho ngôn ngữ nhỏ",
+          "description": "Thiết kế ngôn ngữ con (biến, biểu thức, điều kiện, vòng lặp, hàm), viết lexer, parser, AST và trình thông dịch hoặc sinh bytecode/mã máy đơn giản.",
+          "acceptanceCriteria": [
+            "Có đặc tả ngôn ngữ và bộ test cho cú pháp, ngữ nghĩa, lỗi",
+            "Bắt lỗi cú pháp với thông báo có số dòng, số cột",
+            "Có ít nhất 15 chương trình mẫu chạy đúng",
+            "README giải thích kiến trúc và hướng phát triển"
+          ],
+          "evidence": "Repo, đặc tả ngôn ngữ, bộ test và demo 3 phút."
+        },
+        {
+          "name": "Dự án chuyên sâu: hệ phân tán, tối ưu hoặc nghiên cứu",
+          "description": "Chọn một trong các hướng: key-value store có replication/consensus, search engine nhỏ, trình tối ưu lịch/tuyến, mô hình ML from scratch, tái lập một paper gần đây hoặc đề tài nghiên cứu cùng giảng viên.",
+          "acceptanceCriteria": [
+            "Có câu hỏi nghiên cứu/kỹ thuật rõ ràng và tiêu chí đánh giá trước khi làm",
+            "Có thí nghiệm so sánh với baseline và phân tích kết quả trung thực",
+            "Có báo cáo 8-15 trang hoặc bài blog kỹ thuật chuyên sâu",
+            "Có mã nguồn, dữ liệu/benchmark và hướng dẫn tái lập"
+          ],
+          "evidence": "Repo, báo cáo/bài viết, slide seminar và nhận xét từ giảng viên/mentor nếu có."
+        },
+        {
+          "name": "Đóng góp mã nguồn mở hoặc thực tập R&D",
+          "description": "Đóng góp ít nhất 2 pull request có ý nghĩa cho dự án mã nguồn mở hệ thống/công cụ, hoặc thực tập 2-3 tháng tại phòng R&D/đội kỹ thuật.",
+          "acceptanceCriteria": [
+            "Pull request được review và merge hoặc có phản hồi kỹ thuật rõ ràng",
+            "Có mô tả vấn đề, cách tiếp cận và kết quả kiểm thử",
+            "Có thư xác nhận/đánh giá từ mentor",
+            "Không vi phạm giấy phép mã nguồn mở hoặc bảo mật"
+          ],
+          "evidence": "Link pull request, thư xác nhận, nhật ký công việc và bài học kỹ thuật."
+        }
+      ],
+      "milestone": "Có 1 dự án hệ thống/trình biên dịch độ khó cao và 1 dự án chuyên sâu hoặc nghiên cứu; xác định rõ đi làm hay học cao học; bắt đầu ứng tuyển thực tập từ tháng 22-24 hoặc chuẩn bị hồ sơ học cao học từ tháng 20-24.",
+      "checklist": [
+        "Tôi hoàn thành ít nhất 1 dự án hệ thống có thể giải thích sâu từng quyết định thiết kế",
+        "Tôi đọc hiểu được một paper khoa học máy tính và tóm tắt trong 1 trang",
+        "Tôi có thể chứng minh vì sao hệ thống của mình đúng hoặc chỉ ra giới hạn của nó",
+        "Tôi đã chọn hướng: đi làm kỹ thuật chuyên sâu hay học thạc sĩ/tiến sĩ",
+        "Tôi có ít nhất 1 trải nghiệm thực tập, nghiên cứu hoặc đóng góp mã nguồn mở"
+      ]
+    },
+    {
+      "id": "khmt-gd4",
+      "order": 4,
+      "title": "Giai đoạn 4 · Portfolio, phỏng vấn và hồ sơ học cao học",
+      "level": "Sẵn sàng ứng tuyển",
+      "monthRange": "Tháng 28 - 30",
+      "startMonth": 28,
+      "endMonth": 30,
+      "weeks": 12,
+      "goal": "Đóng gói năng lực thành portfolio, CV hoặc hồ sơ học thuật; luyện phỏng vấn thuật toán/hệ thống ở cường độ cao và thực hiện chiến dịch ứng tuyển hoặc nộp hồ sơ sau đại học.",
+      "skills": [
+        "Phỏng vấn thuật toán và cấu trúc dữ liệu",
+        "Phỏng vấn kiến thức nền tảng hệ thống",
+        "System design cơ bản",
+        "Viết CV kỹ thuật và research statement",
+        "Chiến dịch ứng tuyển hoặc hồ sơ sau đại học"
+      ],
+      "lessons": [
+        {
+          "id": "khmt-l21",
+          "name": "Portfolio dự án hệ thống và nghiên cứu",
+          "details": "Chọn 2-3 dự án mạnh nhất; viết case study về bài toán, thiết kế, đánh đổi, kiểm thử, kết quả và bài học. Với dự án nghiên cứu, viết abstract và poster/báo cáo ngắn.",
+          "basic": false
+        },
+        {
+          "id": "khmt-l22",
+          "name": "Luyện phỏng vấn thuật toán",
+          "details": "NeetCode 150/Blind 75 và mở rộng lên 250-300 bài; luyện nói to suy nghĩ, phân tích độ phức tạp, kiểm tra biên và viết code sạch trên bảng trắng hoặc IDE không autocomplete.",
+          "basic": false
+        },
+        {
+          "id": "khmt-l23",
+          "name": "Phỏng vấn kiến thức nền tảng và system design",
+          "details": "Ôn hệ điều hành, mạng, cơ sở dữ liệu; luyện thiết kế hệ thống mức fresher: rate limiter, URL shortener, hàng đợi tác vụ, lưu trữ key-value đơn giản.",
+          "basic": false
+        },
+        {
+          "id": "khmt-l24",
+          "name": "Hồ sơ học cao học: SOP, thư giới thiệu, GRE nếu cần",
+          "details": "Statement of Purpose rõ mục tiêu nghiên cứu và sự phù hợp với chương trình; chọn người viết thư giới thiệu; kiểm tra yêu cầu GRE/TOEFL/IELTS của từng trường; học bổng và thời hạn nộp.",
+          "basic": false
+        },
+        {
+          "id": "khmt-l25",
+          "name": "CV, LinkedIn và chiến dịch ứng tuyển",
+          "details": "CV 1 trang cho kỹ thuật, nhấn mạnh dự án hệ thống, thuật toán, đóng góp mã nguồn mở; nộp 30-50 vị trí và chuẩn bị cho các vòng đánh giá trực tuyến.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hồ sơ kỹ thuật hoặc hồ sơ học thuật hoàn chỉnh",
+          "description": "Nếu đi làm: CV, portfolio GitHub và 3 case study dự án. Nếu học cao học: SOP, CV học thuật, thư giới thiệu, bản tóm tắt nghiên cứu và danh sách trường mục tiêu.",
+          "acceptanceCriteria": [
+            "Mỗi dự án có mô tả vấn đề, thiết kế, đánh đổi và kết quả đo lường được",
+            "SOP/CV được ít nhất 2 người có kinh nghiệm review",
+            "Có bản tiếng Anh của CV/SOP và kiểm tra lỗi chính tả kỹ lưỡng",
+            "Danh sách trường/vị trí có thời hạn và yêu cầu rõ ràng"
+          ],
+          "evidence": "Bộ hồ sơ PDF, link portfolio, email nộp và bảng theo dõi."
+        },
+        {
+          "name": "Mock interview và chiến dịch ứng tuyển",
+          "description": "Thực hiện ít nhất 4 buổi mock (thuật toán, nền tảng, system design, hành vi), sau đó ứng tuyển thực tập/fresher hoặc nộp hồ sơ sau đại học theo kế hoạch.",
+          "acceptanceCriteria": [
+            "Tối thiểu 30 đơn ứng tuyển hoặc 5-8 hồ sơ học cao học hoàn chỉnh tùy mục tiêu",
+            "Có ghi chú sau mỗi buổi mock và cải thiện rõ rệt",
+            "Giải được bài thuật toán medium trong 35-45 phút khi nói to suy nghĩ",
+            "Có ít nhất 1 offer hoặc 1 lời mời phỏng vấn/phản hồi tích cực"
+          ],
+          "evidence": "Bảng theo dõi, offer/thư phản hồi, ghi chú mock interview và bản ghi âm nếu có."
+        }
+      ],
+      "milestone": "Portfolio hoặc hồ sơ học thuật sẵn sàng; vượt qua ít nhất 1 vòng phỏng vấn kỹ thuật thực tế hoặc có offer thực tập/fresher; nếu học cao học, nộp đủ hồ sơ đúng hạn.",
+      "checklist": [
+        "Tôi giải được bài thuật toán medium và giải thích được trade-off trong 40 phút",
+        "Tôi trả lời được câu hỏi về hệ điều hành, mạng, cơ sở dữ liệu mà không học vẹt",
+        "Tôi có 2-3 dự án có chiều sâu kỹ thuật và minh chứng kết quả",
+        "Tôi có CV/SOP được review bởi người có kinh nghiệm",
+        "Tôi đã nộp hồ sơ/đơn ứng tuyển đúng hạn và có phương án dự phòng"
+      ]
+    }
+  ],
+  "certifications": {
+    "note": "KHMT là chuyên ngành mà chứng chỉ nghề nghiệp có giá trị thấp hơn đáng kể so với nền tảng toán/thuật toán, dự án hệ thống, kinh nghiệm nghiên cứu và bằng cấp sau đại học. Không có chứng chỉ nào là bắt buộc. Nếu đi làm kỹ thuật, 1 chứng chỉ cloud/Kubernetes/Java có thể là điểm cộng; nếu học cao học, thạc sĩ/tiến sĩ và công bố/kinh nghiệm nghiên cứu mới là yếu tố quyết định.",
+    "degrees": [
+      {
+        "name": "Bằng Cử nhân/Kỹ sư Khoa học máy tính",
+        "level": "Đại học",
+        "priority": "Nền tảng ưu tiên hàng đầu",
+        "when": "Tốt nghiệp đại học",
+        "why": "Cung cấp nền tảng toán, thuật toán, hệ thống và tư duy trừu tượng — những thứ khó tự học đầy đủ sau khi ra trường. Nhiều chương trình graduate scheme, big tech và học bổng sau đại học yêu cầu bằng cử nhân.",
+        "advice": "Chọn trường có chương trình vững toán và hệ thống; quan trọng hơn là tận dụng thời gian học để làm dự án, tham gia nghiên cứu với giảng viên và giữ GPA đủ tốt (từ 3.0-3.2/4.0 nếu muốn học cao học)."
+      },
+      {
+        "name": "Thạc sĩ Khoa học máy tính / Trí tuệ nhân tạo / Hệ thống phân tán / Khoa học dữ liệu",
+        "level": "Sau đại học",
+        "priority": "Nâng cao quan trọng nhất cho nghiên cứu và R&D",
+        "when": "Học liên tục hoặc sau 1-2 năm làm việc",
+        "why": "Là con đường chính để vào R&D, phòng thí nghiệm, vị trí Research Engineer/Scientist, giảng dạy hoặc làm các bài toán chuyên sâu về học máy, hệ phân tán, bảo mật, lý thuyết tính toán. Nhiều chương trình cấp học bổng và trợ giảng cho sinh viên KHMT.",
+        "advice": "Không bắt buộc nếu mục tiêu là Software Engineer. Nếu học, ưu tiên chương trình có học bổng/trợ giảng, lab mạnh đúng hướng và cơ hội làm nghiên cứu thực chất. Chuẩn bị từ tháng 18-20: GPA, tiếng Anh, thư giới thiệu, SOP, kinh nghiệm nghiên cứu."
+      },
+      {
+        "name": "Tiến sĩ Khoa học máy tính",
+        "level": "Sau đại học",
+        "priority": "Tùy chọn cho hướng nghiên cứu, giảng dạy, R&D chuyên sâu",
+        "when": "Sau thạc sĩ hoặc học thẳng nếu chương trình cho phép và có nền tảng nghiên cứu tốt",
+        "why": "Cần thiết cho phần lớn vị trí giảng viên đại học, nghiên cứu viên chính và nhiều vị trí Research Scientist tại phòng thí nghiệm lớn.",
+        "advice": "Không nên học tiến sĩ chỉ vì chưa biết làm gì hoặc kỳ vọng lương cao ngay. Hãy thử làm nghiên cứu 6-12 tháng, nói chuyện với nghiên cứu sinh và chọn đề tài bạn thực sự tò mò."
+      }
+    ],
+    "recommended": [
+      {
+        "id": "aws-solutions-architect-associate",
+        "name": "AWS Certified Solutions Architect - Associate (SAA-C03)",
+        "provider": "Amazon Web Services (AWS)",
+        "priority": "Tùy chọn",
+        "suggestedWhen": "Tháng 20 - 27",
+        "why": "Nếu đi làm Software Engineer/Systems, chứng chỉ này chứng minh hiểu biết thực tế về hạ tầng, mạng, lưu trữ, bảo mật và thiết kế hệ thống trên cloud.",
+        "note": "Không bắt buộc. Có thể thay bằng AWS Developer Associate nếu thiên về phát triển, hoặc Azure/GCP tương đương. Đừng học khi chưa có dự án deploy thật."
+      },
+      {
+        "id": "cka",
+        "name": "Certified Kubernetes Administrator (CKA)",
+        "provider": "Linux Foundation / CNCF",
+        "priority": "Tùy chọn",
+        "suggestedWhen": "Tháng 24 - 33",
+        "why": "Rất phù hợp cho hướng Systems/Infrastructure/SRE; là chứng chỉ thực hành có giá trị tuyển dụng cao, chứng minh khả năng vận hành Kubernetes thật.",
+        "note": "Yêu cầu nền tảng Linux, mạng, container vững. Không phù hợp nếu bạn theo hướng thuật toán, nghiên cứu hoặc học cao học."
+      },
+      {
+        "id": "oracle-java-se-developer",
+        "name": "Oracle Certified Professional: Java SE Developer (phiên bản LTS hiện hành)",
+        "provider": "Oracle",
+        "priority": "Tùy chọn",
+        "suggestedWhen": "Tháng 18 - 27",
+        "why": "Hữu ích nếu bạn muốn làm Software Engineer/Backend với Java tại doanh nghiệp lớn, ngân hàng hoặc hệ thống legacy cần chuẩn hóa kiến thức ngôn ngữ và JVM.",
+        "note": "Chỉ chọn nếu JD mục tiêu yêu cầu Java. Với hướng C++/Go/Rust, một dự án hệ thống chất lượng cao có giá trị hơn."
+      },
+      {
+        "id": "aws-ml-engineer-associate",
+        "name": "AWS Certified Machine Learning Engineer - Associate (MLA-C01) hoặc Google Cloud Professional Machine Learning Engineer",
+        "provider": "Amazon Web Services (AWS) / Google Cloud",
+        "priority": "Tùy chọn nếu theo AI/ML",
+        "suggestedWhen": "Tháng 24 - 33",
+        "why": "Chứng minh khả năng triển khai và vận hành mô hình học máy trên cloud, phù hợp nếu bạn muốn làm ML Engineer/Research Engineer thiên về thực hành.",
+        "note": "Không thay thế nền tảng toán và học máy. Nếu mục tiêu là Research Scientist, bài báo, kinh nghiệm nghiên cứu và bằng thạc sĩ/tiến sĩ quan trọng hơn nhiều."
+      }
+    ],
+    "english": [
+      {
+        "name": "IELTS / TOEFL iBT",
+        "target": "IELTS 6.5+ (không kỹ năng nào dưới 6.0) hoặc TOEFL iBT 85-90+ để đủ điều kiện nhiều chương trình thạc sĩ; mức cao hơn (IELTS 7.0+) giúp cạnh tranh học bổng",
+        "when": "Thi trước mùa nộp hồ sơ 6-9 tháng, thường vào tháng 15-21",
+        "why": "Điều kiện bắt buộc của phần lớn chương trình sau đại học quốc tế; đồng thời cần để đọc paper, viết báo cáo và làm nghiên cứu."
+      },
+      {
+        "name": "TOEIC hoặc tiếng Anh kỹ thuật cho đi làm",
+        "target": "TOEIC 750+ hoặc tương đương; đọc tài liệu, viết tài liệu và phỏng vấn kỹ thuật bằng tiếng Anh",
+        "when": "Thi trước khi ứng tuyển 3-6 tháng",
+        "why": "Nhiều công ty đa quốc gia và chương trình graduate scheme yêu cầu tiếng Anh tốt; phỏng vấn system design thường dùng tài liệu tiếng Anh."
+      },
+      {
+        "name": "GRE General Test (nếu trường yêu cầu)",
+        "target": "Kiểm tra yêu cầu cụ thể của từng trường; nhiều chương trình đã bỏ GRE hoặc đặt thành tùy chọn",
+        "when": "Tháng 15 - 22 nếu trường mục tiêu yêu cầu",
+        "why": "Một số chương trình thạc sĩ/tiến sĩ KHMT vẫn dùng GRE để đánh giá nền tảng định lượng và tư duy.",
+        "note": "Không bắt buộc cho mọi trường. Chỉ ôn GRE khi danh sách trường mục tiêu thực sự yêu cầu."
+      }
+    ],
+    "suggestedSequence": [
+      "Tháng 1 - 15: Ưu tiên toán, thuật toán, tiếng Anh và điểm GPA; chưa cần chứng chỉ nghề nghiệp",
+      "Tháng 15 - 21: Nếu học cao học, thi IELTS/TOEFL (và GRE nếu cần); tìm đề tài nghiên cứu, xin thư giới thiệu",
+      "Tháng 18 - 24: Nếu đi làm, thực tập và xây portfolio hệ thống; có thể bắt đầu ôn AWS SAA hoặc Oracle Java nếu JD yêu cầu",
+      "Tháng 24 - 33: CKA/Terraform (Systems), AWS ML/Google ML (AI), hoặc hoàn thiện hồ sơ sau đại học",
+      "Không khuyến khích: lấy nhiều chứng chỉ đại trà để bù cho việc thiếu dự án, thiếu nền tảng toán hoặc GPA thấp"
+    ]
+  },
+  "portfolio": {
+    "goal": "Chứng minh chiều sâu kỹ thuật: bạn hiểu hệ thống hoạt động ra sao, ra quyết định thiết kế dựa trên bằng chứng nào và có thể biến ý tưởng thành sản phẩm chạy được.",
+    "mustHave": [
+      "1 dự án hệ thống độ khó cao: mini shell, HTTP server, trình thông dịch/compiler, key-value store hoặc tối ưu thuật toán",
+      "1 dự án chuyên sâu theo hướng: hệ phân tán, ML from scratch, bảo mật, nghiên cứu hoặc tối ưu hiệu năng",
+      "README kỹ thuật chất lượng: kiến trúc, quyết định thiết kế, benchmark, cách tái lập và giới hạn",
+      "Bằng chứng làm việc nhóm hoặc đóng góp mã nguồn mở: pull request, issue, review",
+      "Hồ sơ học thuật (nếu theo nghiên cứu): CV học thuật, tóm tắt nghiên cứu, poster/báo cáo, thư giới thiệu"
+    ],
+    "projectIdeas": [
+      "Key-value store có persistence, replication và mô phỏng consensus đơn giản",
+      "Search engine nhỏ với crawler, inverted index, xếp hạng BM25 và giao diện tìm kiếm",
+      "Trình tối ưu lịch học/xếp thời khóa biểu dùng quy hoạch động, nhánh cận hoặc ILP",
+      "Trình thông dịch ngôn ngữ lập trình nhỏ kèm REPL và trình gỡ lỗi cơ bản",
+      "Bộ giả lập cache/bộ nhớ ảo để minh họa hiệu năng hệ thống",
+      "Tái lập một paper học máy gần đây và so sánh kết quả một cách trung thực",
+      "Thư viện thuật toán đồ thị hoặc nén dữ liệu có benchmark trên dữ liệu thực"
+    ],
+    "channels": [
+      "GitHub với repo được ghim, README nổi bật và hướng dẫn tái lập",
+      "Website cá nhân hoặc Notion portfolio có case study kỹ thuật",
+      "Google Scholar/ResearchGate nếu có bài báo, poster hoặc báo cáo nghiên cứu",
+      "Hồ sơ thi đấu thuật toán (Codeforces/ICPC) nếu thành tích tốt"
+    ]
+  },
+  "jobReadiness": {
+    "entryRoles": [
+      "Thực tập sinh / Fresher Software Engineer",
+      "Junior Backend / Systems Engineer",
+      "Junior Data/ML Engineer (nếu có kỹ năng phù hợp)",
+      "Research Assistant / Thực tập sinh R&D",
+      "Graduate Software Engineer tại công ty sản phẩm hoặc tập đoàn đa quốc gia"
+    ],
+    "technicalInterview": [
+      "Coding: 2 bài thuật toán trong 45-60 phút, thường medium; cần nói rõ suy nghĩ, độ phức tạp và edge cases",
+      "Kiến thức nền tảng: hệ điều hành (process/thread, deadlock, bộ nhớ ảo), mạng (TCP/UDP, HTTP), cơ sở dữ liệu (index, transaction, isolation)",
+      "Ngôn ngữ: C++/Java/Python/Go — quản lý bộ nhớ, con trỏ, collections, concurrency cơ bản",
+      "System design mức fresher: thiết kế hàng đợi, URL shortener, rate limiter, lưu trữ key-value, logging",
+      "Debug và đọc code: tìm lỗi trong đoạn code, giải thích nguyên nhân và cách sửa",
+      "Với hướng nghiên cứu: hỏi về paper, phương pháp thí nghiệm, toán xác suất, ML cơ bản và bài tập take-home"
+    ],
+    "behavioralInterview": [
+      "Kể về dự án kỹ thuật khó nhất bạn từng làm và quyết định thiết kế quan trọng nhất",
+      "Kể về một lần bạn sai hoặc thiết kế thất bại; bạn phát hiện và sửa thế nào?",
+      "Bạn học một khái niệm toán/thuật toán mới ra sao? Cho ví dụ cụ thể",
+      "Kể về lần bạn phải giải thích một vấn đề kỹ thuật phức tạp cho người không chuyên",
+      "Vì sao bạn chọn KHMT thay vì KTPM/CNTT? Bạn muốn đi làm hay học cao học?"
+    ],
+    "cvTips": [
+      "Với fresher, đặt phần Dự án lên trước Kinh nghiệm; mô tả vấn đề, thiết kế, công nghệ và kết quả đo lường được",
+      "Nêu rõ ngôn ngữ và công cụ bạn thực sự dùng: C/C++, Python, Linux, Git, Docker, PostgreSQL...",
+      "Ghi thành tích học thuật nếu có: GPA, học bổng, công bố khoa học, ICPC/Olympic, nghiên cứu cùng giảng viên",
+      "Nếu theo học cao học, dùng CV học thuật riêng: giáo dục, nghiên cứu, công bố, kỹ năng, thư giới thiệu",
+      "Không ghi 'thành thạo C++' nếu chưa từng quản lý bộ nhớ hoặc debug một chương trình thực tế"
+    ],
+    "whereToApply": [
+      "Công ty sản phẩm, nền tảng lớn, công ty game, fintech, công ty hạ tầng/cloud và tập đoàn công nghệ",
+      "Chương trình Graduate Software Engineer của các công ty đa quốc gia",
+      "Phòng R&D của doanh nghiệp, viện nghiên cứu, trường đại học",
+      "Startup công nghệ sâu (deep tech), công ty an ninh mạng, công ty tối ưu hóa/tài chính định lượng",
+      "LinkedIn, trang tuyển dụng công ty, hội nghị tuyển dụng, giới thiệu từ giảng viên/cựu sinh viên"
+    ],
+    "checklist": [
+      "Tôi giải được 2 bài thuật toán medium trong 60 phút và giải thích được trade-off",
+      "Tôi có ít nhất 2 dự án hệ thống có chiều sâu và README kỹ thuật chất lượng",
+      "Tôi trả lời được câu hỏi nền tảng OS/mạng/DB mà không học vẹt",
+      "Tôi có ít nhất 1 trải nghiệm thực tập, nghiên cứu hoặc đóng góp mã nguồn mở",
+      "Tôi có CV/SOP được review bởi ít nhất 2 người có kinh nghiệm",
+      "Tôi đã tham gia ít nhất 4 buổi mock interview và ghi lại điểm cần cải thiện",
+      "Tôi đã nộp tối thiểu 30 đơn hoặc 5-8 hồ sơ sau đại học đúng hạn"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Học KHMT có phải chỉ để làm nghiên cứu hoặc giảng viên không?",
+      "answer": "Không. Phần lớn cử nhân KHMT đi làm kỹ sư phần mềm, backend, hệ thống, dữ liệu hoặc bảo mật. Nền tảng thuật toán và hệ thống giúp bạn vững hơn khi làm các bài toán hiệu năng, hạ tầng, bảo mật hoặc học công nghệ mới. Tuy nhiên, bạn cần chủ động bù kỹ năng làm sản phẩm, framework và làm việc nhóm — những phần KTPM/CNTT dạy kỹ hơn."
+    },
+    {
+      "question": "Có nhất thiết phải học thạc sĩ KHMT không?",
+      "answer": "Không bắt buộc nếu bạn muốn làm Software Engineer, Backend, DevOps hoặc Mobile. Thạc sĩ là lợi thế quan trọng cho Research Engineer/Scientist, R&D, học máy chuyên sâu, giảng dạy và một số chương trình graduate scheme quốc tế. Hãy đi làm hoặc thử nghiên cứu 6-12 tháng để biết mình có thực sự cần và thích môi trường học thuật không."
+    },
+    {
+      "question": "KHMT khác Kỹ thuật phần mềm và Công nghệ thông tin ở điểm nào?",
+      "answer": "KHMT nghiêng về nền tảng lý thuyết và hệ thống: toán, thuật toán, hệ điều hành, trình biên dịch, hệ phân tán, học máy. KTPM tập trung vào quy trình xây phần mềm: yêu cầu, thiết kế, kiểm thử, quản lý dự án, DevOps. CNTT có phạm vi rộng, cân bằng giữa nền tảng và ứng dụng. Ba ngành chồng lấn nhiều; điều phân biệt cuối cùng là dự án và kinh nghiệm bạn xây dựng."
+    },
+    {
+      "question": "Có nên đầu tư luyện thi ICPC/Codeforces không?",
+      "answer": "Nếu bạn thích và có năng khiếu, luyện thi thuật toán giúp rất nhiều cho phỏng vấn coding và tư duy. Nhưng đừng biến nó thành tất cả: nhà tuyển dụng cần người xây được hệ thống, làm việc nhóm và giao tiếp. Hãy cân bằng 3 phần: thuật toán, dự án hệ thống thực tế và kỹ năng mềm/tiếng Anh."
+    }
+  ]
+}

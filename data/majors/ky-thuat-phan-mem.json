@@ -1,0 +1,757 @@
+{
+  "id": "ky-thuat-phan-mem",
+  "slug": "ky-thuat-phan-mem",
+  "name": "Kỹ thuật phần mềm",
+  "shortName": "KTPM",
+  "icon": "bi-tools",
+  "tagline": "Xây phần mềm đúng, đủ chất lượng và bền vững: quy trình, kiến trúc, kiểm thử, DevOps.",
+  "summary": "Kỹ thuật phần mềm tập trung vào cách xây dựng phần mềm một cách chuyên nghiệp: hiểu yêu cầu, thiết kế, lập trình sạch, kiểm thử, tích hợp, triển khai và bảo trì trong môi trường nhóm. Sinh viên KTPM không chỉ học code mà còn học quy trình Agile/Scrum, design pattern, kiến trúc phần mềm, kiểm thử tự động, CI/CD, Docker và cloud. Lộ trình dưới đây giúp bạn đi từ lập trình hướng đối tượng và dự án nhỏ, đến dự án nhóm theo sprint, capstone có kiến trúc rõ ràng và portfolio đủ sức ứng tuyển Backend, Frontend, Full-stack, QA Automation hoặc DevOps.",
+  "idealFor": [
+    "Thích làm sản phẩm hoàn chỉnh, quan tâm đến chất lượng, cấu trúc code và trải nghiệm người dùng",
+    "Thích làm việc nhóm, trao đổi với người khác và nhìn thấy tác động của quy trình",
+    "Kiên nhẫn với việc viết test, sửa lỗi, refactor và cải tiến từng bước",
+    "Có tư duy hệ thống, thích thiết kế giải pháp hơn là chỉ giải bài toán thuật toán",
+    "Muốn học nhiều mảng nhưng vẫn có một vai trò chuyên sâu rõ ràng khi ra trường"
+  ],
+  "realityCheck": "KTPM là một trong những ngành sát với công việc thực tế nhất, nhưng không có nghĩa là ra trường tự động có việc làm tốt. Nhà tuyển dụng vẫn yêu cầu nền tảng lập trình vững, khả năng đọc code cũ, viết test, làm việc nhóm và giao tiếp. Điểm khác biệt của sinh viên KTPM giỏi là biết trả lời câu hỏi 'vì sao thiết kế như vậy?', 'làm sao đảm bảo chất lượng?', 'làm sao triển khai an toàn?' chứ không chỉ kể tên framework. QA/Test Automation không phải nghề 'kém hơn' lập trình viên: đây là hướng chuyên môn có lộ trình lên Senior/Lead và mức độ cạnh tranh tốt nếu bạn giỏi kỹ thuật và tư duy hệ thống.",
+  "duration": {
+    "minMonths": 24,
+    "recommendedMonths": 30,
+    "maxMonths": 36,
+    "hoursPerWeek": "12-15 giờ/tuần",
+    "scheduleNote": "Phân bổ gợi ý: 5-6 giờ học ngôn ngữ/kiến thức, 5-6 giờ code dự án và viết test, 1-2 giờ học quy trình/công cụ, 1-2 giờ đọc tài liệu và viết ghi chú. Giai đoạn 3 nên dành 3-4 tháng thực tập hoặc tham gia dự án nhóm thật; có thể kéo dài tới 36 tháng nếu vừa học vừa làm."
+  },
+  "careerPaths": [
+    {
+      "id": "backend-engineer",
+      "name": "Backend Engineer",
+      "description": "Xây API, xử lý nghiệp vụ, thiết kế cơ sở dữ liệu và đảm bảo hệ thống ổn định, bảo mật, dễ mở rộng.",
+      "entryRoles": ["Thực tập sinh Backend", "Junior Backend Developer", "Junior Software Engineer"],
+      "keySkills": ["Java/Go/Node.js/Python", "OOP và design pattern", "REST API", "SQL và ORM", "Testing", "Docker", "CI/CD"],
+      "growthPath": "Junior Backend → Backend Engineer → Senior Backend → Tech Lead / Software Architect"
+    },
+    {
+      "id": "frontend-engineer",
+      "name": "Frontend Engineer",
+      "description": "Xây giao diện web nhanh, dễ dùng, dễ tiếp cận; quản lý state, tối ưu hiệu năng và làm việc chặt với thiết kế/backend.",
+      "entryRoles": ["Thực tập sinh Frontend", "Junior Frontend Developer", "UI Engineer"],
+      "keySkills": ["HTML/CSS/JavaScript", "TypeScript", "React/Vue/Angular", "Quản lý state", "Testing (Jest/Playwright)", "Accessibility", "Web performance"],
+      "growthPath": "Junior Frontend → Frontend Engineer → Senior Frontend → Frontend Lead / Full-stack"
+    },
+    {
+      "id": "fullstack-engineer",
+      "name": "Full-stack Engineer",
+      "description": "Làm được cả frontend và backend, phù hợp với đội nhóm nhỏ, startup và sản phẩm cần phát triển nhanh.",
+      "entryRoles": ["Thực tập sinh Full-stack", "Junior Full-stack Developer", "Product Engineer"],
+      "keySkills": ["Frontend framework", "Backend API", "Cơ sở dữ liệu", "Xác thực/phân quyền", "Docker/CI/CD", "Hiểu UX cơ bản"],
+      "growthPath": "Junior Full-stack → Full-stack Engineer → Senior Full-stack → Product Engineer / Tech Lead"
+    },
+    {
+      "id": "qa-automation",
+      "name": "QA / Test Automation Engineer",
+      "description": "Thiết kế chiến lược kiểm thử, tự động hóa kiểm thử UI/API/hiệu năng và ngăn lỗi trước khi đến người dùng.",
+      "entryRoles": ["Thực tập sinh QA/Tester", "Junior Manual Tester", "Junior Test Automation Engineer", "QA Engineer"],
+      "keySkills": ["Kỹ thuật thiết kế test case", "Testing API/UI", "Playwright/Cypress/Selenium", "Lập trình Java/Python/JS", "CI/CD", "SQL", "Phân tích rủi ro"],
+      "growthPath": "Junior QA → Automation Engineer → Senior QA/SDET → QA Lead / Test Architect"
+    },
+    {
+      "id": "devops-engineer",
+      "name": "DevOps Engineer",
+      "description": "Tự động hóa build, test, triển khai và vận hành hệ thống; cầu nối giữa phát triển và vận hành.",
+      "entryRoles": ["Thực tập sinh DevOps", "Junior DevOps Engineer", "Build/Release Engineer", "Cloud Engineer (entry)"],
+      "keySkills": ["Linux", "Git", "Docker/Kubernetes", "CI/CD", "Terraform", "AWS/Azure/GCP", "Monitoring", "Scripting (Bash/Python/Go)"],
+      "growthPath": "Junior DevOps → DevOps Engineer → Senior DevOps/SRE → Platform/Cloud Architect"
+    }
+  ],
+  "skillsNeeded": {
+    "foundation": [
+      {
+        "name": "Lập trình vững với ít nhất một ngôn ngữ",
+        "outcome": "Thành thạo cú pháp, kiểu dữ liệu, hàm, module, xử lý lỗi, collection và viết code dễ đọc; hiểu cách chương trình chạy và debug."
+      },
+      {
+        "name": "Lập trình hướng đối tượng và tư duy thiết kế",
+        "outcome": "Áp dụng đóng gói, kế thừa, đa hình, composition; hiểu SOLID, interface, dependency injection và biết tách trách nhiệm giữa các lớp."
+      },
+      {
+        "name": "Cấu trúc dữ liệu, giải thuật và độ phức tạp",
+        "outcome": "Sử dụng đúng mảng, hash map, stack/queue, cây, đồ thị; phân tích Big-O và tối ưu thuật toán ở mức phỏng vấn fresher."
+      },
+      {
+        "name": "Git, quy trình nhánh và cộng tác",
+        "outcome": "Thành thạo branch, merge, rebase cơ bản, pull request, code review; viết commit message rõ ràng và bảo vệ secret."
+      },
+      {
+        "name": "Cơ sở dữ liệu quan hệ, SQL và HTTP",
+        "outcome": "Thiết kế schema, viết truy vấn JOIN/GROUP BY, hiểu transaction, index, REST API, status code và xác thực cơ bản."
+      }
+    ],
+    "specialized": [
+      {
+        "name": "Clean code, refactoring và design pattern",
+        "outcome": "Nhận biết code smell, refactor an toàn khi có test, áp dụng đúng một số pattern phổ biến (Factory, Strategy, Observer, Repository, Adapter) thay vì lạm dụng."
+      },
+      {
+        "name": "Quy trình phát triển phần mềm và Agile/Scrum",
+        "outcome": "Viết user story, acceptance criteria, ước lượng task, tham gia sprint, stand-up, retrospective; làm việc với issue tracker và pull request."
+      },
+      {
+        "name": "Kiểm thử phần mềm theo tầng",
+        "outcome": "Thiết kế test case theo rủi ro, viết unit/integration/E2E test, mock phù hợp, đọc coverage và hiểu giới hạn của từng loại test."
+      },
+      {
+        "name": "Thiết kế và bảo mật REST API",
+        "outcome": "Thiết kế endpoint nhất quán, validate, xử lý lỗi, phân trang, xác thực JWT/session, phân quyền, rate limiting và ghi log."
+      },
+      {
+        "name": "Docker, CI/CD và triển khai cơ bản",
+        "outcome": "Đóng gói ứng dụng, viết Dockerfile/docker compose, cấu hình pipeline test-build-deploy, quản lý biến môi trường và rollback cơ bản."
+      },
+      {
+        "name": "Làm việc nhóm, code review và tài liệu",
+        "outcome": "Đưa ra nhận xét code review lịch sự, cụ thể; viết README, tài liệu API, ADR và biên bản quyết định kỹ thuật."
+      }
+    ],
+    "advanced": [
+      {
+        "name": "Kiến trúc phần mềm",
+        "outcome": "So sánh monolith, modular monolith, microservices, event-driven; hiểu layered/clean/hexagonal, DDD nhập môn và đánh đổi khi chọn kiến trúc."
+      },
+      {
+        "name": "Thiết kế hệ thống và khả năng mở rộng",
+        "outcome": "Thiết kế hệ thống có caching, hàng đợi, load balancing, idempotency, xử lý lỗi và quan sát được; biết ước lượng tải và điểm nghẽn."
+      },
+      {
+        "name": "Chất lượng và an toàn khi vận hành",
+        "outcome": "Áp dụng OWASP, quản lý secret, feature flag, canary/rollback, đo p95/p99, logging/metric/tracing và xử lý sự cố."
+      },
+      {
+        "name": "Tự động hóa nâng cao và hạ tầng",
+        "outcome": "CI/CD nhiều môi trường, Docker Compose/Kubernetes cơ bản, IaC với Terraform, quản lý chi phí cloud và bảo mật pipeline."
+      },
+      {
+        "name": "Quản lý kỹ thuật và nợ kỹ thuật",
+        "outcome": "Ước lượng rủi ro, quản lý nợ kỹ thuật, viết ADR, đánh giá trade-off và dẫn dắt một nhóm nhỏ hoặc một hạng mục kỹ thuật."
+      }
+    ],
+    "soft": [
+      {
+        "name": "Giao tiếp và làm rõ yêu cầu",
+        "outcome": "Hỏi đúng câu hỏi, xác nhận acceptance criteria, báo cáo tiến độ và rủi ro sớm thay vì giấu vấn đề."
+      },
+      {
+        "name": "Làm việc nhóm và phản hồi xây dựng",
+        "outcome": "Phối hợp vai trò, chia sẻ kiến thức, đưa ra và tiếp nhận code review tập trung vào code chứ không công kích cá nhân."
+      },
+      {
+        "name": "Tư duy chất lượng và tỉ mỉ",
+        "outcome": "Nghĩ đến trường hợp biên, dữ liệu xấu, tải cao và người dùng khó tính; không bỏ qua test và log chỉ vì 'chạy được trên máy tôi'."
+      },
+      {
+        "name": "Tiếng Anh kỹ thuật",
+        "outcome": "Đọc docs, viết commit/README/issue bằng tiếng Anh, trình bày dự án và trả lời phỏng vấn cơ bản."
+      },
+      {
+        "name": "Quản lý thời gian và học hỏi liên tục",
+        "outcome": "Chia nhỏ công việc, biết ưu tiên, nhận biết kiến thức cần bổ sung và học công cụ mới trong thời gian ngắn."
+      }
+    ]
+  },
+  "roadmap": [
+    {
+      "id": "ktpm-gd1",
+      "order": 1,
+      "title": "Giai đoạn 1 · Lập trình vững, hướng đối tượng và nền tảng kỹ thuật",
+      "level": "Cơ bản",
+      "monthRange": "Tháng 1 - 6",
+      "startMonth": 1,
+      "endMonth": 6,
+      "weeks": 24,
+      "goal": "Xây nền tảng lập trình, OOP, Git, SQL và web/HTTP để có thể bắt tay vào dự án phần mềm thực sự ở giai đoạn 2.",
+      "skills": [
+        "Lập trình với Java/C#/JavaScript/Python",
+        "Lập trình hướng đối tượng",
+        "Cấu trúc dữ liệu và giải thuật căn bản",
+        "Git và GitHub",
+        "SQL và cơ sở dữ liệu quan hệ",
+        "Web/HTTP và Linux căn bản"
+      ],
+      "lessons": [
+        {
+          "id": "ktpm-l01",
+          "name": "Lập trình vững với một ngôn ngữ chính",
+          "details": "Chọn Java, C#, JavaScript/TypeScript hoặc Python; học kiểu dữ liệu, hàm, module, collection, xử lý ngoại lỗi, đọc ghi file và debug.",
+          "basic": true
+        },
+        {
+          "id": "ktpm-l02",
+          "name": "Lập trình hướng đối tượng và nguyên lý thiết kế căn bản",
+          "details": "Class, object, đóng gói, kế thừa, đa hình, interface, composition; làm quen SOLID, dependency injection và tách lớp.",
+          "basic": true
+        },
+        {
+          "id": "ktpm-l03",
+          "name": "Cấu trúc dữ liệu, giải thuật và độ phức tạp",
+          "details": "Mảng, hash map, stack/queue, cây, đồ thị, sắp xếp, tìm kiếm, đệ quy cơ bản; luyện 100-150 bài easy/medium.",
+          "basic": true
+        },
+        {
+          "id": "ktpm-l04",
+          "name": "Git, GitHub và quy trình cộng tác cơ bản",
+          "details": "Commit, branch, merge, pull request, giải quyết conflict, .gitignore, quy ước commit và bảo vệ khóa bí mật.",
+          "basic": true
+        },
+        {
+          "id": "ktpm-l05",
+          "name": "Cơ sở dữ liệu quan hệ và SQL",
+          "details": "Thiết kế bảng, khóa, chuẩn hóa cơ bản, SELECT/JOIN/GROUP BY, transaction, index và migration đơn giản.",
+          "basic": true
+        },
+        {
+          "id": "ktpm-l06",
+          "name": "Web, HTTP, Linux và công cụ phát triển",
+          "details": "HTML/CSS/JavaScript căn bản hoặc kiến thức HTTP/REST; dòng lệnh Linux, Postman/curl, biến môi trường và công cụ IDE/debugger.",
+          "basic": true
+        }
+      ],
+      "projects": [
+        {
+          "name": "Ứng dụng quản lý thư viện theo hướng đối tượng",
+          "description": "Xây ứng dụng CLI hoặc desktop nhỏ quản lý sách, độc giả và phiếu mượn; áp dụng OOP, tách lớp và lưu dữ liệu vào file hoặc cơ sở dữ liệu.",
+          "acceptanceCriteria": [
+            "Có ít nhất 4 lớp với trách nhiệm rõ ràng và không nhồi mọi thứ vào một file",
+            "Có unit test cho nghiệp vụ mượn/trả, kiểm tra sách quá hạn và dữ liệu không hợp lệ",
+            "Có xử lý ngoại lệ và thông báo lỗi thân thiện",
+            "README có sơ đồ lớp đơn giản và giải thích quyết định thiết kế"
+          ],
+          "evidence": "Repo có source code, test, sơ đồ lớp và demo 2 phút."
+        },
+        {
+          "name": "REST API CRUD có test và CI",
+          "description": "Xây API quản lý ghi chú/công việc bằng Spring Boot, Express/NestJS hoặc ASP.NET; có cơ sở dữ liệu, validation, test và pipeline GitHub Actions.",
+          "acceptanceCriteria": [
+            "Có các endpoint CRUD, validation đầu vào và mã lỗi nhất quán",
+            "Có tài liệu Swagger/OpenAPI hoặc Postman collection",
+            "Có ít nhất 8 test cho service/controller và chạy tự động trên GitHub Actions",
+            "Không hard-code mật khẩu/khóa bí mật trong mã nguồn"
+          ],
+          "evidence": "Repo API, ảnh chụp pipeline xanh, tài liệu endpoint và collection gọi thử."
+        }
+      ],
+      "milestone": "Viết được ứng dụng OOP nhỏ có test và một REST API CRUD; sử dụng Git thành thạo, hiểu HTTP/SQL và có 2 repo chất lượng để làm nền cho giai đoạn 2.",
+      "checklist": [
+        "Tôi giải thích được 4 tính chất OOP bằng ví dụ trong dự án của mình",
+        "Tôi viết được unit test và biết test nào đang kiểm tra hành vi gì",
+        "Tôi dùng thành thạo branch, pull request và xử lý conflict Git",
+        "Tôi tự debug được lỗi API bằng Postman/log thay vì đoán mò",
+        "Tôi có 2 dự án nền tảng với README và hướng dẫn chạy rõ ràng"
+      ]
+    },
+    {
+      "id": "ktpm-gd2",
+      "order": 2,
+      "title": "Giai đoạn 2 · Kỹ nghệ phần mềm, kiểm thử và làm việc nhóm",
+      "level": "Cốt lõi",
+      "monthRange": "Tháng 7 - 15",
+      "startMonth": 7,
+      "endMonth": 15,
+      "weeks": 36,
+      "goal": "Áp dụng quy trình kỹ nghệ phần mềm vào dự án nhóm: làm rõ yêu cầu, thiết kế, code sạch, kiểm thử tự động, CI/CD và code review.",
+      "skills": [
+        "Clean code, SOLID và design pattern",
+        "Refactoring và xử lý code cũ",
+        "Đặc tả yêu cầu, UML và user story",
+        "Agile/Scrum và làm việc nhóm",
+        "Kiểm thử đơn vị, tích hợp và E2E",
+        "CI/CD và Docker cơ bản",
+        "Code review và tài liệu kỹ thuật"
+      ],
+      "lessons": [
+        {
+          "id": "ktpm-l07",
+          "name": "Clean code, SOLID và design pattern thực dụng",
+          "details": "Đặt tên, hàm nhỏ, giảm phụ thuộc, xử lý lỗi; Single Responsibility, Open-Closed, Liskov, Interface Segregation, Dependency Inversion; Factory, Strategy, Observer, Repository, Adapter.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l08",
+          "name": "Refactoring, legacy code và làm việc với code cũ",
+          "details": "Nhận biết code smell, viết test bảo vệ trước khi sửa, refactor từng bước nhỏ, xử lý code không có tài liệu và giao tiếp khi thay đổi hành vi.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l09",
+          "name": "Phân tích yêu cầu, user story, acceptance criteria và UML",
+          "details": "Phỏng vấn stakeholder, viết user story INVEST, acceptance criteria, use case, activity/sequence diagram và tiêu chí definition of done.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l10",
+          "name": "Agile/Scrum và quản lý công việc nhóm",
+          "details": "Sprint, backlog, stand-up, retrospective, ước lượng story point, chia task, quản lý rủi ro và theo dõi tiến độ bằng Jira/Trello/GitHub Projects.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l11",
+          "name": "Thiết kế REST API, xác thực và phân quyền",
+          "details": "Resource modeling, HTTP method/status, versioning, pagination, validation, xử lý lỗi tập trung, JWT/session, OAuth2 khái niệm và phân quyền theo vai trò.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l12",
+          "name": "Kiểm thử phần mềm theo tầng",
+          "details": "Test pyramid, unit test, integration test, contract test, E2E với Playwright/Cypress/Selenium, mocking, test data, coverage và tư duy kiểm thử theo rủi ro.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l13",
+          "name": "Docker, CI/CD và môi trường phát triển",
+          "details": "Dockerfile, docker compose, biến môi trường, GitHub Actions/GitLab CI, các bước lint → test → build → deploy, quản lý môi trường dev/staging.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l14",
+          "name": "Code review, tài liệu và làm việc nhóm hiệu quả",
+          "details": "Quy mô pull request nhỏ, mô tả thay đổi, checklist review, phản hồi xây dựng, README, tài liệu API, ADR và biên bản quyết định.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Hệ thống quản lý theo quy trình Agile (nhóm 3-4 người)",
+          "description": "Xây một sản phẩm web nhỏ (quản lý công việc, đặt phòng, học trực tuyến, bán hàng) trong 4 sprint 2 tuần, có backlog, phân công, pull request và demo cuối sprint.",
+          "acceptanceCriteria": [
+            "Có ít nhất 4 sprint với backlog, biên bản stand-up/retrospective và demo",
+            "Mỗi thành viên có pull request được review bởi ít nhất 1 người khác",
+            "Có tài liệu yêu cầu, kiến trúc, API và hướng dẫn chạy",
+            "Có ít nhất 1 pipeline CI chạy lint + test; coverage phần nghiệp vụ chính tối thiểu 70%",
+            "Có ít nhất 1 tính năng có xác thực/phân quyền hoặc tích hợp bên thứ ba"
+          ],
+          "evidence": "Repo nhóm, bảng sprint, lịch sử pull request, slide demo và biên bản retrospective."
+        },
+        {
+          "name": "Bộ kiểm thử tự động và pipeline CI cho một ứng dụng",
+          "description": "Chọn ứng dụng web của bạn hoặc một dự án mã nguồn mở nhỏ, xây chiến lược test gồm unit, integration/API và E2E; tự động chạy trên CI và báo cáo coverage.",
+          "acceptanceCriteria": [
+            "Có test plan nêu rõ phạm vi, rủi ro và loại test",
+            "Có ít nhất 10 test tự động bao phủ luồng đăng nhập, CRUD và lỗi đầu vào",
+            "Có báo cáo coverage và giải thích phần cố tình không test",
+            "Có ít nhất 3 bug được phát hiện nhờ test hoặc ghi lại minh chứng test bắt lỗi"
+          ],
+          "evidence": "Repo test, báo cáo coverage, ảnh chụp CI và danh sách bug phát hiện."
+        }
+      ],
+      "milestone": "Làm việc nhóm theo Scrum, viết test tự động và CI thành thạo; có 1 sản phẩm nhóm hoàn chỉnh và 1 bộ kiểm thử chất lượng; giải thích được SOLID, design pattern và chiến lược test.",
+      "checklist": [
+        "Tôi đã tham gia đủ 4 sprint và hoàn thành cam kết của mình",
+        "Tôi viết được unit, integration và E2E test cho một luồng quan trọng",
+        "Tôi review ít nhất 10 pull request và nhận ít nhất 10 nhận xét cho code của mình",
+        "Tôi giải thích được vì sao chọn pattern/kiến trúc này thay vì giải pháp khác",
+        "Tôi có 2 dự án nhóm nổi bật để đưa vào CV"
+      ]
+    },
+    {
+      "id": "ktpm-gd3",
+      "order": 3,
+      "title": "Giai đoạn 3 · Kiến trúc, chất lượng nâng cao và chuyên sâu theo vai trò",
+      "level": "Nâng cao",
+      "monthRange": "Tháng 16 - 27",
+      "startMonth": 16,
+      "endMonth": 27,
+      "weeks": 48,
+      "goal": "Chọn một vai trò chuyên sâu (Backend, Frontend, Full-stack, QA Automation hoặc DevOps), xây capstone có kiến trúc và chất lượng đủ để thuyết phục nhà tuyển dụng, đồng thời có trải nghiệm thực tập.",
+      "skills": [
+        "Kiến trúc phần mềm và trade-off",
+        "Thiết kế hệ thống, bảo mật và hiệu năng",
+        "Quan sát hệ thống: log, metric, tracing",
+        "DevOps/cloud nền tảng",
+        "Chuyên sâu theo vai trò",
+        "Ước lượng, quản lý rủi ro và nợ kỹ thuật"
+      ],
+      "lessons": [
+        {
+          "id": "ktpm-l15",
+          "name": "Kiến trúc phần mềm thực dụng",
+          "details": "Layered, modular monolith, clean/hexagonal, microservices, event-driven; DDD nhập môn (bounded context, aggregate, ubiquitous language); tiêu chí chọn kiến trúc và chi phí vận hành.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l16",
+          "name": "Thiết kế hệ thống, hiệu năng và khả năng mở rộng",
+          "details": "Caching (Redis), message queue (RabbitMQ/Kafka cơ bản), load balancing, rate limiting, idempotency, xử lý lỗi, timeout/retry/circuit breaker và ước lượng tải.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l17",
+          "name": "Bảo mật phần mềm theo thiết kế",
+          "details": "OWASP Top 10, xác thực và quản lý phiên, phân quyền, bảo vệ secret, mã hóa dữ liệu, dependency scanning, threat modeling cơ bản và nguyên tắc đặc quyền tối thiểu.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l18",
+          "name": "Quan sát hệ thống, vận hành và xử lý sự cố",
+          "details": "Structured logging, metric, tracing, dashboard, alert, health check, feature flag, canary/rollback và quy trình postmortem không đổ lỗi.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l19",
+          "name": "DevOps và cloud cho người phát triển phần mềm",
+          "details": "Docker Compose, CI/CD nhiều môi trường, Kubernetes cơ bản (nếu theo DevOps), một cloud (AWS/Azure/GCP), IaC Terraform nhập môn và quản lý chi phí.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l20",
+          "name": "Chuyên sâu theo vai trò",
+          "details": "Backend: transaction, concurrency, ORM, API design. Frontend: state, rendering, accessibility, web performance. QA: automation framework, API/performance/security testing. DevOps: pipeline, K8s, Terraform, SRE.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l21",
+          "name": "Ước lượng, quản lý rủi ro và nợ kỹ thuật",
+          "details": "Chia nhỏ công việc, ước lượng theo dữ liệu, nhận diện rủi ro kỹ thuật, ghi ADR, cân bằng giữa tính năng mới và trả nợ kỹ thuật.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l22",
+          "name": "Luyện phỏng vấn kỹ thuật theo vai trò",
+          "details": "Coding, OOP/SOLID/design pattern, SQL, API design, testing, system design cơ bản và câu hỏi tình huống; luyện giải thích dự án theo STAR.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Capstone sản phẩm nhóm quy mô vừa",
+          "description": "Nâng cấp hoặc xây mới một sản phẩm có kiến trúc rõ ràng, triển khai thật và tối thiểu 50-100 người dùng thử hoặc một nhóm người dùng thật (câu lạc bộ, lớp học, cửa hàng nhỏ).",
+          "acceptanceCriteria": [
+            "Có tài liệu kiến trúc, ADR và sơ đồ triển khai",
+            "Có xác thực/phân quyền, xử lý lỗi, logging và ít nhất 1 cơ chế bảo mật nâng cao",
+            "Có CI/CD chạy test và deploy; có môi trường staging hoặc quy trình rollback",
+            "Có số liệu chất lượng: coverage, thời gian pipeline, p95 latency hoặc tỷ lệ lỗi",
+            "Có ít nhất 1 vòng load test hoặc kiểm thử hiệu năng và báo cáo kết quả"
+          ],
+          "evidence": "Repo, tài liệu kiến trúc/ADR, dashboard hoặc báo cáo đo lường, slide demo và video 3 phút."
+        },
+        {
+          "name": "Dự án chuyên sâu theo vai trò",
+          "description": "Chọn một hướng để tạo điểm nhấn: framework kiểm thử E2E/API cho ứng dụng thật; tối ưu hiệu năng frontend; thiết kế hệ thống backend có queue/cache; hoặc pipeline Kubernetes/Terraform hoàn chỉnh.",
+          "acceptanceCriteria": [
+            "Có mục tiêu kỹ thuật và chỉ số đo lường trước-sau rõ ràng",
+            "Có tài liệu hướng dẫn sử dụng và giới hạn của giải pháp",
+            "Có ít nhất 1 so sánh phương án thay thế và lý do chọn",
+            "Có người dùng/đội nhóm thật thử nghiệm và phản hồi"
+          ],
+          "evidence": "Repo, báo cáo so sánh, video demo và phản hồi từ người dùng/mentor."
+        },
+        {
+          "name": "Thực tập hoặc dự án thực tế 2-3 tháng",
+          "description": "Làm việc trong đội phát triển phần mềm thật: nhận task từ backlog, làm việc với code cũ, tham gia code review, viết test và release.",
+          "acceptanceCriteria": [
+            "Hoàn thành ít nhất 3 task/pull request được merge",
+            "Có ít nhất 1 đóng góp cải thiện chất lượng: test, refactor, tài liệu hoặc sửa bug",
+            "Có thư xác nhận hoặc đánh giá từ mentor/quản lý",
+            "Ghi lại 3 bài học về quy trình và làm việc nhóm"
+          ],
+          "evidence": "Thư xác nhận, link pull request, nhật ký công việc và phần mô tả trong CV."
+        }
+      ],
+      "milestone": "Có capstone nhóm và 1 dự án chuyên sâu theo vai trò với số liệu chất lượng; hoàn thành thực tập/dự án thực tế; bắt đầu ứng tuyển từ tháng 22-24.",
+      "checklist": [
+        "Tôi đã chọn vai trò chính và có ít nhất 6 tháng học sâu theo vai trò đó",
+        "Tôi giải thích được kiến trúc capstone, các trade-off và điểm yếu còn tồn tại",
+        "Tôi có số liệu đo lường chất lượng thay vì chỉ nói 'hoạt động tốt'",
+        "Tôi đã làm việc với code cũ hoặc dự án thật và biết cách thay đổi an toàn",
+        "Tôi có ít nhất 1 thư xác nhận/đánh giá từ mentor hoặc quản lý"
+      ]
+    },
+    {
+      "id": "ktpm-gd4",
+      "order": 4,
+      "title": "Giai đoạn 4 · Portfolio, chứng chỉ và chinh phục nhà tuyển dụng",
+      "level": "Sẵn sàng ứng tuyển",
+      "monthRange": "Tháng 28 - 30",
+      "startMonth": 28,
+      "endMonth": 30,
+      "weeks": 12,
+      "goal": "Đóng gói portfolio theo vai trò, hoàn thiện 1-2 chứng chỉ phù hợp, luyện phỏng vấn coding/thiết kế/kiểm thử và thực hiện chiến dịch ứng tuyển có theo dõi.",
+      "skills": [
+        "Portfolio và case study dự án",
+        "Phỏng vấn coding và OOP",
+        "Phỏng vấn thiết kế hệ thống/kiểm thử theo vai trò",
+        "Chứng chỉ trọng tâm",
+        "CV, LinkedIn và chiến dịch ứng tuyển"
+      ],
+      "lessons": [
+        {
+          "id": "ktpm-l23",
+          "name": "Portfolio và case study theo vai trò",
+          "details": "Backend/Full-stack: nhấn mạnh API, dữ liệu, kiến trúc, test, CI/CD. Frontend: hiệu năng, accessibility, state, thiết kế. QA: chiến lược test, automation, bug tiêu biểu. DevOps: pipeline, hạ tầng, giám sát, chi phí.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l24",
+          "name": "Chứng chỉ trọng tâm",
+          "details": "QA: ISTQB CTFL (và Advanced nếu đủ thời gian). Scrum: PSM I. Backend/Cloud: AWS Developer Associate hoặc Solutions Architect Associate. DevOps: CKAD/CKA. Chỉ chọn tối đa 2 chứng chỉ phù hợp nhất.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l25",
+          "name": "Phỏng vấn coding, OOP và design pattern",
+          "details": "150-200 bài DSA trọng tâm; câu hỏi SOLID, design pattern, refactoring; bài tập viết code sạch, đọc code và tìm lỗi; giải thích lựa chọn thiết kế.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l26",
+          "name": "Phỏng vấn thiết kế hệ thống, kiểm thử và tình huống",
+          "details": "Thiết kế hệ thống mức fresher (quản lý đơn hàng, đặt lịch, URL shortener); QA: test case cho một tính năng, chiến lược automation; DevOps: quy trình deploy, rollback, monitoring.",
+          "basic": false
+        },
+        {
+          "id": "ktpm-l27",
+          "name": "CV, LinkedIn và chiến dịch ứng tuyển",
+          "details": "CV 1 trang theo vai trò, từ khóa ATS, kết quả đo lường; portfolio online; nộp 30-50 đơn, xin referral, ghi chép phản hồi và cải thiện sau mỗi vòng.",
+          "basic": false
+        }
+      ],
+      "projects": [
+        {
+          "name": "Portfolio KTPM theo vai trò",
+          "description": "Trang portfolio hoặc GitHub profile gọn gàng với 3 dự án: dự án OOP/API, dự án nhóm Agile và capstone/dự án chuyên sâu; mỗi dự án có vai trò, kiến trúc, thử thách, kết quả và bài học.",
+          "acceptanceCriteria": [
+            "Mỗi dự án có link repo, demo/video và mô tả kết quả định lượng",
+            "Có ít nhất 1 case study nêu rõ trade-off và quyết định kỹ thuật",
+            "README sạch, hướng dẫn chạy thử và không lộ thông tin nhạy cảm",
+            "CV đồng bộ với portfolio, không có kỹ năng nào không giải thích được"
+          ],
+          "evidence": "Link portfolio/GitHub, CV PDF và 3 case study."
+        },
+        {
+          "name": "Chiến dịch ứng tuyển 30+ vị trí và mock interview",
+          "description": "Ứng tuyển thực tập/fresher/junior theo vai trò đã chọn; thực hiện ít nhất 3 buổi mock gồm coding, thiết kế/kiểm thử và hành vi; làm 1-2 bài test kỹ thuật thực tế.",
+          "acceptanceCriteria": [
+            "Tối thiểu 30 đơn ứng tuyển được theo dõi trong bảng pipeline",
+            "Có ít nhất 3 buổi mock với ghi chú cải thiện",
+            "Hoàn thành tối thiểu 1 bài test kỹ thuật/take-home và nhận phản hồi",
+            "Nhận ít nhất 1 offer hoặc 2 phản hồi tích cực từ vòng chuyên môn"
+          ],
+          "evidence": "Bảng theo dõi, biên bản mock, bài test đã nộp và offer/phản hồi."
+        }
+      ],
+      "milestone": "Portfolio, CV và kỹ năng phỏng vấn sẵn sàng theo vai trò; hoàn thành 1-2 chứng chỉ trọng tâm; nhận offer thực tập/fresher/junior hoặc có kế hoạch cải thiện rõ ràng cho 3-6 tháng tới.",
+      "checklist": [
+        "Tôi có 3 dự án thể hiện rõ vai trò và đóng góp cá nhân",
+        "Tôi giải thích được một quyết định thiết kế và trade-off trong dự án",
+        "Tôi làm được bài coding test và bài test thiết kế/kiểm thử ở mức fresher",
+        "Tôi có 1-2 chứng chỉ phù hợp hoặc đang hoàn thiện đúng hạn",
+        "Tôi đã nộp tối thiểu 30 đơn và có kế hoạch cải thiện dựa trên phản hồi phỏng vấn"
+      ]
+    }
+  ],
+  "certifications": {
+    "note": "Với KTPM, bằng đại học + portfolio dự án nhóm + thực tập là bộ ba quan trọng nhất. Chứng chỉ nên chọn theo vai trò: QA cần ISTQB CTFL; Scrum Master/Product Owner cần PSM I hoặc tương đương; Backend/Cloud cần AWS/Azure; DevOps cần CKAD/CKA. Không nên học nhiều chứng chỉ cùng lúc hoặc lấy chứng chỉ quản lý khi chưa có kinh nghiệm làm dự án thực tế.",
+    "degrees": [
+      {
+        "name": "Bằng Kỹ sư/Cử nhân Kỹ thuật phần mềm (hoặc CNTT, KHMT, HTTT)",
+        "level": "Đại học",
+        "priority": "Nền tảng ưu tiên hàng đầu",
+        "when": "Tốt nghiệp đại học",
+        "why": "Đáp ứng điều kiện lọc CV của phần lớn doanh nghiệp, tập đoàn và chương trình fresher; cung cấp nền tảng OOP, cơ sở dữ liệu, quy trình phần mềm và làm việc nhóm.",
+        "advice": "Đừng chỉ học để qua môn. Hãy biến đồ án môn học thành dự án portfolio có test, CI/CD và README; tham gia ít nhất 1 dự án nhóm thực sự và 1 kỳ thực tập trước khi tốt nghiệp."
+      },
+      {
+        "name": "Thạc sĩ Kỹ thuật phần mềm / Công nghệ phần mềm / Hệ thống thông tin / MBA công nghệ",
+        "level": "Sau đại học",
+        "priority": "Nâng cao, tùy chọn",
+        "when": "Sau 1-3 năm đi làm hoặc khi muốn chuyển sang kiến trúc, quản lý kỹ thuật, tư vấn",
+        "why": "Có lợi cho các vị trí Senior/Lead, Software Architect, Engineering Manager, Product Manager hoặc làm việc ở thị trường quốc tế; một số chương trình chuyên sâu về hệ phân tán, bảo mật, AI.",
+        "advice": "Không cần cho fresher/junior. Chỉ học khi mục tiêu nghề nghiệp cần và chương trình có chất lượng thực hành tốt; ưu tiên bằng học bổng, học vừa làm hoặc chương trình có dự án doanh nghiệp."
+      },
+      {
+        "name": "Chứng chỉ sau đại học / khóa chuyên sâu về kiến trúc phần mềm, bảo mật hoặc quản lý kỹ thuật",
+        "level": "Sau đại học",
+        "priority": "Tùy chọn",
+        "when": "Sau 3-5 năm kinh nghiệm",
+        "why": "Bổ sung kiến thức chuyên sâu theo hướng đã chọn mà không cần học cả bằng thạc sĩ; phù hợp với người muốn học ngắn hạn có chứng nhận.",
+        "advice": "Kiểm tra kỹ uy tín đơn vị cấp và mức độ được nhà tuyển dụng công nhận. Kinh nghiệm dẫn dắt dự án và kết quả thực tế vẫn là yếu tố quyết định."
+      }
+    ],
+    "recommended": [
+      {
+        "id": "istqb-ctfl",
+        "name": "ISTQB Certified Tester Foundation Level (CTFL)",
+        "provider": "ISTQB",
+        "priority": "Ưu tiên cho QA/Test",
+        "suggestedWhen": "Tháng 12 - 20",
+        "why": "Chuẩn nhập môn được công nhận rộng rãi trong ngành kiểm thử phần mềm: thuật ngữ, quy trình, kỹ thuật thiết kế test, quản lý test và công cụ. Nhiều JD QA yêu cầu hoặc ưu tiên CTFL.",
+        "note": "Nếu theo QA Automation, học CTFL song song với lập trình và Playwright/Cypress. Sau CTFL có thể học nâng cao ISTQB Advanced Test Automation Engineer hoặc Technical Test Analyst khi đã có kinh nghiệm."
+      },
+      {
+        "id": "psm-i",
+        "name": "Professional Scrum Master I (PSM I) hoặc Certified ScrumMaster (CSM)",
+        "provider": "Scrum.org hoặc Scrum Alliance",
+        "priority": "Nên có",
+        "suggestedWhen": "Tháng 15 - 24",
+        "why": "Chứng minh hiểu Scrum, vai trò, sự kiện, artifact và tư duy Agile; hữu ích khi làm việc nhóm theo Scrum hoặc hướng tới Scrum Master/Project Coordinator/Team Lead.",
+        "note": "PSM I thi trực tuyến, không bắt buộc khóa học chính thức, thường tiết kiệm chi phí hơn CSM. Có thể thay bằng PSPO I nếu thiên về Product Owner. Chứng chỉ không thay thế kinh nghiệm thực tế làm sprint."
+      },
+      {
+        "id": "aws-developer-or-architect-associate",
+        "name": "AWS Certified Developer - Associate (DVA-C02) hoặc AWS Certified Solutions Architect - Associate (SAA-C03)",
+        "provider": "Amazon Web Services (AWS)",
+        "priority": "Ưu tiên cho Backend/Full-stack/Cloud",
+        "suggestedWhen": "Tháng 18 - 27",
+        "why": "Chứng minh kiến thức cloud thực hành: triển khai ứng dụng, IAM, lưu trữ, messaging, bảo mật và kiến trúc. Giúp CV vượt bộ lọc ở nhiều doanh nghiệp chuyển lên cloud.",
+        "note": "Chọn DVA nếu thiên về phát triển ứng dụng, SAA nếu thiên về kiến trúc/hạ tầng. Có thể thay bằng Azure/GCP tương đương theo thị trường mục tiêu. Nên học sau khi đã có dự án deploy thật."
+      },
+      {
+        "id": "oracle-java-se-developer",
+        "name": "Oracle Certified Professional: Java SE Developer (phiên bản LTS hiện hành)",
+        "provider": "Oracle",
+        "priority": "Tùy chọn",
+        "suggestedWhen": "Tháng 15 - 24",
+        "why": "Hữu ích nếu bạn theo Backend Java tại ngân hàng, doanh nghiệp lớn hoặc hệ thống cần chuẩn hóa kiến thức ngôn ngữ, OOP, collections, stream, concurrency.",
+        "note": "Chỉ đầu tư nếu JD yêu cầu Java rõ ràng. Với các ngôn ngữ khác, một dự án backend có test và CI/CD chất lượng cao có giá trị tương đương hoặc hơn."
+      },
+      {
+        "id": "istqb-advanced-test-automation",
+        "name": "ISTQB Advanced Level - Test Automation Engineer hoặc Technical Test Analyst",
+        "provider": "ISTQB",
+        "priority": "Tùy chọn nâng cao cho QA",
+        "suggestedWhen": "Tháng 24 - 33",
+        "why": "Đi sâu vào thiết kế framework automation, kiến trúc test, quản lý test data, CI/CD và phân tích kỹ thuật; phù hợp hướng Senior QA/SDET.",
+        "note": "Chỉ nên học sau CTFL và khi đã có ít nhất 6-12 tháng thực hành automation thật. Không cần cho Backend/Frontend/DevOps."
+      },
+      {
+        "id": "ckad",
+        "name": "Certified Kubernetes Application Developer (CKAD)",
+        "provider": "Linux Foundation / CNCF",
+        "priority": "Tùy chọn cho DevOps",
+        "suggestedWhen": "Tháng 24 - 33",
+        "why": "Chứng chỉ thực hành về triển khai, cấu hình, quan sát và xử lý sự cố ứng dụng trên Kubernetes; có giá trị tuyển dụng cao cho DevOps/Platform Engineer.",
+        "note": "Chỉ học sau khi vững Linux, Docker, CI/CD và mạng cơ bản. Có thể chọn CKA nếu thiên về quản trị cluster thay vì phát triển ứng dụng."
+      },
+      {
+        "id": "github-actions",
+        "name": "GitHub Actions (hoặc GitHub Foundations)",
+        "provider": "GitHub",
+        "priority": "Tùy chọn",
+        "suggestedWhen": "Tháng 12 - 18",
+        "why": "Xác nhận kiến thức về tự động hóa quy trình làm việc, CI/CD, bảo mật workflow — những kỹ năng KTPM dùng hằng ngày.",
+        "note": "Không bắt buộc nếu bạn đã có pipeline CI/CD thật trong dự án và giải thích được. Hữu ích cho sinh viên muốn có minh chứng ban đầu về DevOps."
+      }
+    ],
+    "english": [
+      {
+        "name": "TOEIC hoặc IELTS",
+        "target": "TOEIC 650-750+ hoặc IELTS 6.0-6.5+ khi tốt nghiệp; TOEIC 800+ / IELTS 7.0 nếu nhắm công ty đa quốc gia hoặc onsite",
+        "when": "Thi trước khi ứng tuyển 3-6 tháng; học liên tục từ năm 1",
+        "why": "Tài liệu kỹ thuật, code review, issue và giao tiếp với khách hàng/đội nhóm quốc tế đều bằng tiếng Anh; nhiều doanh nghiệp dùng tiếng Anh làm điều kiện lọc."
+      },
+      {
+        "name": "Tiếng Anh giao tiếp trong phỏng vấn",
+        "target": "Tự giới thiệu, mô tả dự án và trả lời câu hỏi hành vi trong 10-15 phút bằng tiếng Anh",
+        "when": "Luyện từ giai đoạn 2, mock interview tiếng Anh từ giai đoạn 3",
+        "why": "Nhiều vị trí fresher tại công ty outsourcing, sản phẩm đa quốc gia hoặc khách hàng nước ngoài yêu cầu phỏng vấn tiếng Anh cơ bản."
+      }
+    ],
+    "suggestedSequence": [
+      "Tháng 12 - 18: GitHub Actions/GitHub Foundations hoặc chứng chỉ nền tảng cloud nếu đã có dự án thật",
+      "Tháng 12 - 20: ISTQB CTFL (nếu theo QA/Test)",
+      "Tháng 15 - 24: PSM I hoặc PSPO I (nếu hướng Agile/Product); Oracle Java SE (nếu theo Java Backend)",
+      "Tháng 18 - 27: AWS Developer Associate hoặc Solutions Architect Associate (nếu theo Backend/Full-stack/Cloud)",
+      "Tháng 24 - 33: ISTQB Advanced (QA), CKAD/CKA (DevOps) hoặc chứng chỉ cloud nâng cao",
+      "Không khuyến khích: thi PMP/PMI-ACP khi chưa đủ kinh nghiệm; lấy ISTQB khi không có ý định làm QA; học 3-4 chứng chỉ cloud khác nhau"
+    ]
+  },
+  "portfolio": {
+    "goal": "Chứng minh bạn có thể làm việc trong quy trình phần mềm thực tế: nhận yêu cầu, thiết kế, code sạch, kiểm thử, review, triển khai và cải tiến dựa trên số liệu.",
+    "mustHave": [
+      "1 dự án OOP/API nền tảng với test và README tốt",
+      "1 dự án nhóm Agile có pull request, code review, CI và tài liệu yêu cầu/kiến trúc",
+      "1 capstone hoặc dự án chuyên sâu theo vai trò có số liệu chất lượng (coverage, p95 latency, thời gian pipeline, tỷ lệ lỗi...)",
+      "Video demo 2-3 phút hoặc link sản phẩm chạy được",
+      "Minh chứng thực tập/đóng góp mã nguồn mở: pull request, issue, thư xác nhận"
+    ],
+    "projectIdeas": [
+      "Hệ thống quản lý công việc nhóm có phân quyền, thông báo, bình luận và báo cáo tiến độ",
+      "Ứng dụng đặt lịch dịch vụ có xử lý trùng lịch, hủy/đổi lịch và thông báo qua email",
+      "Nền tảng học trực tuyến nhỏ có thanh toán sandbox, tiến độ học và bài kiểm tra",
+      "Bộ framework kiểm thử E2E/API cho một ứng dụng mã nguồn mở kèm báo cáo và dashboard",
+      "Hệ thống quản lý đơn hàng có queue xử lý bất đồng bộ, cache và chống xử lý trùng",
+      "Pipeline CI/CD hoàn chỉnh từ commit đến staging/production với kiểm tra bảo mật và rollback",
+      "Công cụ audit accessibility và hiệu năng frontend cho một trang thật, kèm báo cáo cải thiện"
+    ],
+    "channels": [
+      "GitHub profile với repo được ghim và README chuyên nghiệp",
+      "Website portfolio/Notion có 3 case study theo vai trò",
+      "LinkedIn đồng bộ với CV và dự án",
+      "Video demo trên YouTube/Google Drive (không công khai nếu có dữ liệu nhạy cảm)"
+    ]
+  },
+  "jobReadiness": {
+    "entryRoles": [
+      "Thực tập sinh / Fresher Backend, Frontend, Full-stack Developer",
+      "Junior Software Engineer / Junior Application Developer",
+      "Junior QA / Test Automation Engineer",
+      "Junior DevOps / Build & Release Engineer",
+      "IT/Business Analyst (nếu có kỹ năng nghiệp vụ và giao tiếp tốt)"
+    ],
+    "technicalInterview": [
+      "Coding: 1-2 bài thuật toán mức easy-medium; chú trọng code sạch, đặt tên, xử lý edge case",
+      "OOP, SOLID và design pattern: giải thích bằng ví dụ thật, không học thuộc định nghĩa",
+      "Ngôn ngữ/framework: cơ chế hoạt động, quản lý bộ nhớ, async/concurrency, dependency injection, testing",
+      "SQL và thiết kế cơ sở dữ liệu: JOIN, index, transaction, chuẩn hóa, thiết kế bảng cho bài toán",
+      "API và bảo mật: REST, status code, xác thực/phân quyền, OWASP cơ bản, xử lý lỗi",
+      "Kiểm thử: viết test case cho một tính năng, phân biệt unit/integration/E2E, chiến lược automation (nhất là QA)",
+      "Thiết kế hệ thống mức fresher: quản lý đơn hàng, đặt lịch, bảng tin, URL shortener",
+      "Bài test take-home hoặc live coding 45-90 phút; QA có thể có bài test thiết kế test case và automation"
+    ],
+    "behavioralInterview": [
+      "Kể về một dự án nhóm và vai trò cụ thể của bạn; bạn xử lý khi thành viên khác trễ deadline thế nào?",
+      "Kể về một bug khó hoặc một lần code của bạn bị review nặng; bạn học được gì?",
+      "Bạn từng refactor hoặc cải thiện chất lượng code chưa? Kết quả đo lường ra sao?",
+      "Kể về lần bạn phải thay đổi thiết kế vì yêu cầu hoặc ràng buộc mới",
+      "Vì sao bạn chọn KTPM và vai trò cụ thể này? Bạn muốn học gì trong 1-2 năm tới?"
+    ],
+    "cvTips": [
+      "Ghi rõ vai trò ứng tuyển và nhóm kỹ năng chính ngay đầu CV",
+      "Mỗi dự án viết theo cấu trúc: bối cảnh → vai trò → kỹ thuật → kết quả đo lường → bài học",
+      "Với dự án nhóm, nêu rõ phần bạn phụ trách và đóng góp cụ thể, tránh viết 'chúng tôi đã làm'",
+      "Đưa link GitHub/portfolio và mô tả ngắn gọn dự án nổi bật; giữ CV 1 trang với fresher",
+      "Không liệt kê mọi công nghệ từng học; chỉ để lại công nghệ bạn giải thích được và có dự án chứng minh"
+    ],
+    "whereToApply": [
+      "Công ty sản phẩm, công ty outsourcing, ngân hàng, fintech, thương mại điện tử và doanh nghiệp có đội IT nội bộ",
+      "Startup và công ty công nghệ nhỏ (học nhanh, phạm vi rộng, cần kiểm tra môi trường học hỏi)",
+      "Chương trình thực tập/fresher của tập đoàn và công ty đa quốc gia",
+      "Công ty kiểm thử phần mềm, trung tâm QA và công ty tư vấn triển khai",
+      "LinkedIn, ITviec, TopDev, VietnamWorks, TopCV, website công ty và giới thiệu nội bộ"
+    ],
+    "checklist": [
+      "Tôi có 3 dự án chất lượng, trong đó ít nhất 1 dự án nhóm có quy trình rõ ràng",
+      "Tôi viết được unit, integration và E2E test cho luồng quan trọng",
+      "Tôi giải thích được SOLID, design pattern và một quyết định kiến trúc trong dự án",
+      "Tôi làm được bài coding test 60-90 phút và bài test thiết kế/kiểm thử cơ bản",
+      "Tôi có 1-2 chứng chỉ phù hợp vai trò hoặc đang trong lộ trình thi",
+      "Tôi có CV tiếng Việt và tiếng Anh được ít nhất 2 người review",
+      "Tôi đã nộp tối thiểu 30 đơn và tham gia ít nhất 3 buổi mock interview"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Kỹ thuật phần mềm khác Công nghệ thông tin và Khoa học máy tính thế nào?",
+      "answer": "KTPM tập trung vào quy trình và chất lượng xây phần mềm: yêu cầu, thiết kế, kiểm thử, triển khai, làm việc nhóm. CNTT rộng hơn, ít chuyên sâu về quy trình; KHMT nặng lý thuyết và hệ thống. Trên thực tế, cả ba ngành đều có thể ứng tuyển cùng nhiều vị trí; điều quyết định là dự án, kinh nghiệm và cách bạn thể hiện năng lực."
+    },
+    {
+      "question": "QA/Tester có phải là nghề 'kém hơn' lập trình viên không?",
+      "answer": "Không. QA hiện đại, đặc biệt Test Automation/SDET, đòi hỏi lập trình, hiểu kiến trúc hệ thống, CI/CD và tư duy rủi ro. Đây là con đường có thể lên Senior QA, QA Lead, Test Architect hoặc chuyển sang DevOps/Development. Tuy nhiên, nếu bạn chọn QA chỉ vì 'ngại code', bạn sẽ khó tiến xa vì automation ngày càng quan trọng."
+    },
+    {
+      "question": "Nên học Backend, Frontend, Full-stack hay DevOps?",
+      "answer": "Hãy thử qua dự án ở giai đoạn 1-2 rồi chọn theo hứng thú và thế mạnh. Backend phù hợp người thích logic, dữ liệu, hệ thống; Frontend phù hợp người thích giao diện, trải nghiệm và phản hồi trực quan; Full-stack phù hợp môi trường nhỏ cần làm nhiều việc; DevOps phù hợp người thích hạ tầng, tự động hóa và vận hành. Đừng chọn Full-stack chỉ vì nghĩ nó 'dễ xin việc hơn' — thực tế nó đòi hỏi biết cả hai phía."
+    },
+    {
+      "question": "Chứng chỉ nào quan trọng nhất với sinh viên KTPM?",
+      "answer": "Không có một chứng chỉ vạn năng. Nếu làm QA, ISTQB CTFL là quan trọng nhất. Nếu làm việc trong nhóm Agile hoặc hướng Scrum Master/PO, PSM I/PSPO I hữu ích. Nếu làm Backend/Cloud, AWS Developer/Solutions Architect Associate có giá trị. Với DevOps, CKAD/CKA là điểm cộng lớn. Nhưng tất cả đều xếp sau: dự án thật + test + CI/CD + khả năng phỏng vấn."
+    }
+  ]
+}

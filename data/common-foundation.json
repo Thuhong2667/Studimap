@@ -1,0 +1,217 @@
+{
+  "id": "nen-tang-chung",
+  "title": "Nền tảng chung cho mọi chuyên ngành Công nghệ thông tin",
+  "goal": "Xây nền tảng vững chắc để học bất kỳ chuyên ngành nào mà không bị hổng kiến thức: biết lập trình, hiểu dữ liệu, làm việc với công cụ kỹ thuật và có phương pháp tự học.",
+  "duration": "Tháng 1 - 6 (học song song với giai đoạn 1 của mỗi chuyên ngành)",
+  "hoursPerWeek": "6-9 giờ/tuần cho riêng phần nền tảng chung",
+  "howToUse": "Không cần học thuộc tất cả. Ưu tiên 1-5 trước, sau đó bổ sung 6-9 theo chuyên ngành. Mỗi kỹ năng phải có minh chứng trong portfolio hoặc ghi chú học tập.",
+  "skills": [
+    {
+      "id": "nen-tang-tu-duy-lap-trinh",
+      "name": "Tư duy lập trình và giải quyết vấn đề",
+      "level": "Cơ bản",
+      "priority": 1,
+      "topics": [
+        "Biến, kiểu dữ liệu, toán tử, điều kiện, vòng lặp",
+        "Hàm, tham số, phạm vi, đệ quy cơ bản",
+        "Mảng, chuỗi, xử lý ngoại lệ, đọc ghi file",
+        "Đọc thông báo lỗi, đặt giả thuyết và debug theo từng bước",
+        "Phân tích bài toán: input, output, ràng buộc, edge cases"
+      ],
+      "outcome": "Tự viết được 100-150 bài tập nhỏ, giải thích được luồng thực thi của chương trình và tự sửa lỗi cơ bản.",
+      "evidence": "Repo bài tập có README + ít nhất 2 bài toán tự giải thích bằng lời.",
+      "practice": "Chọn một ngôn ngữ khởi đầu (Python, C, Java hoặc JavaScript) và kiên trì ít nhất 6 tháng."
+    },
+    {
+      "id": "nen-tang-cau-truc-du-lieu-giai-thuat",
+      "name": "Cấu trúc dữ liệu và giải thuật nhập môn",
+      "level": "Cơ bản",
+      "priority": 2,
+      "topics": [
+        "Độ phức tạp thời gian và bộ nhớ (Big-O)",
+        "Mảng, danh sách liên kết, stack, queue, hash table",
+        "Tìm kiếm, sắp xếp cơ bản",
+        "Cây nhị phân, duyệt cây, đồ thị và BFS/DFS",
+        "Đệ quy, quy hoạch động cơ bản, tham lam"
+      ],
+      "outcome": "Chọn đúng cấu trúc dữ liệu cho bài toán đơn giản, phân tích được độ phức tạp và giải thành thạo bài easy/medium phổ biến.",
+      "evidence": "150-200 bài luyện thuật toán (LeetCode/Codeforces) + ghi chú các mẫu bài toán.",
+      "practice": "Không cần luyện thi đấu trí. Với đa số chuyên ngành, 2-3 buổi/tuần là đủ."
+    },
+    {
+      "id": "nen-tang-git",
+      "name": "Git và cộng tác trên GitHub/GitLab",
+      "level": "Cơ bản",
+      "priority": 3,
+      "topics": [
+        "init, clone, add, commit, status, log, diff",
+        "branch, merge, xử lý conflict cơ bản",
+        "Remote, pull request, code review",
+        "Quy ước commit message, .gitignore, README",
+        "Không commit secret, khóa API, file dữ liệu lớn"
+      ],
+      "outcome": "Sử dụng thành thạo quy trình branch → commit → pull request; lịch sử commit rõ ràng và repo sạch.",
+      "evidence": "GitHub cá nhân có ít nhất 3 repo công khai với README và lịch sử commit đều đặn.",
+      "practice": "Dùng Git cho mọi bài tập lớn ngay từ đầu, kể cả bài tập môn học."
+    },
+    {
+      "id": "nen-tang-sql",
+      "name": "Cơ sở dữ liệu quan hệ và SQL căn bản",
+      "level": "Cơ bản",
+      "priority": 4,
+      "topics": [
+        "Khái niệm bảng, khóa chính, khóa ngoại, ràng buộc",
+        "Chuẩn hóa cơ bản (1NF, 2NF, 3NF)",
+        "SELECT, WHERE, ORDER BY, LIMIT, hàm tổng hợp",
+        "JOIN, GROUP BY, HAVING, subquery cơ bản",
+        "CREATE/INSERT/UPDATE/DELETE, transaction và index nhập môn"
+      ],
+      "outcome": "Thiết kế được schema cho ứng dụng nhỏ, viết truy vấn lấy dữ liệu đúng và giải thích được ý nghĩa của index.",
+      "evidence": "Một repo có file schema.sql, seed.sql và 10-15 truy vấn phân tích.",
+      "practice": "Thực hành trên SQLite/PostgreSQL/MySQL; dùng HackerRank SQL hoặc LeetCode Database để luyện."
+    },
+    {
+      "id": "nen-tang-mang-http",
+      "name": "Mạng máy tính và HTTP căn bản",
+      "level": "Cơ bản",
+      "priority": 5,
+      "topics": [
+        "IP, DNS, port, TCP/UDP, mô hình OSI và TCP/IP",
+        "HTTP request/response, method, status code, header, cookie/session",
+        "HTTPS, TLS ở mức khái niệm, CORS",
+        "REST API là gì, đọc JSON, dùng Postman/curl",
+        "Công cụ: ping, nslookup, curl, DevTools Network"
+      ],
+      "outcome": "Hiểu điều gì xảy ra khi mở một trang web hoặc gọi API; tự debug được lỗi kết nối, CORS và status code thường gặp.",
+      "evidence": "Ghi chú sơ đồ luồng request từ trình duyệt đến server + minh chứng gọi API bằng Postman/curl.",
+      "practice": "Bắt chước một request thật bằng DevTools → Copy as cURL → chạy lại và giải thích từng header."
+    },
+    {
+      "id": "nen-tang-he-dieu-hanh-linux",
+      "name": "Hệ điều hành, dòng lệnh và Linux căn bản",
+      "level": "Cơ bản",
+      "priority": 6,
+      "topics": [
+        "Tiến trình, luồng, bộ nhớ, hệ thống file",
+        "Lệnh Linux cơ bản: ls, cd, cp, mv, rm, grep, find, chmod, ps, kill",
+        "Biến môi trường, PATH, pipe, redirection",
+        "SSH, SCP, quyền truy cập file",
+        "WSL2, máy ảo hoặc Docker làm môi trường thực hành"
+      ],
+      "outcome": "Làm việc thoải mái với terminal, tự cài đặt môi trường phát triển và xử lý lỗi quyền/truy cập cơ bản.",
+      "evidence": "Một file cheat-sheet lệnh Linux + nhật ký cài đặt môi trường phát triển trên Linux/WSL.",
+      "practice": "Dùng terminal cho các tác vụ hằng ngày; tránh chỉ dùng giao diện chuột."
+    },
+    {
+      "id": "nen-tang-toan",
+      "name": "Toán nền tảng cho CNTT",
+      "level": "Cơ bản",
+      "priority": 7,
+      "topics": [
+        "Logic, tập hợp, quan hệ, chứng minh cơ bản, tổ hợp",
+        "Đại số tuyến tính: vector, ma trận, phép nhân ma trận",
+        "Xác suất: biến cố, xác suất có điều kiện, kỳ vọng",
+        "Thống kê mô tả: trung bình, trung vị, phương sai, phân phối",
+        "Giải tích: đạo hàm, gradient (quan trọng với AI/KHDL)"
+      ],
+      "outcome": "Hiểu nền tảng toán trong tài liệu kỹ thuật; với AI/KHDL, tự tính được các phép toán cơ bản bằng NumPy.",
+      "evidence": "Bộ ghi chú công thức + notebook bài tập tương ứng với từng chủ đề.",
+      "practice": "Học kèm ví dụ lập trình; sinh viên KHMT/AI/KHDL nên đầu tư sâu hơn 3 chủ đề cuối."
+    },
+    {
+      "id": "nen-tang-bao-mat-ai",
+      "name": "Bảo mật cơ bản và sử dụng AI có trách nhiệm",
+      "level": "Cơ bản",
+      "priority": 8,
+      "topics": [
+        "Mật khẩu mạnh, trình quản lý mật khẩu, xác thực hai lớp (2FA)",
+        "Không đưa dữ liệu nội bộ/khóa bí mật lên công cụ AI công cộng",
+        "Kiểm chứng đầu ra của AI, trích dẫn nguồn, tránh sao chép mù quáng",
+        "Prompt injection, rò rỉ dữ liệu, bản quyền và liêm chính học thuật",
+        "Cập nhật bản vá, nguyên tắc đặc quyền tối thiểu"
+      ],
+      "outcome": "Làm việc an toàn trên môi trường số và dùng AI như trợ lý học tập thay vì học thay.",
+      "evidence": "Quy tắc cá nhân về sử dụng AI và bảo mật tài khoản; không có secret trong repo công khai.",
+      "practice": "Dùng AI để giải thích lỗi, gợi ý hướng đi và kiểm tra kiến thức; tự viết lại code và hiểu từng dòng."
+    },
+    {
+      "id": "nen-tang-hoc-cach-hoc",
+      "name": "Học cách học và quản lý tiến độ cá nhân",
+      "level": "Cơ bản",
+      "priority": 9,
+      "topics": [
+        "Đặt mục tiêu SMART theo tháng và tuần",
+        "Kỹ thuật Pomodoro, học chủ động, spaced repetition",
+        "Quản lý công việc bằng Notion/Trello/GitHub Projects",
+        "Viết ghi chú kỹ thuật, nhật ký lỗi và nhật ký học tập",
+        "Nguyên tắc 70% thực hành - 20% đọc tài liệu - 10% xem hướng dẫn"
+      ],
+      "outcome": "Duy trì nhịp học đều 12-15 giờ/tuần, biết điều chỉnh kế hoạch khi bận thi và có bằng chứng tiến bộ theo tuần.",
+      "evidence": "Bảng theo dõi 6 tháng + nhật ký học tập hằng tuần.",
+      "practice": "Lên kế hoạch theo tuần, không theo ngày; luôn chừa 1 tuần đệm mỗi tháng."
+    }
+  ],
+  "softSkills": [
+    {
+      "name": "Giao tiếp và viết tài liệu kỹ thuật",
+      "outcome": "Viết README, mô tả lỗi, tài liệu thiết kế ngắn gọn, dễ hiểu; trình bày ý tưởng trong 3-5 phút.",
+      "howToPractice": "Mỗi dự án phải có README, sơ đồ kiến trúc và phần 'bài học rút ra'."
+    },
+    {
+      "name": "Làm việc nhóm và cộng tác",
+      "outcome": "Sử dụng Git/GitHub, chia task, phản hồi code review mang tính xây dựng và tôn trọng deadline.",
+      "howToPractice": "Tham gia ít nhất 1 dự án nhóm 3-4 người mỗi năm; luân phiên vai trò."
+    },
+    {
+      "name": "Tiếng Anh kỹ thuật",
+      "outcome": "Đọc hiểu tài liệu chính thức, thông báo lỗi và viết commit/README bằng tiếng Anh; giao tiếp được trong phỏng vấn cơ bản.",
+      "howToPractice": "Đọc docs gốc thay vì chỉ xem video tiếng Việt; ghi chú 5-10 từ vựng kỹ thuật mỗi ngày."
+    },
+    {
+      "name": "Tư duy phản biện và giải quyết vấn đề",
+      "outcome": "Đặt câu hỏi đúng, chia nhỏ vấn đề, kiểm chứng giả thuyết, nhận biết giới hạn của giải pháp.",
+      "howToPractice": "Trước khi hỏi AI/người khác, viết ra 3 giả thuyết và những gì đã thử."
+    },
+    {
+      "name": "Tự học và thích nghi",
+      "outcome": "Tự tìm tài liệu, đánh giá chất lượng nguồn, học công nghệ mới trong 2-4 tuần đủ để làm demo.",
+      "howToPractice": "Mỗi quý chọn 1 công nghệ mới, làm 1 demo nhỏ và viết so sánh với công nghệ cũ."
+    },
+    {
+      "name": "Quản lý thời gian và chống quá tải",
+      "outcome": "Cân bằng học trên trường, lộ trình cá nhân và nghỉ ngơi; biết bỏ bớt hoạt động ít giá trị.",
+      "howToPractice": "Chốt 3 ưu tiên mỗi tuần; không nhận quá 2 dự án lớn cùng lúc."
+    }
+  ],
+  "englishMilestones": [
+    {
+      "when": "Tháng 1 - 6",
+      "target": "Đọc hiểu tài liệu cơ bản, làm quen 500-800 từ vựng kỹ thuật phổ biến",
+      "evidence": "Đọc docs chính thức của ngôn ngữ đang học, viết README tiếng Anh đơn giản."
+    },
+    {
+      "when": "Tháng 7 - 15",
+      "target": "TOEIC 550-650 hoặc IELTS 5.5-6.0 (nếu có nhu cầu); đọc docs không cần dịch từng câu",
+      "evidence": "Đọc blog kỹ thuật, xem video không phụ đề, viết mô tả dự án bằng tiếng Anh."
+    },
+    {
+      "when": "Tháng 16 - 30",
+      "target": "TOEIC 650-800+ hoặc IELTS 6.0-6.5+; giao tiếp phỏng vấn cơ bản; thêm ngoại ngữ 2 nếu nhắm thị trường cụ thể",
+      "evidence": "CV tiếng Anh, mock interview tiếng Anh, đọc tài liệu chuyên ngành.",
+      "marketNotes": [
+        "Nhật Bản: JLPT N3-N2 (một số vị trí chỉ cần N4 kèm tiếng Anh) + chứng chỉ CNTT Nhật (IT Passport, FE) là lợi thế.",
+        "Hàn Quốc: TOPIK 4 trở lên là lợi thế lớn cho vị trí kỹ thuật tại doanh nghiệp Hàn.",
+        "Đức/EU: tiếng Anh tốt là bắt buộc; tiếng Đức B1-B2 giúp tăng cơ hội thực tập/việc làm tại doanh nghiệp địa phương."
+      ]
+    }
+  ],
+  "commonMistakes": [
+    "Học tutorial liên tục mà không tự xây dự án nào hoàn chỉnh.",
+    "Cố học nhiều framework cùng lúc khi chưa vững ngôn ngữ và cơ sở dữ liệu.",
+    "Sưu tầm chứng chỉ nhưng không giải thích được nội dung trong CV.",
+    "Không dùng Git hoặc chỉ commit một lần với thông điệp 'update'.",
+    "Đợi học xong mới đi thực tập; nên bắt đầu ứng tuyển từ tháng 18-24.",
+    "Sao chép code AI mà không hiểu, dẫn đến hổng kiến thức khi phỏng vấn.",
+    "Bỏ qua tiếng Anh đến năm cuối mới học nhồi."
+  ]
+}

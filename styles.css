@@ -1,3 +1,11 @@
+@font-face {
+  font-family: 'Cherry Bomb One';
+  src: url("assets/fonts/cherry-bomb-one-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --white: #FFFFFF;
   --bg: #F8F7F3;
